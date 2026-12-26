@@ -13,7 +13,8 @@ export class OfertaService {
   constructor(private http: HttpClient) { }
 
   getOfertaDestacada(): Observable<any> {
-    return this.http.get<any>(this.apiUrl).pipe(
+    // transferCache: false para ver ofertas nuevas sin volver a compilar la web
+    return this.http.get<any>(this.apiUrl, { transferCache: false }).pipe(
       map(oferta => (this.estaVigente(oferta) ? oferta : null)),
       catchError(error => {
         console.error('Error en OfertaService:', error);

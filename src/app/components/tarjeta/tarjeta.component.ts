@@ -1,0 +1,39 @@
+import { Component, Input } from '@angular/core';
+import { RouterLink } from '@angular/router';
+import { CatalogoService, Producto } from '../../services/catalogo.service';
+
+@Component({
+  selector: 'app-tarjeta',
+  standalone: true,
+  imports: [RouterLink],
+  template: `
+    <a [routerLink]="['/producto', producto.id]">
+      <span class="foto">
+        <img [src]="catalogo.foto(producto)" [class.entera]="catalogo.fotoEntera(producto)" alt=""
+          loading="lazy" width="600" height="450">
+      </span>
+      <span class="nombre">{{ producto.nombre }}</span>
+      @if (texto) { <span class="texto">{{ texto }}</span> }
+      @if (precio) { <span class="precio">{{ precio }}</span> }
+    </a>
+  `,
+  styles: `
+    a { display: flex; flex-direction: column; gap: 10px; color: inherit; text-decoration: none; }
+    .foto { display: block; aspect-ratio: 4 / 3; overflow: hidden; background: #fff; border: 1px solid var(--linea); }
+    img { display: block; width: 100%; height: 100%; object-fit: cover; transition: transform .25s ease; }
+    img.entera { object-fit: contain; padding: 8px; }
+    a:hover img { transform: scale(1.04); }
+    .nombre { font-size: 1.0625rem; line-height: 1.25; font-weight: 700; overflow-wrap: anywhere; }
+    a:hover .nombre { text-decoration: underline; text-underline-offset: 4px; }
+    .texto { font-size: 1rem; line-height: 1.45; color: var(--gris); }
+    .precio { font-weight: 700; color: var(--rojo); }
+    @media (prefers-reduced-motion: reduce) { img { transition: none; } a:hover img { transform: none; } }
+  `,
+})
+export class TarjetaComponent {
+  @Input({ required: true }) producto!: Producto;
+  @Input() texto?: string;
+  @Input() precio?: string;
+
+  constructor(public catalogo: CatalogoService) {}
+}

@@ -1,13 +1,85 @@
-/* You can add global styles to this file, and also import other style files */
-@import "primeicons/primeicons.css";
-@import "primeng/resources/themes/lara-light-blue/theme.css";
-@import "primeng/resources/primeng.css";
-@import 'swiper/swiper-bundle.css';
+/* Colores tomados del logo: las cuatro tintas de imprenta y el rojo de "print".
+   El verde es solo para los botones de WhatsApp. */
+:root {
+  --cian: #00a0df;
+  --magenta: #e6007e;
+  --amarillo: #ffd400;
+  --negro: #161616;
+  --rojo: #d4301a;
+  --verde: #0b7a3b;
+  --gris: #4a4a4a;
+  --linea: #dcdcdc;
+}
 
-html, body {
-    margin: 0;
-    padding: 0;
-    height: 100%;
-    width: 100%;
-    /* background-color: #000001; */
+*, *::before, *::after { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  background: #fff;
+  color: var(--negro);
+  font-family: Archivo, Arial, sans-serif;
+  font-size: 1.0625rem;
+  line-height: 1.5;
+}
+
+h1, h2, h3 {
+  margin: 0;
+  font-weight: 800;
+  font-stretch: 118%;
+  letter-spacing: -.015em;
+  line-height: 1.1;
+  text-wrap: balance;
+  overflow-wrap: break-word;
+}
+h2 { font-size: clamp(1.625rem, 3.2vw, 2.25rem); }
+h3 { font-stretch: 110%; letter-spacing: 0; }
+p { margin: 0; }
+a { color: inherit; }
+img { max-width: 100%; }
+button, input, textarea { font: inherit; color: inherit; }
+
+a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible {
+  outline: 3px solid var(--cian);
+  outline-offset: 2px;
+}
+
+.contenedor { width: 100%; max-width: 1200px; margin-inline: auto; padding-inline: 32px; }
+.seccion { display: flex; flex-direction: column; gap: 32px; padding-block: 64px; }
+.claro { background: #f3f3f3; }
+.negro { background: var(--negro); color: #fff; }
+.magenta { background: var(--magenta); color: #fff; }
+.amarillo { background: var(--amarillo); color: var(--negro); }
+.cian { background: var(--cian); color: var(--negro); }
+
+.enlace { display: inline-flex; align-items: center; min-height: 44px; font-weight: 600; text-underline-offset: 5px; }
+.enlace:hover { color: var(--rojo); }
+
+.boton-wa {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 52px;
+  padding: 10px 24px;
+  border: 0;
+  border-radius: 6px;
+  background: var(--verde);
+  color: #fff;
+  font-weight: 700;
+  line-height: 1.2;
+  text-decoration: none;
+  cursor: pointer;
+}
+.boton-wa:hover { background: #075c2b; }
+.boton-wa.ancho { display: flex; }
+.boton-wa svg { flex: none; }
+
+@media (max-width: 800px) {
+  .contenedor { padding-inline: 16px; }
+  .seccion { gap: 24px; padding-block: 40px; }
+}
+@media (max-width: 560px) {
+  .portada .boton-wa { display: flex; }
 }

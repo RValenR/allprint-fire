@@ -1,42 +1,28 @@
-import { Component, OnInit } from '@angular/core';
+import { DatePipe } from '@angular/common';
+import { Component, OnInit, inject } from '@angular/core';
+import { RouterLink } from '@angular/router';
 import { OfertaService } from '../../services/oferta.service';
-import { DatePipe, JsonPipe, CommonModule } from '@angular/common';
-import { HttpClientModule } from '@angular/common/http';
+import { CotizarComponent } from '../cotizar/cotizar.component';
 
 @Component({
   selector: 'app-contact',
-  standalone: true, // <-- Esto marca el componente como standalone
-  imports: [CommonModule], // <-- Importa los pipes necesarios
+  standalone: true,
+  imports: [DatePipe, RouterLink, CotizarComponent],
   templateUrl: './contact.component.html',
-  styleUrls: ['./contact.component.css'],
-  providers: [DatePipe] // Provee DatePipe para inyección
+  styleUrl: './contact.component.css',
 })
 export class ContactComponent implements OnInit {
+  private ofertas = inject(OfertaService);
   oferta: any = null;
   loading = true;
-  error: string | null = null;
-
-  constructor(
-    private ofertaService: OfertaService,
-    private datePipe: DatePipe
-  ) { }
 
   ngOnInit(): void {
-    
-    this.ofertaService.getOfertaDestacada().subscribe({
-      next: (data) => {
-        this.oferta = data;
+    this.ofertas.getOfertaDestacada().subscribe({
+      next: (oferta) => {
+        this.oferta = oferta;
         this.loading = false;
       },
-      error: (err) => {
-        console.error('Error detallado:', err); // Depuración
-        this.error = 'Error al cargar la oferta destacada';
-        this.loading = false;
-      }
+      error: () => (this.loading = false),
     });
-  }
-
-  formatDate(date: string): string {
-    return this.datePipe.transform(date, 'dd/MM/yyyy') || '';
   }
 }

@@ -1,11 +1,26 @@
-<div class="footer-container">
-    <div class="footer-text name">
-        © 2025 AllPrint. El logotipo de AllPrint™ y todos los nombres relacionados son marcas registradas en Ecuador y otros países.
+<footer>
+  <div class="contenedor columnas">
+    <div>
+      <strong>Imprenta digital en Quito</strong>
+      <span>Estamos abiertos 24/7</span>
+      <a [href]="datos['maps_ubicacion']" target="_blank" rel="noopener">Ver en Google Maps</a>
     </div>
-    <!-- <div class="footer-text mail">
-        servicios.dejavuoh&#64;gmail.com
+    <div>
+      <strong>Entregas</strong>
+      <span>A domicilio en todo Quito, con Servientrega y motorizados.</span>
+      <span>Envíos a todo el país con Servientrega.</span>
     </div>
-    <div class="footer-text phone">
-        +593 998756573
-    </div> -->
-</div>
+    <div>
+      <strong>Contacto</strong>
+      <a [href]="'https://wa.me/' + datos['whatsapp_numero']" target="_blank" rel="noopener">WhatsApp {{ telefono }}</a>
+      <a [href]="'mailto:' + datos['correo_contacto']">{{ datos['correo_contacto'] }}</a>
+    </div>
+    <div>
+      <strong>La web</strong>
+      <a routerLink="/productos">Productos</a>
+      <a routerLink="/quienes-somos">Nosotros</a>
+      <a routerLink="/cotizacion">Pedir una cotización</a>
+    </div>
+  </div>
+  <p class="contenedor">© {{ anio }} AllPrint. El logotipo de AllPrint y todos los nombres relacionados son marcas registradas en Ecuador y otros países.</p>
+</footer>

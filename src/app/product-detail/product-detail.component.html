@@ -1,29 +1,40 @@
-<!-- <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Text&display=swap" rel="stylesheet">
-<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet"> -->
-  <!-- Primer div con imagen -->
-  <div class="image-container">
-    <img src="assets/images/fondo3.png" alt="Imagen de cabecera">
-    <div class="interactive-text">
-        <h1>{{ producto.nombre }}</h1>
-      </div>
-  </div>
-  <div class="product-detail-container">
-    <img [src]="producto?.url" alt="{{ producto?.nombre }}" class="product-detail-img">
-    <div class="product-detail-info">
-        <h1>{{ producto?.nombre }}</h1>
-        
-        <p>{{ producto?.descripcion }}</p>
-        <p><strong>Categoría:</strong> {{ producto?.categoria }}</p>
-      <div class="btn-container">
-        <div class="button-whatsapp">
-          <a href="https://wa.me/c/593985081616?text=Hola,%20quiero%20cotizar%20el%20producto%20{{ producto.nombre }}">
-            <img src="../../../assets/images/logos/whatsapp_logo.png" alt="WhatsApp" style="width: 30px;">
-          </a>
-        </div>
-        <p>+593 985081616</p>
-      </div>
-      <button (click)="goBack()" class="back-btn">Regresar</button>
+@if (producto; as p) {
+  <article class="contenedor producto">
+    <a class="enlace volver" routerLink="/productos" [queryParams]="{ categoria: p.categoria_id }">{{ categoria?.nombre ?? 'Productos' }}</a>
+    <div class="foto">
+      <img [src]="catalogo.foto(p)" [class.entera]="catalogo.fotoEntera(p)" [alt]="p.nombre" width="900" height="675">
     </div>
+    <div class="datos">
+      <h1>{{ p.nombre }}</h1>
+      <app-cotizar class="cta" [producto]="p.nombre" />
+      <!-- La descripción trae listas: tiene que ir en un div, no en un p -->
+      <div class="descripcion" [innerHTML]="p.descripcion"></div>
+    </div>
+  </article>
+
+  @if (catalogo.tieneRecorte(p)) {
+    <section class="claro">
+      <div class="contenedor seccion ejemplos">
+        <h2>Más ejemplos</h2>
+        <a [href]="catalogo.afiche(p, 2000)" target="_blank" rel="noopener">
+          <img [src]="catalogo.afiche(p, 900)" [alt]="'Afiche con ejemplos de ' + p.nombre" loading="lazy">
+        </a>
+      </div>
+    </section>
+  }
+
+  @if (relacionados.length) {
+    <section class="contenedor seccion">
+      <h2>También te puede servir</h2>
+      <div class="rejilla">
+        @for (r of relacionados; track r.id) { <app-tarjeta [producto]="r" /> }
+      </div>
+    </section>
+  }
+} @else {
+  <div class="contenedor seccion">
+    <h1>No encontramos este producto</h1>
+    <p>Puede que ya no esté en el catálogo.</p>
+    <a class="enlace" routerLink="/productos">Ver todos los productos</a>
   </div>
-  
-  
+}

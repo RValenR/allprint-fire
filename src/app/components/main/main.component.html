@@ -1,92 +1,61 @@
-<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+<section class="contenedor portada">
+  <div class="mensaje">
+    <h1>Facturas, sellos y todo lo que lleva tu <em>logo</em></h1>
+    <p>Imprenta digital en Quito. Imprimimos con equipos propios, sin tercerizar, y te lo entregamos a domicilio.</p>
+    <app-cotizar />
+    <a class="enlace" routerLink="/productos">Ver los {{ catalogo.productos.length }} productos</a>
+  </div>
+  <div class="mosaico">
+    <a class="amarillo" routerLink="/producto/44"><img class="suelta" src="assets/inicio/gorra.webp" alt="Gorra negra con un logo impreso" width="640" height="534"></a>
+    <a routerLink="/producto/45"><img src="assets/inicio/tent.webp" alt="Tent cards impresas sobre una mesa" width="640" height="357"></a>
+    <a routerLink="/producto/37"><img src="assets/inicio/calendario.webp" alt="Calendarios de pared y de escritorio" width="640" height="336"></a>
+    <a class="magenta" routerLink="/producto/35"><img class="suelta" src="assets/inicio/rollup.webp" alt="Roll up de escritorio a todo color" width="457" height="640"></a>
+  </div>
+</section>
 
-
-<div class="main-container">
-  <!-- PAginador inicial -->
-  <section id="slider">
-    <div class="swiper-container" #swiperRef>
-      <!-- <div class="title">
-        <span>ALLPRINT IMPRENTA DIGITAL</span>
-        <span>Todo en impresión digital</span>
-      </div> -->
-
-      <div class="swiper-wrapper">
-        <div class="swiper-slide" *ngFor="let img of images">
-          <img [src]="img" alt="Imagen">
-        </div>
-      </div>
-
-      <!-- Botones de navegación -->
-      <div class="swiper-button-next"></div>
-      <div class="swiper-button-prev"></div>
-
-      <!-- Paginación -->
-      <div class="swiper-pagination"></div>
+<section class="claro">
+  <div class="contenedor seccion">
+    <h2>Destacados</h2>
+    <div class="destacados">
+      @for (d of destacados; track d.id) {
+        <app-tarjeta [producto]="d.producto" [texto]="d.texto" [precio]="d.precio" />
+      }
     </div>
-    <div class="redirect-container" *ngIf="parametros.correo_contacto">
-      <!-- Botón de Email -->
-      <div class="btn-container">
-        <a [href]="'mailto:' + parametros.correo_contacto + 
-              '?subject=' + encodeMessage(parametros.asunto_correo || 'Consulta') + 
-              '&body=' + encodeMessage(parametros.cuerpo_correo || 'Hola, quisiera más información')" target="_blank">
-          <div class="button-mail">
-            <img src="assets/images/logos/mail_logo.png" alt="Gmail" style="width: 30px;">
-          </div>
-        </a>
-        <p>{{ parametros.correo_contacto }}</p>
-      </div>
+  </div>
+</section>
 
-      <!-- Botón de WhatsApp -->
-      <div class="btn-container">
-        <a [href]="'https://wa.me/' + parametros.whatsapp_numero + 
-              '?text=' + encodeMessage(parametros.whatsapp_mensaje || 'Hola, quiero información')" target="_blank">
-          <div class="button-whatsapp">
-            <img src="assets/images/logos/whatsapp_logo.png" alt="WhatsApp" style="width: 30px;">
-          </div>
-        </a>
-        <p>+{{ parametros.whatsapp_numero?.replace('593', '593 ') }}</p>
+<section class="contenedor seccion">
+  <h2>Todo lo que imprimimos</h2>
+  <div class="grupos">
+    @for (grupo of catalogo.grupos; track grupo.clave) {
+      <div>
+        <h3 [class]="grupo.color">{{ grupo.nombre }}</h3>
+        <ul>
+          @for (categoria of grupo.lista; track categoria.id) {
+            <li><a routerLink="/productos" [queryParams]="{ categoria: categoria.id }">{{ categoria.nombre }}</a></li>
+          }
+        </ul>
       </div>
+    }
+  </div>
+</section>
 
-      <!-- Botón de Maps -->
-      <div class="btn-container">
-        <a [href]="parametros.maps_ubicacion" target="_blank">
-          <div class="button-maps">
-            <img src="assets/images/logos/logo_maps.png" alt="Google Maps" style="width: 30px;">
-          </div>
-        </a>
-        <p>{{ parametros.texto_ubicacion || 'Ubícanos' }}</p>
-      </div>
-
+<section class="amarillo">
+  <div class="contenedor seccion como">
+    <div class="mensaje">
+      <h2>Dinos qué, cuánto y para cuándo</h2>
+      <p>El botón abre WhatsApp con el mensaje listo. Solo completas los datos.</p>
+      <app-cotizar texto="Escribir por WhatsApp" />
     </div>
+    <p class="burbuja">Hola AllPrint, quiero cotizar.<br>Producto: <b>facturas</b><br>Cantidad: <b>12 blocks</b><br>Fecha: <b>viernes</b></p>
+  </div>
+</section>
 
-  </section>
-
-  <section id="services">
-    <h2>PRODUCTOS Y SERVICIOS</h2>
-    <div class="matrix-container">
-
-      <div *ngFor="let categoria of categorias" class="matrix-item" (click)="redirectToProducts(categoria.id)">
-        <i class="fa {{categoria.icono}}"></i>
-        <h3>{{categoria.nombre}}</h3>
-      </div>
-      <!-- Agrega los demás elementos aquí (hasta 20 elementos en total) -->
-    </div>
-  </section>
-
-  <section id="clients">
-    <div class="clientes-container">
-      <h2>Nuestros clientes</h2>
-
-      <div class="swiper-container" #swiperRef2>
-        <div class="swiper-wrapper">
-          <div class="swiper-slide" *ngFor="let img of clienteLogos">
-            <img [src]="img" alt="Imagen">
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-
-
-</div>
+<section class="contenedor seccion">
+  <h2>Han confiado en nosotros</h2>
+  <ul class="clientes">
+    @for (c of clientes; track c.archivo) {
+      <li><img [src]="'assets/clientes/' + c.archivo + '.webp'" [alt]="c.nombre" loading="lazy" width="160" height="64"></li>
+    }
+  </ul>
+</section>

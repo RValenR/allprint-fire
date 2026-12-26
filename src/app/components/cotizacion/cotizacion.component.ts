@@ -1,37 +1,28 @@
 import { Component } from '@angular/core';
+import { FormsModule } from '@angular/forms';
+import { CotizarComponent } from '../cotizar/cotizar.component';
 
 @Component({
   selector: 'app-cotizacion',
   standalone: true,
-  imports: [],
+  imports: [FormsModule, CotizarComponent],
   templateUrl: './cotizacion.component.html',
-  styleUrl: './cotizacion.component.css'
+  styleUrl: './cotizacion.component.css',
 })
 export class CotizacionComponent {
-  cotizacion = {
-    nombre: '',
-    apellido: '',
-    empresa: '',
-    telefono: '',
-    correo: '',
-    producto: '',
-    descripcion: '',
-    cantidad: null,
-    arte: null,
-    captcha: false,
-  };
+  datos = { producto: '', cantidad: '', fecha: '', detalle: '', nombre: '' };
 
-  onSubmit() {
-    if (this.cotizacion.captcha) {
-    } else {
-      alert('Por favor, confirma que no eres un robot.');
-    }
-  }
-
-  onFileChange(event: any) {
-    const file = event.target.files[0];
-    if (file) {
-      this.cotizacion.arte = file;
-    }
+  /** Arma el mensaje de WhatsApp solo con lo que la persona llenó. */
+  get mensaje(): string {
+    const lineas = [
+      ['Producto', this.datos.producto],
+      ['Cantidad', this.datos.cantidad],
+      ['Fecha', this.datos.fecha],
+      ['Detalles', this.datos.detalle],
+      ['Mi nombre', this.datos.nombre],
+    ]
+      .filter(([, valor]) => valor.trim())
+      .map(([campo, valor]) => `${campo}: ${valor.trim()}`);
+    return ['Hola AllPrint, quiero cotizar.', ...lineas].join('\n');
   }
 }

@@ -1,18 +1,16 @@
 import { Routes } from '@angular/router';
+import { ContactComponent } from './components/contact/contact.component';
+import { CotizacionComponent } from './components/cotizacion/cotizacion.component';
 import { MainComponent } from './components/main/main.component';
 import { OurInfoComponent } from './components/our-info/our-info.component';
-import { ContactComponent } from './components/contact/contact.component';
 import { ProductsComponent } from './components/products/products.component';
-import { CotizacionComponent } from './components/cotizacion/cotizacion.component';
-import { ProductDetailComponent } from './product-detail/product-detail.component'; // importar el componente de detalle
+import { ProductDetailComponent } from './product-detail/product-detail.component';
 
 export const routes: Routes = [
-    // { path: '', pathMatch: 'full', redirectTo: '/main'},
-    { path: '', component: MainComponent},
-    { path: 'quienes-somos', component: OurInfoComponent},
-    { path: 'contactanos', component: ContactComponent},
-    { path: 'productos', component: ProductsComponent},
-    { path: 'cotizacion', component: CotizacionComponent},
-    { path: 'producto/:id', component: ProductDetailComponent },  // Ruta para el detalle del producto
-
+  { path: '', component: MainComponent, title: 'AllPrint | Imprenta digital en Quito' },
+  { path: 'quienes-somos', component: OurInfoComponent, title: 'Quiénes somos | AllPrint' },
+  { path: 'contactanos', component: ContactComponent, title: 'Ofertas | AllPrint' },
+  { path: 'productos', component: ProductsComponent, title: 'Productos | AllPrint, imprenta en Quito' },
+  { path: 'cotizacion', component: CotizacionComponent, title: 'Pide tu cotización | AllPrint' },
+  { path: 'producto/:id', component: ProductDetailComponent }, // pone su propio título
 ];

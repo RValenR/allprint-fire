@@ -1,59 +1,35 @@
-import { Component, EventEmitter, Output, OnInit } from '@angular/core';
-import { RouterModule } from '@angular/router';
-import { ParametrosService } from '../../../services/parametros.service';
-import { CommonModule } from '@angular/common'; // Necesario para *ngIf
+import { isPlatformBrowser } from '@angular/common';
+import { Component, HostListener, OnInit, PLATFORM_ID, inject } from '@angular/core';
+import { RouterLink, RouterLinkActive } from '@angular/router';
+import { CatalogoService } from '../../../services/catalogo.service';
+import { OfertaService } from '../../../services/oferta.service';
+import { CotizarComponent } from '../../cotizar/cotizar.component';
 
 @Component({
   selector: 'app-top-menu',
   standalone: true,
-  imports: [RouterModule, CommonModule], // Añade CommonModule
+  imports: [RouterLink, RouterLinkActive, CotizarComponent],
   templateUrl: './top-menu.component.html',
-  styleUrl: './top-menu.component.css'
+  styleUrl: './top-menu.component.css',
 })
 export class TopMenuComponent implements OnInit {
-  @Output() actionSelected: EventEmitter<any> = new EventEmitter();
-  menuOpen = false;
-  mapsUrl: string = ''; // Variable para almacenar la URL de Maps
-
-  constructor(private parametrosService: ParametrosService) {}
+  private ofertas = inject(OfertaService);
+  private enNavegador = isPlatformBrowser(inject(PLATFORM_ID));
+  mapa = inject(CatalogoService).parametros['maps_ubicacion'];
+  abierto = false;
+  hayOferta = false;
 
   ngOnInit() {
-    this.loadMapsUrl();
+    // "Ofertas" solo aparece en el menú cuando hay una vigente
+    if (!this.enNavegador) return;
+    this.ofertas.getOfertaDestacada().subscribe({
+      next: (oferta) => (this.hayOferta = !!oferta),
+      error: () => (this.hayOferta = false),
+    });
   }
 
-  async loadMapsUrl() {
-    try {
-      const parametros = await this.parametrosService.getParametros().toPromise();
-      this.mapsUrl = parametros.maps_ubicacion;
-    } catch (error) {
-      console.error('Error al cargar parámetros:', error);
-    }
-  }
-
-  addNewData() {
-    this.actionSelected.emit({ action: 'addNew' });
-  }
-
-  logOut() {
-    this.actionSelected.emit({ action: 'logOut' });
-  }
-
-  toggleMenu() {
-    this.menuOpen = !this.menuOpen;
-  }
-  openMaps() {
-    if (this.mapsUrl) {
-      window.open(this.mapsUrl, '_blank');
-    }
-  }
-
-    // Cierra el menu contextual si se da click en otro lado
-  onClickOutside(event: MouseEvent): void {
-    const target = event.target as HTMLElement;
-    console.log('Click detected outside:', target);
-    if (!target.closest('.menu-bar')) {
-      console.log('Closing menu');
-      this.menuOpen = false;
-    }
+  @HostListener('document:keydown.escape')
+  cerrar() {
+    this.abierto = false;
   }
 }

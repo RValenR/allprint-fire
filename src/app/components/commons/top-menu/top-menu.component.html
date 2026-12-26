@@ -1,39 +1,28 @@
-<div class="topbar" (document:click)="onClickOutside($event)">
-    <div class="logo-container">
-        <a routerLink="/">
-            <img class="img-logo" src="assets/images/allprint-logo1.webp" alt="logo allprint">
-          </a>
-    </div>
+<header>
+  <div class="contenedor barra">
+    <a class="logo" routerLink="/" (click)="cerrar()">
+      <img src="assets/images/allprint-logo1.webp" alt="AllPrint, ir al inicio" width="962" height="264">
+    </a>
 
-    
-  <!-- Botón del menú hamburguesa -->
+    <button class="hamburguesa" type="button" [attr.aria-expanded]="abierto" aria-controls="menu"
+      [attr.aria-label]="abierto ? 'Cerrar menú' : 'Abrir menú'" (click)="abierto = !abierto">
+      <svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+        stroke-width="2.2" stroke-linecap="round">
+        <path [attr.d]="abierto ? 'M5 5l14 14M19 5L5 19' : 'M3 6h18M3 12h18M3 18h18'" />
+      </svg>
+    </button>
 
-  <div class="menu-bar" (click)="toggleMenu()">
-    <!-- <i class="icon-menu"><fa-icon [icon]="faBars"></fa-icon></i> -->
-    <span class="bar-menu"></span>
-    <span class="bar-menu"></span>
-    <span class="bar-menu"></span>
+    <nav id="menu" aria-label="Principal" [class.abierto]="abierto">
+      <a routerLink="/productos" routerLinkActive="activo" (click)="cerrar()">Productos</a>
+      <a routerLink="/quienes-somos" routerLinkActive="activo" (click)="cerrar()">Nosotros</a>
+      @if (hayOferta) {
+        <a routerLink="/contactanos" routerLinkActive="activo" (click)="cerrar()">Ofertas</a>
+      }
+      @if (mapa) {
+        <a [href]="mapa" target="_blank" rel="noopener" (click)="cerrar()">Ubícanos</a>
+      }
+      <app-cotizar texto="Cotizar" (click)="cerrar()" />
+    </nav>
   </div>
-
-    <div class="top-menu" [class.open]="menuOpen">
-        <ul>
-            <li class="nav-link" routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }">Inicio</li>
-            <li class="nav-link" routerLink="/quienes-somos" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }">Quienes somos</li>
-            <li class="nav-link" routerLink="/productos" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }">Productos y Servicios</li>
-            <li class="nav-link" routerLink="/contactanos" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }">Ofertas</li>
-            <li class="nav-link" *ngIf="mapsUrl" (click)="openMaps()" style="cursor: pointer;">
-                Ubícanos
-              </li>
-
-            <!-- <li>
-                <div>
-                    <i class="icon"><fa-icon [icon]="faMoon"></fa-icon></i>
-                </div>
-            </li> -->
-            <!-- <li routerLink="/contactos" routerLinkActive="active">Contacto</li> -->
-        </ul>
-
-    </div>
-
-
-</div>
+  <div class="tintas" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+</header>
