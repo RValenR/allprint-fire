@@ -1,7 +1,8 @@
 import { Component, inject } from '@angular/core';
+import { takeUntilDestroyed } from '@angular/core/rxjs-interop';
 import { RouterLink } from '@angular/router';
-import { CLIENTES, DESTACADOS } from '../../datos/contenido';
-import { CatalogoService } from '../../services/catalogo.service';
+import { CLIENTES, DESTACADOS, Destacado } from '../../datos/contenido';
+import { CatalogoService, Producto } from '../../services/catalogo.service';
 import { CotizarComponent } from '../cotizar/cotizar.component';
 import { TarjetaComponent } from '../tarjeta/tarjeta.component';
 
@@ -15,8 +16,19 @@ import { TarjetaComponent } from '../tarjeta/tarjeta.component';
 export class MainComponent {
   catalogo = inject(CatalogoService);
   clientes = CLIENTES;
-  destacados = DESTACADOS.flatMap((d) => {
-    const producto = this.catalogo.producto(d.id);
-    return producto ? [{ ...d, producto }] : [];
-  });
+  destacados: (Destacado & { producto: Producto })[] = [];
+
+  constructor() {
+    this.catalogo.estado.pipe(takeUntilDestroyed()).subscribe(() => {
+      this.destacados = DESTACADOS.flatMap((d) => {
+        const producto = this.catalogo.producto(d.id);
+        return producto ? [{ ...d, producto }] : [];
+      });
+    });
+  }
+
+  /** Las fotos de la portada llevan al catálogo si ese producto ya no existe. */
+  enlace(id: number): string {
+    return this.catalogo.producto(id) ? `/producto/${id}` : '/productos';
+  }
 }

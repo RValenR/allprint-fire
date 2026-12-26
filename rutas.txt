@@ -1,3 +1,4 @@
+/producto/nuevo
 /producto/1
 /producto/29
 /producto/30

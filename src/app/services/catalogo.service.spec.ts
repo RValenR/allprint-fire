@@ -1,3 +1,5 @@
+import { provideHttpClient } from '@angular/common/http';
+import { HttpTestingController, provideHttpClientTesting } from '@angular/common/http/testing';
 import { TestBed } from '@angular/core/testing';
 import { DESTACADOS } from '../datos/contenido';
 import { CatalogoService } from './catalogo.service';
@@ -6,6 +8,7 @@ describe('CatalogoService', () => {
   let catalogo: CatalogoService;
 
   beforeEach(() => {
+    TestBed.configureTestingModule({ providers: [provideHttpClient(), provideHttpClientTesting()] });
     catalogo = TestBed.inject(CatalogoService);
   });
 
@@ -34,5 +37,42 @@ describe('CatalogoService', () => {
     const conFotoNueva = { ...producto, url: producto.url.replace(/\/v\d+\//, '/v1/') };
     expect(catalogo.foto(producto)).toContain('assets/productos/');
     expect(catalogo.foto(conFotoNueva)).toContain('f_auto,q_auto');
+  });
+
+  describe('al actualizar desde la base', () => {
+    const pedido = () =>
+      TestBed.inject(HttpTestingController).expectOne((r) => r.url.endsWith('/api/catalogo'));
+    const producto = { id: 900, nombre: 'Lonas', url: null, descripcion: null, categoria_id: 800 };
+    const nuevos = {
+      parametros: { whatsapp_numero: '593999999999' },
+      categorias: [{ id: 800, nombre: 'Rotulación' }],
+      productos: [producto],
+    };
+
+    it('reemplaza lo guardado por lo que hay en la base', () => {
+      catalogo.actualizar();
+      pedido().flush(nuevos);
+      expect(catalogo.estado.value).toBe('al-dia');
+      expect(catalogo.productos.map((p) => p.id)).toEqual([900]);
+      expect(catalogo.parametros['whatsapp_numero']).toBe('593999999999');
+    });
+
+    it('acepta un producto sin foto y muestra su categoría nueva en Otros', () => {
+      catalogo.actualizar();
+      pedido().flush(nuevos);
+      expect(catalogo.foto(catalogo.productos[0])).toContain('allprint-logo');
+      expect(catalogo.grupoDe(800)?.clave).toBe('otros');
+    });
+
+    it('conserva lo guardado si el servidor falla o responde vacío', () => {
+      const antes = catalogo.productos.length;
+      catalogo.actualizar();
+      pedido().flush('', { status: 500, statusText: 'Error' });
+      expect(catalogo.estado.value).toBe('sin-conexion');
+      catalogo.actualizar();
+      pedido().flush({ parametros: {}, categorias: [], productos: [] });
+      expect(catalogo.estado.value).toBe('sin-conexion');
+      expect(catalogo.productos.length).toBe(antes);
+    });
   });
 });

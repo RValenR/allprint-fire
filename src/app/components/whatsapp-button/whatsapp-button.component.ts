@@ -8,8 +8,11 @@ import { CatalogoService } from '../../services/catalogo.service';
   styleUrl: './whatsapp-button.component.css',
 })
 export class WhatsappButtonComponent {
-  private datos = inject(CatalogoService).parametros;
-  enlace = `https://wa.me/${this.datos['whatsapp_numero']}?text=${encodeURIComponent(
-    this.datos['whatsapp_mensaje'] || 'Hola AllPrint, quiero cotizar.',
-  )}`;
+  private catalogo = inject(CatalogoService);
+
+  get enlace(): string {
+    const p = this.catalogo.parametros;
+    const mensaje = p['whatsapp_mensaje'] || 'Hola AllPrint, quiero cotizar.';
+    return `https://wa.me/${p['whatsapp_numero']}?text=${encodeURIComponent(mensaje)}`;
+  }
 }

@@ -33,8 +33,21 @@
   }
 } @else {
   <div class="contenedor seccion">
-    <h1>No encontramos este producto</h1>
-    <p>Puede que ya no esté en el catálogo.</p>
+    @switch (estado) {
+      @case ('guardado') {
+        <h1>Buscando el producto</h1>
+        <p>Un momento, por favor.</p>
+      }
+      @case ('al-dia') {
+        <h1>No encontramos este producto</h1>
+        <p>Puede que ya no esté en el catálogo.</p>
+      }
+      @case ('sin-conexion') {
+        <h1>No pudimos cargar este producto</h1>
+        <p>Recarga la página en un momento o escríbenos y te ayudamos.</p>
+        <app-cotizar />
+      }
+    }
     <a class="enlace" routerLink="/productos">Ver todos los productos</a>
   </div>
 }

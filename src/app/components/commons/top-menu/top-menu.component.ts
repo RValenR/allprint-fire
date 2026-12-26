@@ -13,9 +13,13 @@ import { CotizarComponent } from '../../cotizar/cotizar.component';
 })
 export class TopMenuComponent implements OnInit {
   private ofertas = inject(OfertaService);
-  mapa = inject(CatalogoService).parametros['maps_ubicacion'];
+  private catalogo = inject(CatalogoService);
   abierto = false;
   hayOferta = false;
+
+  get mapa() {
+    return this.catalogo.parametros['maps_ubicacion'];
+  }
 
   ngOnInit() {
     // "Ofertas" solo aparece en el menú cuando hay una vigente

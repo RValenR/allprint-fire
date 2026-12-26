@@ -2,6 +2,7 @@ import { ChangeDetectorRef, Component, DestroyRef, ElementRef, afterNextRender, 
 import { takeUntilDestroyed } from '@angular/core/rxjs-interop';
 import { FormsModule } from '@angular/forms';
 import { ActivatedRoute, Router, Scroll } from '@angular/router';
+import { combineLatest } from 'rxjs';
 import { CatalogoService, Producto } from '../../services/catalogo.service';
 import { CotizarComponent } from '../cotizar/cotizar.component';
 import { TarjetaComponent } from '../tarjeta/tarjeta.component';
@@ -39,7 +40,7 @@ export class ProductsComponent {
           queueMicrotask(() => this.restaurarPosicion());
         }
       });
-      this.route.queryParamMap.pipe(takeUntilDestroyed(this.destroyRef)).subscribe((q) => {
+      combineLatest([this.route.queryParamMap, this.catalogo.estado]).pipe(takeUntilDestroyed(this.destroyRef)).subscribe(([q]) => {
         const categoria = this.catalogo.categoria(Number(q.get('categoria')));
         this.categoria = categoria?.id ?? null;
         this.grupo = categoria

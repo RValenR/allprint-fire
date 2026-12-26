@@ -2,9 +2,10 @@ import { Component, inject } from '@angular/core';
 import { takeUntilDestroyed } from '@angular/core/rxjs-interop';
 import { Meta, Title } from '@angular/platform-browser';
 import { ActivatedRoute, RouterLink } from '@angular/router';
+import { combineLatest } from 'rxjs';
 import { CotizarComponent } from '../components/cotizar/cotizar.component';
 import { TarjetaComponent } from '../components/tarjeta/tarjeta.component';
-import { CatalogoService, Categoria, Producto } from '../services/catalogo.service';
+import { CatalogoService, Categoria, EstadoCatalogo, Producto } from '../services/catalogo.service';
 
 @Component({
   selector: 'app-product-detail',
@@ -18,19 +19,26 @@ export class ProductDetailComponent {
   private title = inject(Title);
   private meta = inject(Meta);
 
+  estado: EstadoCatalogo = 'guardado';
   producto?: Producto;
   categoria?: Categoria;
   relacionados: Producto[] = [];
 
   constructor() {
-    inject(ActivatedRoute)
-      .paramMap.pipe(takeUntilDestroyed())
-      .subscribe((params) => this.mostrar(Number(params.get('id'))));
+    combineLatest([inject(ActivatedRoute).paramMap, this.catalogo.estado])
+      .pipe(takeUntilDestroyed())
+      .subscribe(([params, estado]) => {
+        this.estado = estado;
+        this.mostrar(Number(params.get('id')));
+      });
   }
 
   private mostrar(id: number) {
     this.producto = this.catalogo.producto(id);
-    if (!this.producto) return;
+    if (!this.producto) {
+      this.title.setTitle('Producto | AllPrint');
+      return;
+    }
     this.categoria = this.catalogo.categoria(this.producto.categoria_id);
     this.relacionados = this.catalogo.relacionados(this.producto);
 

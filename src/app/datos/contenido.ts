@@ -22,7 +22,7 @@ export interface Grupo {
   categorias: number[]; // ids de la base, en el orden en que se muestran
 }
 
-// Una categoría nueva que no esté aquí aparece en el último grupo
+// Una categoría nueva que no esté aquí aparece en un grupo aparte, "Otros servicios"
 export const GRUPOS: Grupo[] = [
   { clave: 'oficina', nombre: 'Documentos y oficina', corto: 'Oficina', color: 'negro', categorias: [1, 9, 20, 16, 21, 26] },
   { clave: 'publicidad', nombre: 'Publicidad y local', corto: 'Publicidad', color: 'magenta', categorias: [5, 2, 17, 10, 8, 25, 23] },

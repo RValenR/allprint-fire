@@ -1,4 +1,7 @@
-import { Injectable } from '@angular/core';
+import { HttpClient } from '@angular/common/http';
+import { Injectable, inject } from '@angular/core';
+import { BehaviorSubject, timeout } from 'rxjs';
+import { environment } from '../../environments/environment';
 import datos from '../datos/catalogo.json';
 import { FOTOS, FOTOS_ENTERAS, GRUPOS, Grupo } from '../datos/contenido';
 
@@ -19,15 +22,63 @@ export interface GrupoConCategorias extends Grupo {
   lista: Categoria[];
 }
 
+interface Datos {
+  parametros: Record<string, string>;
+  categorias: Categoria[];
+  productos: Producto[];
+}
+
+/** guardado: los datos de la última compilación. Luego se piden los de la base. */
+export type EstadoCatalogo = 'guardado' | 'al-dia' | 'sin-conexion';
+
+// Las categorías nuevas aparecen aquí hasta que se les asigne un grupo en contenido.ts
+const OTROS: Grupo = {
+  clave: 'otros',
+  nombre: 'Otros servicios',
+  corto: 'Otros',
+  color: 'negro',
+  categorias: [],
+};
+
 const sinTildes = (texto: string) =>
   texto.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
 
 @Injectable({ providedIn: 'root' })
 export class CatalogoService {
-  readonly parametros: Record<string, string> = datos.parametros;
-  readonly categorias: Categoria[] = datos.categorias;
-  readonly grupos: GrupoConCategorias[] = this.armarGrupos();
-  readonly productos: Producto[] = this.ordenar(datos.productos);
+  private http = inject(HttpClient);
+
+  parametros: Record<string, string> = {};
+  categorias: Categoria[] = [];
+  grupos: GrupoConCategorias[] = [];
+  productos: Producto[] = [];
+  /** Avisa cada vez que cambian los datos. */
+  readonly estado = new BehaviorSubject<EstadoCatalogo>('guardado');
+
+  constructor() {
+    this.usar(datos);
+  }
+
+  /** Trae lo último de la base. Si falla, se quedan los productos guardados. */
+  actualizar() {
+    this.http
+      .get<Datos>(`${environment.apiUrl}/api/catalogo`)
+      .pipe(timeout(20000))
+      .subscribe({
+        next: (nuevos) => {
+          const completos = nuevos?.categorias?.length && nuevos?.productos?.length;
+          if (completos) this.usar(nuevos);
+          this.estado.next(completos ? 'al-dia' : 'sin-conexion');
+        },
+        error: () => this.estado.next('sin-conexion'),
+      });
+  }
+
+  private usar(d: Datos) {
+    this.parametros = { ...this.parametros, ...d.parametros };
+    this.categorias = d.categorias;
+    this.grupos = this.armarGrupos();
+    this.productos = this.ordenar(d.productos.map((p) => ({ ...p, url: (p.url ?? '').trim() })));
+  }
 
   producto(id: number): Producto | undefined {
     return this.productos.find((p) => p.id === id);
@@ -66,6 +117,7 @@ export class CatalogoService {
 
   /** Foto limpia del producto; si no hay recorte para su afiche actual, el afiche. */
   foto(producto: Producto): string {
+    if (!producto.url) return 'assets/images/allprint-logo1.webp';
     return this.tieneRecorte(producto)
       ? `assets/productos/${producto.id}.webp`
       : this.afiche(producto, 700);
@@ -88,21 +140,22 @@ export class CatalogoService {
   private armarGrupos(): GrupoConCategorias[] {
     const conGrupo = new Set(GRUPOS.flatMap((g) => g.categorias));
     const nuevas = this.categorias.filter((c) => !conGrupo.has(c.id));
-    return GRUPOS.map((g, i) => ({
+    const grupos = GRUPOS.map((g) => ({
       ...g,
-      lista: [
-        ...g.categorias
-          .map((id) => this.categorias.find((c) => c.id === id))
-          .filter((c): c is Categoria => !!c),
-        ...(i === GRUPOS.length - 1 ? nuevas : []),
-      ],
+      lista: g.categorias
+        .map((id) => this.categorias.find((c) => c.id === id))
+        .filter((c): c is Categoria => !!c),
     }));
+    if (nuevas.length) grupos.push({ ...OTROS, lista: nuevas });
+    return grupos.filter((g) => g.lista.length);
   }
 
   private ordenar(productos: Producto[]): Producto[] {
     const orden = this.grupos.flatMap((g) => g.lista.map((c) => c.id));
-    return [...productos].sort(
-      (a, b) => orden.indexOf(a.categoria_id) - orden.indexOf(b.categoria_id) || a.id - b.id,
-    );
+    const lugar = (p: Producto) => {
+      const i = orden.indexOf(p.categoria_id);
+      return i < 0 ? orden.length : i;
+    };
+    return [...productos].sort((a, b) => lugar(a) - lugar(b) || a.id - b.id);
   }
 }

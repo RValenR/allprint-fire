@@ -23,7 +23,8 @@
             "assets": [
               "src/favicon.ico",
               "src/apple-touch-icon.png",
-              "src/assets"
+              "src/assets",
+              { "glob": "**/*", "input": "src/servidor", "output": "/" }
             ],
             "styles": [
               "src/styles.css"

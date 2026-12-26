@@ -1,0 +1,7 @@
+# Un producto creado después de compilar la web no tiene su propia carpeta.
+# En ese caso se entrega la página "nuevo", que lo busca en la base.
+RewriteEngine On
+RewriteBase /producto/
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^[0-9]+/?$ nuevo/index.html [L]

@@ -10,8 +10,12 @@ import { CatalogoService } from '../../../services/catalogo.service';
   styleUrl: './footer.component.css',
 })
 export class FooterComponent {
-  datos = inject(CatalogoService).parametros;
+  private catalogo = inject(CatalogoService);
   anio = new Date().getFullYear();
+
+  get datos() {
+    return this.catalogo.parametros;
+  }
 
   /** 593985081616 se muestra como 098 508 1616 */
   get telefono(): string {
