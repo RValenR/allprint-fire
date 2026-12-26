@@ -15,6 +15,7 @@ import { ViewportScroller } from '@angular/common';
 })
 export class ProductsComponent implements OnInit {
   @ViewChild('mainContainer') mainContainer!: ElementRef;
+  @ViewChild('categoriasLista') categoriasLista!: ElementRef<HTMLElement>;
   
   categorias: any[] = [];
   productos: any[] = [];
@@ -69,6 +70,7 @@ export class ProductsComponent implements OnInit {
 
   onCategoryClick(categoriaId: number, shouldScroll: boolean = false): void {
     this.selectedCategoryId = categoriaId;
+    this.mostrarCategoriaActiva(categoriaId);
     this.productosService.getProductosPorCategoria(categoriaId).subscribe({
       next: (data) => {
         this.productos = data;
@@ -83,6 +85,19 @@ export class ProductsComponent implements OnInit {
         }
       },
       error: (err) => console.error('Error cargando productos', err)
+    });
+  }
+
+  // En celular la lista es una franja horizontal: la centra en la categoría elegida
+  private mostrarCategoriaActiva(categoriaId: number): void {
+    if (typeof document === 'undefined') return;
+    setTimeout(() => {
+      const lista = this.categoriasLista?.nativeElement;
+      const item = document.getElementById('category-' + categoriaId);
+      if (!lista || !item) return;
+      const l = lista.getBoundingClientRect();
+      const i = item.getBoundingClientRect();
+      lista.scrollLeft += i.left - l.left - (l.width - i.width) / 2;
     });
   }
 

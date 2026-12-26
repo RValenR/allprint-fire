@@ -262,4 +262,47 @@ body {
     font-weight: 700;
     font-size: 1.5rem;
   }
-  
+
+@media (max-width: 768px) {
+  .interactive-text h1 {
+    font-size: 2rem;
+  }
+
+  .half-container .left {
+    font-size: 17px;
+    font-weight: 400;
+    text-align: left;
+    padding: 10px;
+  }
+
+  .three-parts-container .left,
+  .three-parts-container .right {
+    font-size: 17px;
+  }
+
+  .three-parts-container .left h1,
+  .three-parts-container .right h1 {
+    font-size: 28px;
+  }
+}
+
+@media (max-width: 600px) {
+  .logo-section {
+    padding: 32px 16px;
+  }
+
+  .logo-container {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px 12px;
+  }
+
+  .logo-item {
+    max-width: none;
+    margin: 0;
+  }
+
+  .logo-item h4 {
+    font-size: 1.1rem;
+  }
+}

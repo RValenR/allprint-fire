@@ -353,3 +353,50 @@
     font-size: 2rem;
   }
 }
+
+@media (max-width: 768px) {
+  .interactive-text h1 {
+    font-size: 2rem;
+  }
+
+  .contenedor-principal {
+    margin: 1rem;
+    padding: 1.25rem;
+  }
+
+  .titulo h1 {
+    font-size: 1.5rem;
+    letter-spacing: 0;
+    overflow-wrap: break-word;
+  }
+
+  .descuento {
+    font-size: 1.1rem;
+  }
+
+  .fecha-inicio,
+  .fecha-fin {
+    box-sizing: border-box;
+    width: 100%;
+    height: auto;
+  }
+
+  .fecha-inicio span,
+  .fecha-fin span,
+  .fecha-inicio strong,
+  .fecha-fin strong {
+    font-size: 1.3rem;
+  }
+
+  .parte-imagen,
+  .parte-textos {
+    box-sizing: border-box;
+    width: 100%;
+  }
+
+  .descripcion,
+  .terminos {
+    box-sizing: border-box;
+    min-height: 0;
+  }
+}

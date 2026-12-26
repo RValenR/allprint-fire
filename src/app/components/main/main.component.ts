@@ -130,8 +130,12 @@ export class MainComponent implements OnInit, AfterViewInit{
 
     this.swiper2 = new Swiper(this.swiperRef2.nativeElement, {
       modules: [Navigation, Pagination, Autoplay],
-      slidesPerView: 4, // 4 imágenes por slide
+      slidesPerView: 2, // En celular caben 2 logos
       spaceBetween: 30, // Espacio entre imágenes
+      breakpoints: {
+        600: { slidesPerView: 3 },
+        900: { slidesPerView: 4 }
+      },
       loop: true,
       
       autoplay: { delay: 1500, disableOnInteraction: false },

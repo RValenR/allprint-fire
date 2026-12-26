@@ -72,3 +72,29 @@ body {
   max-width: 100%;
   height: auto;
 }
+
+.form-container {
+  min-width: 0;
+}
+
+.form-container input,
+.form-container textarea {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 100%;
+}
+
+@media (max-width: 768px) {
+  .content-container {
+    flex-direction: column;
+    padding: 0;
+  }
+
+  .image-container {
+    display: none;
+  }
+
+  .full-width-title {
+    font-size: 20px;
+  }
+}

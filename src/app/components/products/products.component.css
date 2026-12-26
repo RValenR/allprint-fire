@@ -232,7 +232,7 @@ aside {
 }
 
 /* Media queries para dispositivos móviles */
-@media screen and (max-width: 768px) {
+@media screen and (max-width: 1024px) {
   .interactive-text h1 {
     font-size: 2rem; /* Tamaño de fuente más pequeño para móviles */
     white-space: normal; /* Permite que el texto se ajuste en varias líneas */
@@ -316,5 +316,37 @@ aside {
   
   .product-description {
     font-size: 14px;
+  }
+}
+
+/* En celular y tablet las listas son una franja que se desliza de lado,
+   para que se vean todas las categorías sin una fila cortada */
+@media screen and (max-width: 1024px) {
+  aside {
+    max-height: none;
+    overflow-x: auto;
+    overflow-y: hidden;
+  }
+
+  .categorias, .productos-lista {
+    flex-wrap: nowrap;
+    justify-content: flex-start;
+    width: max-content;
+    min-width: 100%;
+  }
+
+  .categorias li, .productos-lista li {
+    flex: 0 0 auto;
+    min-width: 0;
+    padding: 14px 16px;
+    white-space: nowrap;
+  }
+
+  .product-image {
+    max-height: 420px;
+  }
+
+  .product-detail-container {
+    box-sizing: border-box;
   }
 }
