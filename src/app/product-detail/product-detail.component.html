@@ -6,7 +6,13 @@
     </div>
     <div class="datos">
       <h1>{{ p.nombre }}</h1>
-      <app-cotizar class="cta" [producto]="p.nombre" />
+      <div class="acciones">
+        <app-agregar-lista [producto]="p" texto="Agregar a mi lista" />
+        <app-cotizar class="cta" texto="Cotizar solo este" [producto]="p.nombre" />
+      </div>
+      @if (lista.tiene(p.id)) {
+        <a class="enlace" routerLink="/cotizacion">Ver mi lista y pedir la cotización</a>
+      }
       <!-- La descripción trae listas: tiene que ir en un div, no en un p -->
       <div class="descripcion" [innerHTML]="p.descripcion"></div>
     </div>

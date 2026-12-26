@@ -1,6 +1,13 @@
-<a [href]="enlace" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp">
-  <svg aria-hidden="true" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M3 21l1.7-5A8.5 8.5 0 1 1 8 19.3z" /><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5" />
-  </svg>
-</a>
+@if (enLista) {
+  <!-- En la página de la lista ya está el botón para enviarla -->
+} @else if (lista.total) {
+  <a class="pildora" routerLink="/cotizacion">Mi lista <b>{{ lista.total }}</b></a>
+} @else {
+  <a class="redondo" [href]="enlace" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp">
+    <svg aria-hidden="true" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M3 21l1.7-5A8.5 8.5 0 1 1 8 19.3z" /><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5" />
+    </svg>
+  </a>
+}
+<span class="aviso" role="status">{{ lista.total ? 'Productos en mi lista: ' + lista.total : '' }}</span>

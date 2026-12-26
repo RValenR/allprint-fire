@@ -11,6 +11,6 @@ export const routes: Routes = [
   { path: 'quienes-somos', component: OurInfoComponent, title: 'Quiénes somos | AllPrint' },
   { path: 'contactanos', component: ContactComponent, title: 'Ofertas | AllPrint' },
   { path: 'productos', component: ProductsComponent, title: 'Productos | AllPrint, imprenta en Quito' },
-  { path: 'cotizacion', component: CotizacionComponent, title: 'Pide tu cotización | AllPrint' },
+  { path: 'cotizacion', component: CotizacionComponent, title: 'Mi lista para cotizar | AllPrint' },
   { path: 'producto/:id', component: ProductDetailComponent }, // pone su propio título
 ];

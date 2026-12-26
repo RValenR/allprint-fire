@@ -16,6 +16,7 @@ export interface Producto {
   url: string;
   descripcion: string | null;
   categoria_id: number;
+  precio?: number | null; // hoy la base no lo tiene: todo es a consultar
 }
 
 export interface GrupoConCategorias extends Grupo {

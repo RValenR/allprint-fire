@@ -3,19 +3,22 @@ import { takeUntilDestroyed } from '@angular/core/rxjs-interop';
 import { Meta, Title } from '@angular/platform-browser';
 import { ActivatedRoute, RouterLink } from '@angular/router';
 import { combineLatest } from 'rxjs';
+import { AgregarListaComponent } from '../components/agregar-lista/agregar-lista.component';
 import { CotizarComponent } from '../components/cotizar/cotizar.component';
 import { TarjetaComponent } from '../components/tarjeta/tarjeta.component';
 import { CatalogoService, Categoria, EstadoCatalogo, Producto } from '../services/catalogo.service';
+import { ListaService } from '../services/lista.service';
 
 @Component({
   selector: 'app-product-detail',
   standalone: true,
-  imports: [RouterLink, CotizarComponent, TarjetaComponent],
+  imports: [RouterLink, AgregarListaComponent, CotizarComponent, TarjetaComponent],
   templateUrl: './product-detail.component.html',
   styleUrl: './product-detail.component.css',
 })
 export class ProductDetailComponent {
   catalogo = inject(CatalogoService);
+  lista = inject(ListaService);
   private title = inject(Title);
   private meta = inject(Meta);
 

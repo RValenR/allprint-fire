@@ -1,6 +1,7 @@
 import { Component, HostListener, OnInit, inject } from '@angular/core';
 import { RouterLink, RouterLinkActive } from '@angular/router';
 import { CatalogoService } from '../../../services/catalogo.service';
+import { ListaService } from '../../../services/lista.service';
 import { OfertaService } from '../../../services/oferta.service';
 import { CotizarComponent } from '../../cotizar/cotizar.component';
 
@@ -14,6 +15,7 @@ import { CotizarComponent } from '../../cotizar/cotizar.component';
 export class TopMenuComponent implements OnInit {
   private ofertas = inject(OfertaService);
   private catalogo = inject(CatalogoService);
+  lista = inject(ListaService);
   abierto = false;
   hayOferta = false;
 

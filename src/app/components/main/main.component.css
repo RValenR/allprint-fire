@@ -44,3 +44,5 @@ h1 em { font-style: normal; color: var(--rojo); }
   .portada app-cotizar { align-self: stretch; }
 }
 @media (prefers-reduced-motion: reduce) { .mosaico img { transition: none; } .mosaico a:hover img { transform: none; } }
+.boton { display: inline-flex; align-items: center; min-height: 52px; padding: 10px 24px; border-radius: 6px; background: var(--negro); color: #fff; font-weight: 700; text-decoration: none; }
+.boton:hover { background: #333; }

@@ -21,6 +21,9 @@
       @if (mapa) {
         <a [href]="mapa" target="_blank" rel="noopener" (click)="cerrar()">Ubícanos</a>
       }
+      <a class="lista" routerLink="/cotizacion" routerLinkActive="activo" (click)="cerrar()">Mi lista
+        @if (lista.total) { <b>{{ lista.total }}</b> }
+      </a>
       <app-cotizar texto="Cotizar" (click)="cerrar()" />
     </nav>
   </div>

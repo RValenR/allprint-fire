@@ -4,13 +4,14 @@ import { FormsModule } from '@angular/forms';
 import { ActivatedRoute, Router, Scroll } from '@angular/router';
 import { combineLatest } from 'rxjs';
 import { CatalogoService, Producto } from '../../services/catalogo.service';
+import { AgregarListaComponent } from '../agregar-lista/agregar-lista.component';
 import { CotizarComponent } from '../cotizar/cotizar.component';
 import { TarjetaComponent } from '../tarjeta/tarjeta.component';
 
 @Component({
   selector: 'app-products',
   standalone: true,
-  imports: [FormsModule, CotizarComponent, TarjetaComponent],
+  imports: [FormsModule, AgregarListaComponent, CotizarComponent, TarjetaComponent],
   templateUrl: './products.component.html',
   styleUrl: './products.component.css',
 })

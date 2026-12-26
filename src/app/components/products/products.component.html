@@ -30,7 +30,10 @@
     @if (productos.length) {
       <div class="rejilla">
         @for (p of productos; track p.id) {
+          <div class="celda">
           <app-tarjeta [producto]="p" [primera]="$index < 8" />
+          <app-agregar-lista [producto]="p" />
+        </div>
         }
       </div>
     } @else {

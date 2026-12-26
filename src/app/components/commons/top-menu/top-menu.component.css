@@ -5,6 +5,8 @@ nav { display: flex; align-items: center; gap: 32px; }
 nav > a { display: inline-flex; align-items: center; min-height: 44px; font-weight: 600; text-decoration: none; border-bottom: 3px solid transparent; }
 nav > a:hover { color: var(--rojo); }
 nav > a.activo { border-color: var(--rojo); }
+nav > a { white-space: nowrap; }
+.lista b { display: inline-grid; place-items: center; min-width: 24px; height: 24px; margin-left: 6px; padding: 0 6px; border-radius: 12px; background: var(--amarillo); color: var(--negro); font-size: .875rem; }
 .hamburguesa { display: none; width: 48px; height: 48px; padding: 0; border: 0; background: none; color: inherit; cursor: pointer; }
 
 /* Barra de control de color, como la de los pliegos impresos */
@@ -15,6 +17,7 @@ nav > a.activo { border-color: var(--rojo); }
 .tintas i:nth-child(4) { flex: 1; background: var(--negro); }
 .tintas i:nth-child(5) { flex: 4; background: var(--rojo); }
 
+@media (max-width: 1000px) { nav { gap: 20px; } .barra { gap: 20px; } }
 @media (max-width: 800px) {
   .logo img { width: 160px; }
   .hamburguesa { display: block; }

@@ -1,14 +1,70 @@
 <div class="contenedor pagina">
-  <div class="texto">
-    <h1>Pide tu cotización</h1>
-    <p>Llena lo que sepas y te lo llevamos escrito a WhatsApp. Ahí puedes adjuntar tu diseño o una foto.</p>
+  <div class="productos">
+    <h1 tabindex="-1">Mi lista para cotizar</h1>
+    <p>Agrega lo que necesitas y te respondemos con los precios por WhatsApp. Ahí puedes adjuntar tu diseño o una foto.</p>
+
+    @if (lista.items.length) {
+      <ul>
+        @for (l of lista.lineas; track l.item.id) {
+          <li [class.retirado]="l.retirado">
+            @if (l.producto; as p) {
+              <img [src]="catalogo.foto(p)" [class.entera]="catalogo.fotoEntera(p)" alt="" width="96" height="72">
+            }
+            <div class="linea">
+              <div class="nombre">
+                @if (l.producto; as p) {
+                  <a [routerLink]="['/producto', p.id]">{{ l.nombre }}</a>
+                } @else {
+                  <span>{{ l.nombre }}</span>
+                }
+                <button type="button" class="texto" [attr.aria-label]="'Quitar ' + l.nombre" (click)="quitar(l.item.id)">Quitar</button>
+              </div>
+              @if (l.retirado) {
+                <p>Ya no está en el catálogo, así que no irá en tu mensaje.</p>
+              } @else {
+                <div class="campos-linea">
+                  <label class="cantidad">Cantidad
+                    <input inputmode="numeric" autocomplete="off" placeholder="Ej. 100" [value]="l.item.cantidad ?? ''"
+                      (input)="ponerCantidad(l.item.id, cantidad)" #cantidad>
+                  </label>
+                  <label>Detalle (opcional)
+                    <input autocomplete="off" placeholder="Tamaño, material, color" [attr.maxlength]="notaMaxima" [value]="l.item.nota"
+                      (input)="lista.cambiar(l.item.id, { nota: nota.value })" #nota>
+                  </label>
+                </div>
+              }
+            </div>
+          </li>
+        }
+      </ul>
+      <div class="pie-lista">
+        <a class="enlace" routerLink="/productos">Agregar más productos</a>
+        <button type="button" class="texto" (click)="vaciar()">Vaciar la lista</button>
+      </div>
+    } @else if (lista.cargada) {
+      <div class="vacia">
+        <p>Tu lista está vacía. Elige productos del catálogo o escribe abajo lo que buscas.</p>
+        <a class="boton" routerLink="/productos">Ver productos</a>
+      </div>
+    }
   </div>
-  <div class="campos">
-    <label>Producto<input name="producto" placeholder="Ej. facturas" [(ngModel)]="datos.producto"></label>
-    <label>Cantidad<input name="cantidad" placeholder="Ej. 12 blocks" [(ngModel)]="datos.cantidad"></label>
-    <label>¿Para cuándo?<input name="fecha" placeholder="Ej. este viernes" [(ngModel)]="datos.fecha"></label>
-    <label>Tamaño, material u otros detalles<textarea name="detalle" rows="4" [(ngModel)]="datos.detalle"></textarea></label>
-    <label>Tu nombre<input name="nombre" autocomplete="name" [(ngModel)]="datos.nombre"></label>
-    <app-cotizar texto="Enviar por WhatsApp" [mensaje]="mensaje" />
+
+  <div class="envio">
+    <label>{{ lista.items.length ? '¿Algo más?' : '¿Qué necesitas?' }}
+      <textarea name="extra" rows="2" maxlength="500" placeholder="Algo que no está en el catálogo u otra indicación" [(ngModel)]="lista.cliente.extra"></textarea>
+    </label>
+    <label>¿Para cuándo?<input name="fecha" maxlength="60" placeholder="Ej. este viernes" [(ngModel)]="lista.cliente.fecha"></label>
+    <label>Tu nombre<input name="nombre" maxlength="60" autocomplete="name" [(ngModel)]="lista.cliente.nombre"></label>
+
+    @if (muyLargo) {
+      <p class="alerta">Tu mensaje es muy largo y podría llegar cortado. Es más seguro copiarlo y pegarlo en el chat.</p>
+    }
+    <app-cotizar texto="Enviar por WhatsApp" [ancho]="true" [mensaje]="lista.mensaje" />
+    <button type="button" class="texto copiar" (click)="copiar()"><span aria-live="polite">{{ textoCopiar }}</span></button>
+
+    <div class="vista">
+      <h2>Así llegará tu mensaje</h2>
+      <p class="burbuja">{{ lista.mensaje }}</p>
+    </div>
   </div>
 </div>
