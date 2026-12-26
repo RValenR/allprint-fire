@@ -17,12 +17,9 @@ export class ContactComponent implements OnInit {
   loading = true;
 
   ngOnInit(): void {
-    this.ofertas.getOfertaDestacada().subscribe({
-      next: (oferta) => {
-        this.oferta = oferta;
-        this.loading = false;
-      },
-      error: () => (this.loading = false),
+    this.ofertas.getOfertaDestacada().subscribe((oferta) => {
+      this.oferta = oferta;
+      this.loading = false;
     });
   }
 }

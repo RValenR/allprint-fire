@@ -46,6 +46,7 @@ export class ProductsComponent {
           ? this.catalogo.grupoDe(categoria.id)?.clave ?? null
           : this.catalogo.grupos.find((g) => g.clave === q.get('grupo'))?.clave ?? null;
         this.filtrar();
+        this.cambios.detectChanges();
         this.mostrarFiltroActivo();
       });
     });

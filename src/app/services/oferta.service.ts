@@ -1,25 +1,24 @@
-import { Injectable } from '@angular/core';
+import { isPlatformBrowser } from '@angular/common';
 import { HttpClient } from '@angular/common/http';
-import { Observable } from 'rxjs';
-import { catchError, map } from 'rxjs/operators';
-import { environment } from '../../environments/environment'; // Importar environment
+import { Injectable, PLATFORM_ID, inject } from '@angular/core';
+import { EMPTY, Observable, of } from 'rxjs';
+import { catchError, map, timeout } from 'rxjs/operators';
+import { environment } from '../../environments/environment';
 
-@Injectable({
-  providedIn: 'root'
-})
+@Injectable({ providedIn: 'root' })
 export class OfertaService {
-  private apiUrl = `${environment.apiUrl}/api/ofertas/destacada`; // Usar variable de entorno
+  private apiUrl = `${environment.apiUrl}/api/ofertas/destacada`;
+  private http = inject(HttpClient);
+  private enNavegador = isPlatformBrowser(inject(PLATFORM_ID));
 
-  constructor(private http: HttpClient) { }
-
+  /** La oferta vigente, o null si no hay o si el servidor no responde. */
   getOfertaDestacada(): Observable<any> {
-    // transferCache: false para ver ofertas nuevas sin volver a compilar la web
-    return this.http.get<any>(this.apiUrl, { transferCache: false }).pipe(
-      map(oferta => (this.estaVigente(oferta) ? oferta : null)),
-      catchError(error => {
-        console.error('Error en OfertaService:', error);
-        throw error;
-      })
+    // Se pide solo en el navegador, para ver ofertas nuevas sin volver a compilar la web
+    if (!this.enNavegador) return EMPTY;
+    return this.http.get<any>(this.apiUrl).pipe(
+      timeout(15000),
+      map((oferta) => (this.estaVigente(oferta) ? oferta : null)),
+      catchError(() => of(null)),
     );
   }
 

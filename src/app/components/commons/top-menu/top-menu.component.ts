@@ -1,5 +1,4 @@
-import { isPlatformBrowser } from '@angular/common';
-import { Component, HostListener, OnInit, PLATFORM_ID, inject } from '@angular/core';
+import { Component, HostListener, OnInit, inject } from '@angular/core';
 import { RouterLink, RouterLinkActive } from '@angular/router';
 import { CatalogoService } from '../../../services/catalogo.service';
 import { OfertaService } from '../../../services/oferta.service';
@@ -14,18 +13,13 @@ import { CotizarComponent } from '../../cotizar/cotizar.component';
 })
 export class TopMenuComponent implements OnInit {
   private ofertas = inject(OfertaService);
-  private enNavegador = isPlatformBrowser(inject(PLATFORM_ID));
   mapa = inject(CatalogoService).parametros['maps_ubicacion'];
   abierto = false;
   hayOferta = false;
 
   ngOnInit() {
     // "Ofertas" solo aparece en el menú cuando hay una vigente
-    if (!this.enNavegador) return;
-    this.ofertas.getOfertaDestacada().subscribe({
-      next: (oferta) => (this.hayOferta = !!oferta),
-      error: () => (this.hayOferta = false),
-    });
+    this.ofertas.getOfertaDestacada().subscribe((oferta) => (this.hayOferta = !!oferta));
   }
 
   @HostListener('document:keydown.escape')

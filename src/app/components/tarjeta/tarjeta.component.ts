@@ -10,7 +10,7 @@ import { CatalogoService, Producto } from '../../services/catalogo.service';
     <a [routerLink]="['/producto', producto.id]">
       <span class="foto">
         <img [src]="catalogo.foto(producto)" [class.entera]="catalogo.fotoEntera(producto)" alt=""
-          loading="lazy" width="600" height="450">
+          [attr.loading]="primera ? 'eager' : 'lazy'" width="600" height="450">
       </span>
       <span class="nombre">{{ producto.nombre }}</span>
       @if (texto) { <span class="texto">{{ texto }}</span> }
@@ -34,6 +34,8 @@ export class TarjetaComponent {
   @Input({ required: true }) producto!: Producto;
   @Input() texto?: string;
   @Input() precio?: string;
+  /** Se ve al abrir la página: su foto se carga sin esperar. */
+  @Input() primera = false;
 
   constructor(public catalogo: CatalogoService) {}
 }

@@ -1,0 +1,7 @@
+{
+  "/api": {
+    "target": "https://allprint-backend.vercel.app",
+    "changeOrigin": true,
+    "secure": true
+  }
+}
