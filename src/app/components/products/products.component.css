@@ -3,8 +3,9 @@
 h1 { font-size: clamp(2rem, 4.5vw, 3rem); }
 .catalogo { display: flex; flex-direction: column; gap: 20px; overflow-anchor: none; }
 
-/* Buscador y filtros: se quedan arriba mientras se desplazan los productos */
-.fijo { position: sticky; top: 0; z-index: 5; display: flex; flex-wrap: wrap; align-items: center; gap: 10px 20px; padding-block: 12px; border-image: linear-gradient(#fff calc(100% - 1px), var(--linea) 0) fill 0 / 0 / 0 100vmax; }
+/* Buscador y filtros: se quedan bajo la cabecera mientras se desplazan los productos */
+.fijo { position: sticky; top: var(--cabecera); z-index: 5; display: flex; flex-wrap: wrap; align-items: center; gap: 10px 20px; padding-block: 12px; border-image: linear-gradient(#fff calc(100% - 1px), var(--linea) 0) fill 0 / 0 / 0 100vmax; }
+.fijo input, .fijo button { scroll-margin-top: 0; }
 .buscar { flex: 0 1 320px; }
 .buscar span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
 input { display: block; width: 100%; height: 48px; padding: 0 14px; border: 2px solid var(--negro); border-radius: 6px; background: #fff; font-weight: 400; }
@@ -28,7 +29,7 @@ input { display: block; width: 100%; height: 48px; padding: 0 14px; border: 2px 
 }
 /* En celular, también acostado, los filtros van en una fila que se desliza de lado */
 @media (max-width: 800px), (max-height: 500px) {
-  .fijo { gap: 6px 12px; padding-block: 10px 8px; }
+  .fijo { top: 0; gap: 6px 12px; padding-block: 10px 8px; }
   .buscar { flex-basis: 240px; }
   .filtros { flex: 1 1 0; flex-wrap: nowrap; min-width: 0; margin-right: calc(-1 * var(--orilla)); padding: 3px var(--orilla) 3px 3px; overflow-x: auto; scrollbar-width: none; }
   .filtros button { flex: none; }

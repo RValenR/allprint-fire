@@ -9,6 +9,7 @@
   --verde: #0b7a3b;
   --gris: #4a4a4a;
   --linea: #dcdcdc;
+  --cabecera: 80px;
 }
 
 *, *::before, *::after { box-sizing: border-box; }
@@ -36,6 +37,8 @@ h1, h2, h3 {
 h2 { font-size: clamp(1.625rem, 3.2vw, 2.25rem); }
 h3 { font-stretch: 110%; letter-spacing: 0; }
 p { margin: 0; }
+/* Al avanzar con el teclado, nada queda escondido bajo la cabecera fija */
+main :is(a, button, input, textarea) { scroll-margin-top: calc(var(--cabecera) + 12px); }
 a { color: inherit; }
 img { max-width: 100%; }
 button, input, textarea { font: inherit; color: inherit; }
@@ -77,9 +80,17 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 .boton-wa svg { flex: none; }
 
 @media (max-width: 800px) {
+  :root { --cabecera: 66px; }
   .contenedor { padding-inline: 16px; }
   .seccion { gap: 24px; padding-block: 40px; }
 }
 @media (max-width: 560px) {
   .portada .boton-wa { display: flex; }
+}
+
+/* La cabecera acompaña al desplazarse. En Productos, en pantallas chicas,
+   deja su lugar al buscador para no tapar la lista. */
+app-top-menu { display: block; position: sticky; top: 0; z-index: 10; }
+@media (max-width: 800px), (max-height: 500px) {
+  app-top-menu:has(~ main .fijo) { position: relative; }
 }

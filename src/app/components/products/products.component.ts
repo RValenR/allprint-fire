@@ -77,7 +77,8 @@ export class ProductsComponent {
 
   private get inicioDeLaLista(): number {
     const catalogo = this.elemento.querySelector('.catalogo')!;
-    return Math.ceil(catalogo.getBoundingClientRect().top + window.scrollY);
+    const barra = parseFloat(getComputedStyle(this.elemento.querySelector('.fijo')!).top) || 0;
+    return Math.ceil(catalogo.getBoundingClientRect().top + window.scrollY - barra);
   }
 
   private recordarPosicion() {

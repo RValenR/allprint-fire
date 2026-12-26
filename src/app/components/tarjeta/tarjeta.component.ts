@@ -18,7 +18,7 @@ import { CatalogoService, Producto } from '../../services/catalogo.service';
     </a>
   `,
   styles: `
-    a { display: flex; flex-direction: column; gap: 10px; color: inherit; text-decoration: none; scroll-margin-top: 190px; }
+    a { display: flex; flex-direction: column; gap: 10px; color: inherit; text-decoration: none; scroll-margin-top: 240px; }
     .foto { display: block; aspect-ratio: 4 / 3; overflow: hidden; background: #fff; border: 1px solid var(--linea); }
     img { display: block; width: 100%; height: 100%; object-fit: cover; transition: transform .25s ease; }
     img.entera { object-fit: contain; padding: 8px; }
