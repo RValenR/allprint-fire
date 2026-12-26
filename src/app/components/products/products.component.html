@@ -1,39 +1,43 @@
 <div class="contenedor pagina">
   <h1>{{ texto.trim() ? 'Resultados' : titulo }}</h1>
 
-  <label class="buscar">
-    Buscar un producto
-    <input type="search" name="buscar" placeholder="Ej. carnets" autocomplete="off" [(ngModel)]="texto" (ngModelChange)="filtrar()">
-  </label>
+  <div class="catalogo">
+    <div class="fijo">
+      <label class="buscar">
+        <span>Buscar un producto</span>
+        <input type="search" name="buscar" placeholder="Buscar, ej. carnets" autocomplete="off" [(ngModel)]="texto" (ngModelChange)="buscar()">
+      </label>
 
-  @if (!texto.trim()) {
-    <div class="filtros" role="group" aria-label="Filtrar por tipo">
-      <button type="button" [attr.aria-pressed]="!grupo" (click)="ir({})">Todos</button>
-      @for (g of catalogo.grupos; track g.clave) {
-        <button type="button" [attr.aria-pressed]="grupo === g.clave" (click)="ir({ grupo: g.clave })">{{ g.corto }}</button>
+      @if (!texto.trim()) {
+        <div class="filtros" role="group" aria-label="Filtrar por tipo">
+          <button type="button" [attr.aria-pressed]="!grupo" (click)="ir({})">Todos</button>
+          @for (g of catalogo.grupos; track g.clave) {
+            <button type="button" [attr.aria-pressed]="grupo === g.clave" (click)="ir({ grupo: g.clave })">{{ g.corto }}</button>
+          }
+        </div>
+        @if (categoriasDelGrupo.length) {
+          <div class="filtros finos" role="group" aria-label="Filtrar por categoría">
+            @for (c of categoriasDelGrupo; track c.id) {
+              <button type="button" [attr.aria-pressed]="categoria === c.id" (click)="ir({ categoria: c.id })">{{ c.nombre }}</button>
+            }
+          </div>
+        }
       }
     </div>
-    @if (categoriasDelGrupo.length) {
-      <div class="filtros finos" role="group" aria-label="Filtrar por categoría">
-        @for (c of categoriasDelGrupo; track c.id) {
-          <button type="button" [attr.aria-pressed]="categoria === c.id" (click)="ir({ categoria: c.id })">{{ c.nombre }}</button>
+
+    <p class="cuenta" aria-live="polite">{{ productos.length }} {{ productos.length === 1 ? 'producto' : 'productos' }}</p>
+
+    @if (productos.length) {
+      <div class="rejilla">
+        @for (p of productos; track p.id) {
+          <app-tarjeta [producto]="p" />
         }
       </div>
+    } @else {
+      <div class="vacio">
+        <p>No encontramos «{{ texto.trim() }}» en el catálogo. Pregúntanos, puede que también lo hagamos.</p>
+        <app-cotizar texto="Preguntar por WhatsApp" [producto]="texto.trim()" />
+      </div>
     }
-  }
-
-  <p class="cuenta" aria-live="polite">{{ productos.length }} {{ productos.length === 1 ? 'producto' : 'productos' }}</p>
-
-  @if (productos.length) {
-    <div class="rejilla">
-      @for (p of productos; track p.id) {
-        <app-tarjeta [producto]="p" />
-      }
-    </div>
-  } @else {
-    <div class="vacio">
-      <p>No encontramos «{{ texto.trim() }}» en el catálogo. Pregúntanos, puede que también lo hagamos.</p>
-      <app-cotizar texto="Preguntar por WhatsApp" [producto]="texto.trim()" />
-    </div>
-  }
+  </div>
 </div>
