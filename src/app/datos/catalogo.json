@@ -11,138 +11,111 @@
  "categorias": [
   {
    "id": 1,
-   "nombre": "Facturas y Retenciones (SRI)",
-   "icono": "fa-solid fa-file-invoice"
+   "nombre": "Facturas y Retenciones (SRI)"
   },
   {
    "id": 2,
-   "nombre": "Señaléticas",
-   "icono": "fa-solid fa-triangle-exclamation"
+   "nombre": "Señaléticas"
   },
   {
    "id": 3,
-   "nombre": "Llaveros y placas",
-   "icono": "fa-solid fa-tag"
+   "nombre": "Llaveros y placas"
   },
   {
    "id": 4,
-   "nombre": "Códigos de Barras",
-   "icono": "fa-solid fa-barcode"
+   "nombre": "Códigos de Barras"
   },
   {
    "id": 5,
-   "nombre": "Roll Ups",
-   "icono": "fa-solid fa-scroll"
+   "nombre": "Roll Ups"
   },
   {
    "id": 6,
-   "nombre": "CD´s DVD´s",
-   "icono": "fa-solid fa-compact-disc"
+   "nombre": "CD´s DVD´s"
   },
   {
    "id": 7,
-   "nombre": "Calendarios",
-   "icono": "fa-solid fa-calendar-days"
+   "nombre": "Calendarios"
   },
   {
    "id": 8,
-   "nombre": "Magnéticos",
-   "icono": "fa-solid fa-window-restore"
+   "nombre": "Magnéticos"
   },
   {
    "id": 9,
-   "nombre": "Sellos de Caucho",
-   "icono": "fa-solid fa-stamp"
+   "nombre": "Sellos de Caucho"
   },
   {
    "id": 10,
-   "nombre": "Adhesivos",
-   "icono": "fa-solid fa-note-sticky"
+   "nombre": "Adhesivos"
   },
   {
    "id": 11,
-   "nombre": "Identificaciones / Carnets",
-   "icono": "fa-solid fa-id-badge"
+   "nombre": "Identificaciones / Carnets"
   },
   {
    "id": 12,
-   "nombre": "Esferos personalizados",
-   "icono": "fa-solid fa-pen-clip"
+   "nombre": "Esferos personalizados"
   },
   {
    "id": 13,
-   "nombre": "MousePads",
-   "icono": "fa-solid fa-computer-mouse"
+   "nombre": "MousePads"
   },
   {
    "id": 14,
-   "nombre": "Estampados",
-   "icono": "fa-brands fa-shirtsinbulk"
+   "nombre": "Estampados"
   },
   {
    "id": 15,
-   "nombre": "Botones Pines Publicitarios",
-   "icono": "fa-brands fa-product-hunt"
+   "nombre": "Botones Pines Publicitarios"
   },
   {
    "id": 16,
-   "nombre": "Impresión, copiado, anillado",
-   "icono": "fa-solid fa-book"
+   "nombre": "Impresión, copiado, anillado"
   },
   {
    "id": 17,
-   "nombre": "Material POP",
-   "icono": "fa-solid fa-money-check-dollar"
+   "nombre": "Material POP"
   },
   {
    "id": 18,
-   "nombre": "Cuadernos y Agendas",
-   "icono": "fa-solid fa-address-book"
+   "nombre": "Cuadernos y Agendas"
   },
   {
    "id": 19,
-   "nombre": "Jarros Impresos (Personalizados)",
-   "icono": "fa-solid fa-beer-mug-empty"
+   "nombre": "Jarros Impresos (Personalizados)"
   },
   {
    "id": 20,
-   "nombre": "Papelería en General",
-   "icono": "fa-solid fa-paperclip"
+   "nombre": "Papelería en General"
   },
   {
    "id": 21,
-   "nombre": "Boletos para rifas o eventos",
-   "icono": "fa-solid fa-ticket"
+   "nombre": "Boletos para rifas o eventos"
   },
   {
    "id": 22,
-   "nombre": "Adhesivo Textil",
-   "icono": "fa-solid fa-note-sticky"
+   "nombre": "Adhesivo Textil"
   },
   {
    "id": 23,
-   "nombre": "Cajas Packing",
-   "icono": "fa-solid fa-box-archive"
+   "nombre": "Cajas Packing"
   },
   {
    "id": 24,
-   "nombre": "Artículos Sublimados",
-   "icono": "fa-solid fa-shirt"
+   "nombre": "Artículos Sublimados"
   },
   {
    "id": 25,
-   "nombre": "Vinil Normal y Textil",
-   "icono": "fa-solid fa-film"
+   "nombre": "Vinil Normal y Textil"
   },
   {
    "id": 26,
-   "nombre": "Escaneado o Digitalización de Documentos",
-   "icono": "fa-solid fa-copy"
+   "nombre": "Escaneado o Digitalización de Documentos"
   },
   {
    "id": 27,
-   "nombre": "Personalización con Foil",
-   "icono": "fa-solid fa-vest-patches"
+   "nombre": "Personalización con Foil"
   }
  ],
  "productos": [
@@ -154,45 +127,10 @@
    "categoria_id": 1
   },
   {
-   "id": 29,
-   "nombre": "Notas de Venta",
-   "url": "https://res.cloudinary.com/dccqhdsmt/image/upload/v1748031757/Nota_de_Venta.png",
-   "descripcion": "Documentos comerciales que respaldan una transacción, especialmente cuando no se requiere emitir factura. Se ofrecen en diferentes formatos, impresos en papel químico o bond, y disponibles desde una docena.",
-   "categoria_id": 1
-  },
-  {
-   "id": 30,
-   "nombre": "Documentos Contables Personalizados",
-   "url": "https://res.cloudinary.com/dccqhdsmt/image/upload/v1748031666/Documentos_Contables.png",
-   "descripcion": "Cualquier otro tipo de documento contable solicitado por el cliente, diseñado e impreso según especificaciones particulares. Incluye formularios, recibos, comprobantes, etc.",
-   "categoria_id": 1
-  },
-  {
    "id": 2,
    "nombre": "Señaléticas",
    "url": "https://res.cloudinary.com/dccqhdsmt/image/upload/v1747691377/Se%C3%B1al%C3%A9ticas.jpg",
    "descripcion": "Ofrecemos señalética ligera para oficinas o interiores, confeccionadas en Sintra de 3 mm o econopvc, acrílico blanco o trasparente, etc.\r\n<ul>\r\n  <li>Impresión en laser con protección U.V. (Durabilidad máxima del producto).</li>\r\n</ul>\r\nSe entrega con cinta doble faz para fácil instalación o con botones decorativos en caso de la señalética en acrílico.\r\n",
-   "categoria_id": 2
-  },
-  {
-   "id": 31,
-   "nombre": "Señalética de Seguridad",
-   "url": "https://res.cloudinary.com/dccqhdsmt/image/upload/v1748031351/SE%C3%91ALETICA_DE_SEGURIDAD.png",
-   "descripcion": "Diseñamos e imprimimos señalética de seguridad personalizada para todo tipo de espacios: industrial, comercial o institucional. Nuestros letreros cumplen con normativas vigentes, son duraderos, de alta visibilidad y fabricados en materiales resistentes para interiores o exteriores. ¡Aumenta la seguridad de tu entorno con señalización profesional y clara!",
-   "categoria_id": 2
-  },
-  {
-   "id": 32,
-   "nombre": "Señalética Direccional",
-   "url": "https://res.cloudinary.com/dccqhdsmt/image/upload/v1748031499/Se%C3%B1aletica_direccional.png",
-   "descripcion": "Imprimimos señalética informativa clara y funcional para orientar a clientes, visitantes y personal dentro de cualquier espacio. Personalizamos cada diseño según tu marca y necesidades, con materiales duraderos y acabados profesionales. Ideal para oficinas, centros comerciales, instituciones y eventos. ¡Comunica mejor con señalización que guía!",
-   "categoria_id": 2
-  },
-  {
-   "id": 33,
-   "nombre": "Señalética Informativa",
-   "url": "https://res.cloudinary.com/dccqhdsmt/image/upload/v1748031617/se%C3%B1aletica_informativa.png",
-   "descripcion": "Facilita la orientación y mejora la experiencia de tus visitantes con señalética informativa a medida. Diseñamos e imprimimos letreros que comunican de forma clara y estética, adaptados a la identidad visual de tu negocio. Perfectos para indicar áreas, servicios, rutas o instrucciones dentro de espacios públicos o privados. ¡Organiza tu entorno con estilo y funcionalidad!",
    "categoria_id": 2
   },
   {
@@ -217,24 +155,10 @@
    "categoria_id": 4
   },
   {
-   "id": 34,
-   "nombre": "Etiquetas Personalizadas con Datos Variables",
-   "url": "https://res.cloudinary.com/dccqhdsmt/image/upload/v1748031130/Codigos_perzonalizados.png",
-   "descripcion": "Cada etiqueta puede tener un código distinto y datos específicos (como números de serie, fechas, nombres, etc.), ideal para inventarios, trazabilidad o personalización de productos.",
-   "categoria_id": 4
-  },
-  {
    "id": 6,
    "nombre": "Roll ups",
    "url": "https://res.cloudinary.com/dccqhdsmt/image/upload/v1747691896/Rollups.jpg",
    "descripcion": "Ofrecemos rollups de 200 x 80 cm o de escritorio tamaño A4.\r\n<ul>\r\n  <li> Estructura de aluminio con funda de transporte, duraderos y reusables, la lona de impresión es de 13oz calidad AAA.</li>\r\n</ul>\r\n",
-   "categoria_id": 5
-  },
-  {
-   "id": 35,
-   "nombre": "Rollups de Escritorio Tamaño A4",
-   "url": "https://res.cloudinary.com/dccqhdsmt/image/upload/v1748031042/Rollups_de_Escritorio_Tama%C3%B1o_A4.png",
-   "descripcion": "Versión compacta del rollup, perfecta para mostradores, escritorios o vitrinas. Proporciona una solución publicitaria portátil y elegante para espacios pequeños..",
    "categoria_id": 5
   },
   {
@@ -245,24 +169,10 @@
    "categoria_id": 6
   },
   {
-   "id": 36,
-   "nombre": "Etiquetas para Discos",
-   "url": "https://res.cloudinary.com/dccqhdsmt/image/upload/v1748030962/Etiquetas_para_discos.png",
-   "descripcion": "Personalizamos e imprimimos etiquetas adhesivas para discos (CD/DVD) con diseños profesionales y acabados de alta calidad. Ideales para presentaciones, catálogos, respaldo de archivos o contenido multimedia. Ofrecemos opciones a todo color, con corte preciso y adhesivo duradero. ¡Dale identidad y presentación a tus discos!",
-   "categoria_id": 6
-  },
-  {
    "id": 8,
    "nombre": "Calendarios",
    "url": "https://res.cloudinary.com/dccqhdsmt/image/upload/v1747692177/Calendarios.jpg",
    "descripcion": "Ofrecemos confección de calendarios en variados modelos: triangulares, tipo poster, anillados, de bolsillo, en jarros, rocas, vidrio, mousepads, etc., en sistema láser de excelente calidad a full color.\r\nImpresos a full color desde una docena en cartulina de 300gr con opción de laminado plástico sin límite de fotos o logos de su negocio.\r\n<ul>\r\n  <li> Calendarios triangulares de un solo cuerpo de 10x20 cm por lado, en cartulina gruesa de 300 gr a full color.</li>\r\n  <li> Calendarios triangulares de escritorio con anillado metálico, 6 hojas (12 páginas), con logos y publicidad de su negocio.</li>\r\n  <li> Calendario tipo poster de 30 x 40 cm, en cartulina gruesa de 300 gr, a full color, sin santoral con perforación superior.</li>\r\n  <li> Poster de 33x48cm full color con perforación superior.</li>\r\n  <li> De bolsillo 9x5cm full color tiro y retiro (mínimo 100 unidades). </li>\r\n  <li> Calendario sublimado en mousepad de 19x21 cm durable lavable personalizado.</li>\r\n  <li> POP, calendario en: mousepads, jarros, rocas, porta retratos, placas con calendario del año respectivo.</li>\r\n\r\n</ul>\r\n",
-   "categoria_id": 7
-  },
-  {
-   "id": 37,
-   "nombre": "Calendarios Colgantes",
-   "url": "https://res.cloudinary.com/dccqhdsmt/image/upload/v1748030864/Calendariso_Colgantes.png",
-   "descripcion": "Diseñamos e imprimimos calendarios colgantes personalizados ideales para oficinas, negocios y regalos corporativos. Con acabados profesionales, espacio para branding y opciones de diseño a todo color, son una herramienta útil y decorativa que mantiene tu marca visible todo el año. ¡Organiza el tiempo con estilo y promoción!",
    "categoria_id": 7
   },
   {
@@ -287,31 +197,10 @@
    "categoria_id": 10
   },
   {
-   "id": 38,
-   "nombre": "Adhesivos Transparentes",
-   "url": "https://res.cloudinary.com/dccqhdsmt/image/upload/v1747692544/Adhesivos_2.jpg",
-   "descripcion": "Imprimimos adhesivos transparentes personalizados con calidad profesional, perfectos para vitrinas, envases, señalización o decoración. Resistentes al agua y al sol, ideales para interiores y exteriores. Su acabado limpio y discreto permite destacar tu diseño sin fondo visible. ¡Elegancia y versatilidad en cada impresión!",
-   "categoria_id": 10
-  },
-  {
-   "id": 39,
-   "nombre": "Etiqueta con Código de Barras",
-   "url": "https://res.cloudinary.com/dccqhdsmt/image/upload/v1747692542/Adhesivos_3.jpg",
-   "descripcion": "Imprimimos etiquetas adhesivas con código de barras personalizadas, listas para aplicar en productos, cajas o inventarios. Fabricadas con materiales resistentes y adhesivo duradero, compatibles con lectores estándar. Ideales para control logístico, trazabilidad y gestión comercial. ¡Precisión y funcionalidad en cada etiqueta!",
-   "categoria_id": 10
-  },
-  {
    "id": 12,
    "nombre": "Identificaciones / Carnets",
    "url": "https://res.cloudinary.com/dccqhdsmt/image/upload/v1747692715/Identificaciones_Carnets_1.jpg",
    "descripcion": "Ofrecemos Credenciales en PVC tipo tarjeta de crédito, a full color, impresos a un lado o dos lados, pueden ir logos, fotos, códigos de barras o QR. La impresión es de la mejor calidad con una película adicional UV de protección.\r\n<ul>\r\n  <li> Se realizan también tarjetones para eventos o ferias.</li>\r\n  <li> Cordones llanos o personalizados con mosquetón metálico o tipo lagarto. </li>\r\n  <li> Porta credenciales rígidos horizontales y verticales.</li>\r\n</ul>\r\n",
-   "categoria_id": 11
-  },
-  {
-   "id": 40,
-   "nombre": "Cintas/Cordones para Identificación",
-   "url": "https://res.cloudinary.com/dccqhdsmt/image/upload/v1747692714/Identificaciones_Carnets_2.jpg",
-   "descripcion": "Fabricamos cordones personalizados para credenciales e identificaciones, ideales para empresas, eventos, instituciones y más. Disponibles en variedad de colores, anchos y con impresión de tu logo o mensaje. Resistentes, cómodos y con broches de alta calidad. ¡Una forma práctica y profesional de llevar tu identidad siempre visible!",
    "categoria_id": 11
   },
   {
@@ -322,13 +211,6 @@
    "categoria_id": 12
   },
   {
-   "id": 41,
-   "nombre": "Esferos Multifunción Personalizados",
-   "url": "https://res.cloudinary.com/dccqhdsmt/image/upload/v1748030370/esfero_multifuncion.png",
-   "descripcion": "Ofrecemos esferos multifunción personalizados ideales para promociones, regalos corporativos o uso empresarial. Combinan escritura con otras funciones como puntero táctil, linterna, nivel o destornillador, según el modelo. Personalízalos con tu logo y haz que tu marca destaque con un artículo útil, elegante y versátil. ¡Promociona con estilo e innovación!",
-   "categoria_id": 12
-  },
-  {
    "id": 14,
    "nombre": "Mouse Pads",
    "url": "https://res.cloudinary.com/dccqhdsmt/image/upload/v1747692982/Mouse_Pads.jpg",
@@ -336,31 +218,10 @@
    "categoria_id": 13
   },
   {
-   "id": 42,
-   "nombre": "Mouse Pads Gamers Personalizados",
-   "url": "https://res.cloudinary.com/dccqhdsmt/image/upload/v1748029912/MOuse_pad_gamer.png",
-   "descripcion": "Imprimimos mouse pads gamers personalizados con diseños vibrantes y superficies optimizadas para precisión y velocidad. Fabricados con materiales de alta calidad, base antideslizante y bordes reforzados para mayor durabilidad. Ideales para jugadores exigentes o marcas que quieren destacarse en el mundo gaming. ¡Lleva tu estilo al campo de batalla!",
-   "categoria_id": 13
-  },
-  {
    "id": 15,
    "nombre": "Estampados",
    "url": "https://res.cloudinary.com/dccqhdsmt/image/upload/v1747693142/Estampados.jpg",
    "descripcion": "Ofrecemos estampado publicitario sin límite de colores.\r\n<ul>\r\n  <li> Tamaño máximo 40x30cm </li>\r\n  <li> Para camisetas el estampado es por transfer ya sea para camisetas de polialgodón o poliéster, en este caso el cliente provee la camiseta si necesita pequeñas cantidades.</li>\r\n  <li> Gorras de malla o cerradas de gabardina.</li>\r\n  <li> Manillas tipo pulseras para eventos o ferias.</li>\r\n  <li> Cordones para credenciales.</li>\r\n  <li> Etiquetas para ropa.</li>\r\n</ul>\r\n",
-   "categoria_id": 14
-  },
-  {
-   "id": 43,
-   "nombre": "Gorras de Malla Estampadas",
-   "url": "https://res.cloudinary.com/dccqhdsmt/image/upload/v1748029774/GORRA_DE_MALLA.png",
-   "descripcion": "Personalizamos gorras de malla con estampados duraderos y diseños únicos para marcas, eventos, equipos o uso diario. Ligeras, frescas y cómodas, ideales para días soleados y promoción de alto impacto. Disponibles en varios colores y estilos. ¡Viste tu marca con actitud y estilo!",
-   "categoria_id": 14
-  },
-  {
-   "id": 44,
-   "nombre": "Gorras de Gabardina Estampadas",
-   "url": "https://res.cloudinary.com/dccqhdsmt/image/upload/v1748029710/gorra_gabardina.png",
-   "descripcion": "Ofrecemos gorras de gabardina personalizadas con estampados de alta calidad, perfectas para promociones, uniformes o regalos corporativos. Confeccionadas en tela resistente y elegante, brindan un acabado premium y mayor durabilidad. Disponibles en varios colores y estilos. ¡Haz que tu marca se vea bien, donde sea que vaya!",
    "categoria_id": 14
   },
   {
@@ -385,6 +246,188 @@
    "categoria_id": 17
   },
   {
+   "id": 19,
+   "nombre": "Cuadernos y Agendas",
+   "url": "https://res.cloudinary.com/dccqhdsmt/image/upload/v1747693794/Cuadernos_y_Agendas_1.jpg",
+   "descripcion": "Ofrecemos cuadernos de pasta dura, empresariales con anillado metálico segmentado o continuo, pueden llevar insertos impresos en couche de 150gr brillante o mate, los interiores en bond de 75gr, la pasta es plastificada lo que le da mayor durabilidad.\r\n<ul>\r\n  <li>Cantidad mínima una docena.</li>\r\n  <li>Al ser impresión digital cada cuaderno puede ser personalizado con el nombre del destinatario.</li>\r\n  <li>Pasta dura de 2mm.</li>\r\n  <li>Para cotizar se requiere saber:\r\n    <ul>\r\n      <li>Cantidad de cuadernos.</li>\r\n      <li>Tamaño máximo A4 (Estándar A5).</li>\r\n      <li>Número de páginas.</li>\r\n      <li>Número de Insertos (si el cliente requiere).</li>\r\n    </ul>\r\n  </li>\r\n  <li>Cada cuaderno puede ser personalizado individualmente sin cargos adicionales.</li>\r\n</ul>\r\n",
+   "categoria_id": 18
+  },
+  {
+   "id": 20,
+   "nombre": "Jarros Impresos (Personalizados)",
+   "url": "https://res.cloudinary.com/dccqhdsmt/image/upload/v1747693936/Jarros_Impresos_Personalizados_1.jpg",
+   "descripcion": "Ofrecemos jarros sublimados de excelente calidad triple “A” desde una unidad.\r\nTotalmente personalizados, cada jarro puede tener una información distinta sin costos adicionales.\r\nLa sublimación se la realiza con tintas HG/HD premium que realzan las imágenes fotos o logotipos.\r\n<ul>\r\n  <li> Tipo de impresión por sublimación.</li>\r\n  <li> Variedad de modelos (Solicite catálogo)</li>\r\n  <li> Personalización individual (cada jarro con un nombre) sin cargos adicionales.</li>\r\n</ul>\r\n",
+   "categoria_id": 19
+  },
+  {
+   "id": 21,
+   "nombre": "Papelería en General",
+   "url": "https://res.cloudinary.com/dccqhdsmt/image/upload/v1747694094/Papeler%C3%ADa_en_General_1.jpg",
+   "descripcion": "Ofrecemos papelería en general impresa en laser, desde bajas cantidades, no imprima miles solo lo que necesite.\r\n<ul>\r\n  <li> Tarjetas de presentación: realizamos tarjetas de presentación en impresión láser de la mejor calidad Xerox, en nuestro sistema no necesita realizar por millares.</li>\r\n</ul>\r\nCantidad mínima 100 unidades, el material es en Couche / Marfiliza de 300gr. Se puede laminar con plástico mate o brillante, la tarjeta puede contener logos, códigos QR, etc. sin valores adicionales.\r\n<ul>\r\n  <li> Sobres Impresos: ofrecemos impresión en sobre armado a full color, sobres IDEAL tipo manila blanco o color manila, tamaño carta, oficio, invitación o F2/F3/F4/F5/F6.</li>\r\n</ul>\r\nPersonalizados con datos variables, código de barras, QR, etc.\r\nDescripción de tamaños de sobres disponibles:\r\nF1 16X23 cm / F2 19x26 cm / F3 23x34 cm / F4 25x34 cm / F5 27.5x37 cm / F6 30x42 cm / Oficio: 24x11 cm / Invitación: 17x13 cm / Esquela: 11.5 x 17.5 cm.\r\n\r\n<ul>\r\n  <li> Hojas membretadas a full color en bond de 75gr, cantidad mínima 100 unidades.</li>\r\n  <li> Carpetas de 32x45 cm (abierto), impresas en couche de 300gr, laminadas mate o brillante, bolsillo impreso o simple. Cantidad mínima una docena </li>\r\n  <li> Menús para Restaurantes: de un solo cuerpo o anillados de varias páginas, impresos en couche de 300gr, laminado mate o brillante, enmicado en 250mc (máxima durabilidad)</li>\r\n  <li> Folletos / Revistas: en variados tamaños impresos en couche de 150gr, impresión desde bajas cantidades, terminado anillado o grapado, cantidad mínima 1 unidad.</li>\r\n  <li> Dípticos – Trípticos: impresos en couche de 150gr, tamaño personalizado, a full color, tiro y retiro. Se entrega cortados y doblados, cantidad mínima 10 unidades.</li>\r\n  <li> Impresión Digital de libros, en láser (blanco y negro o color), interiores en bond de 75gr, pasta laminada en plegable de 320gr, se recibe archivo en formato PDF.</li>\r\n</ul>\r\n",
+   "categoria_id": 20
+  },
+  {
+   "id": 22,
+   "nombre": "Boletos para rifas o eventos",
+   "url": "https://res.cloudinary.com/dccqhdsmt/image/upload/v1747694413/Boletos_para_rifas_o_eventos.jpg",
+   "descripcion": "Ofrecemos talonarios o blocks de boletos para eventos, actos solidarios, rifas, etc.\r\n<ul>\r\n  <li> Con doble numeración a full color microperforado sin límite de color o logos.</li>\r\n  <li> La impresión puede ser en papel bond de 75gr o en couche de 150gr </li>\r\n</ul>\r\nSE REALIZA CON AUTORIZACIÓN DEL SRI PARA ESPECTÁCULOS PÚBLICOS.\r\n<ul>\r\n  <li> Doble numerado, con talonario desprendible microperforado.</li>\r\n  <li> Marca de agua o códigos QR o de barras para seguridad. </li>\r\n</ul>\r\n",
+   "categoria_id": 21
+  },
+  {
+   "id": 23,
+   "nombre": "Adhesivo Textil",
+   "url": "https://res.cloudinary.com/dccqhdsmt/image/upload/v1747694496/Adhesivo_Textil.jpg",
+   "descripcion": "Ofrecemos adhesivo textil para marcado de prendas, para escuelas, colegios o para uso en general, resistente a lavado y de fácil aplicación con una plancha doméstica.\r\nPara costos es necesario saber cantidad y tamaño.\r\n<ul>\r\n  <li> Sin limite de colores, logos o imágenes.</li>\r\n</ul>\r\n",
+   "categoria_id": 22
+  },
+  {
+   "id": 24,
+   "nombre": "Cajas Packing",
+   "url": "https://res.cloudinary.com/dccqhdsmt/image/upload/v1747694589/Cajas_Packing.jpg",
+   "descripcion": "Ofrecemos la confección de cajas en tamaños personalizados realizadas en cartulina de 300gr., plastificadas con impresión a full color, vienen cortadas troqueladas y armadas, listas para su uso.\r\nPodemos realizar desde una docena a grandes cantidades, el contenido de la impresión de la caja puede ser:  logos, fotografías, descripción, códigos de barras, QR, etc.\r\n<ul>\r\n  <li> Tiempo de entrega depende de la cantidad.</li>\r\n  <li> Impresión láser a full color.</li>\r\n  <li> Plastificado mate o brillante.</li>\r\n  <li> Troquelado digital, cantidad mínima una docena.</li>\r\n</ul>\r\n",
+   "categoria_id": 23
+  },
+  {
+   "id": 25,
+   "nombre": "Artículos Sublimados",
+   "url": "https://res.cloudinary.com/dccqhdsmt/image/upload/v1747694662/Art%C3%ADculos_Sublimados.jpg",
+   "descripcion": "Ofrecemos artículos publicitarios impresos a full color en sistema de sublimación totalmente personalizados.\r\n<ul>\r\n  <li> Jarros, tomatodos, termos, vasos.</li>\r\n  <li> Rocas, placas, porta retratos.</li>\r\n  <li> Rompecabezas, magnéticos, reglas, etc.</li>\r\n</ul>\r\n",
+   "categoria_id": 24
+  },
+  {
+   "id": 26,
+   "nombre": "Vinil Normal y Textil",
+   "url": "https://res.cloudinary.com/dccqhdsmt/image/upload/v1747694729/Vinil_Normal_y_Textil.jpg",
+   "descripcion": "Ofrecemos estampado con vinil textil en toda clase de prendas: camisetas, gorras, mandiles, cintas, etc.\r\nTenemos variedad de vinilos y colores a su disposición.\r\n<ul>\r\n  <li> Glitter, tipo gamusa, metalizados.</li>\r\n  <li> Cantidad mínima 1 Docena.nota </li>\r\n</ul>\r\n",
+   "categoria_id": 25
+  },
+  {
+   "id": 27,
+   "nombre": "Escaneado o Digitalización de Documentos",
+   "url": "https://res.cloudinary.com/dccqhdsmt/image/upload/v1747694822/Escaneado_o_Digitalizaci%C3%B3n_de_Documentos.jpg",
+   "descripcion": "Escaneado de libros o documentos varios con exportación a PFD, Doc, Xps, con optimización para envío vía Web.",
+   "categoria_id": 26
+  },
+  {
+   "id": 28,
+   "nombre": "Personalización con Foil",
+   "url": "https://res.cloudinary.com/dccqhdsmt/image/upload/v1747694901/Personalizaci%C3%B3n_con_Foil.jpg",
+   "descripcion": "Le ofrecemos personalización con foil tipo pan de oro y/o metalizado, para invitaciones de bautizos, matrimonios o eventos en general.\r\n<ul>\r\n  <li> Impresión en materiales finos de hasta 280gr.</li>\r\n  <li> Adhesivos troquelados y personalizados con foil.</li>\r\n</ul>\r\n",
+   "categoria_id": 27
+  },
+  {
+   "id": 29,
+   "nombre": "Notas de Venta",
+   "url": "https://res.cloudinary.com/dccqhdsmt/image/upload/v1748031757/Nota_de_Venta.png",
+   "descripcion": "Documentos comerciales que respaldan una transacción, especialmente cuando no se requiere emitir factura. Se ofrecen en diferentes formatos, impresos en papel químico o bond, y disponibles desde una docena.",
+   "categoria_id": 1
+  },
+  {
+   "id": 30,
+   "nombre": "Documentos Contables Personalizados",
+   "url": "https://res.cloudinary.com/dccqhdsmt/image/upload/v1748031666/Documentos_Contables.png",
+   "descripcion": "Cualquier otro tipo de documento contable solicitado por el cliente, diseñado e impreso según especificaciones particulares. Incluye formularios, recibos, comprobantes, etc.",
+   "categoria_id": 1
+  },
+  {
+   "id": 31,
+   "nombre": "Señalética de Seguridad",
+   "url": "https://res.cloudinary.com/dccqhdsmt/image/upload/v1748031351/SE%C3%91ALETICA_DE_SEGURIDAD.png",
+   "descripcion": "Diseñamos e imprimimos señalética de seguridad personalizada para todo tipo de espacios: industrial, comercial o institucional. Nuestros letreros cumplen con normativas vigentes, son duraderos, de alta visibilidad y fabricados en materiales resistentes para interiores o exteriores. ¡Aumenta la seguridad de tu entorno con señalización profesional y clara!",
+   "categoria_id": 2
+  },
+  {
+   "id": 32,
+   "nombre": "Señalética Direccional",
+   "url": "https://res.cloudinary.com/dccqhdsmt/image/upload/v1748031499/Se%C3%B1aletica_direccional.png",
+   "descripcion": "Imprimimos señalética informativa clara y funcional para orientar a clientes, visitantes y personal dentro de cualquier espacio. Personalizamos cada diseño según tu marca y necesidades, con materiales duraderos y acabados profesionales. Ideal para oficinas, centros comerciales, instituciones y eventos. ¡Comunica mejor con señalización que guía!",
+   "categoria_id": 2
+  },
+  {
+   "id": 33,
+   "nombre": "Señalética Informativa",
+   "url": "https://res.cloudinary.com/dccqhdsmt/image/upload/v1748031617/se%C3%B1aletica_informativa.png",
+   "descripcion": "Facilita la orientación y mejora la experiencia de tus visitantes con señalética informativa a medida. Diseñamos e imprimimos letreros que comunican de forma clara y estética, adaptados a la identidad visual de tu negocio. Perfectos para indicar áreas, servicios, rutas o instrucciones dentro de espacios públicos o privados. ¡Organiza tu entorno con estilo y funcionalidad!",
+   "categoria_id": 2
+  },
+  {
+   "id": 34,
+   "nombre": "Etiquetas Personalizadas con Datos Variables",
+   "url": "https://res.cloudinary.com/dccqhdsmt/image/upload/v1748031130/Codigos_perzonalizados.png",
+   "descripcion": "Cada etiqueta puede tener un código distinto y datos específicos (como números de serie, fechas, nombres, etc.), ideal para inventarios, trazabilidad o personalización de productos.",
+   "categoria_id": 4
+  },
+  {
+   "id": 35,
+   "nombre": "Rollups de Escritorio Tamaño A4",
+   "url": "https://res.cloudinary.com/dccqhdsmt/image/upload/v1748031042/Rollups_de_Escritorio_Tama%C3%B1o_A4.png",
+   "descripcion": "Versión compacta del rollup, perfecta para mostradores, escritorios o vitrinas. Proporciona una solución publicitaria portátil y elegante para espacios pequeños..",
+   "categoria_id": 5
+  },
+  {
+   "id": 36,
+   "nombre": "Etiquetas para Discos",
+   "url": "https://res.cloudinary.com/dccqhdsmt/image/upload/v1748030962/Etiquetas_para_discos.png",
+   "descripcion": "Personalizamos e imprimimos etiquetas adhesivas para discos (CD/DVD) con diseños profesionales y acabados de alta calidad. Ideales para presentaciones, catálogos, respaldo de archivos o contenido multimedia. Ofrecemos opciones a todo color, con corte preciso y adhesivo duradero. ¡Dale identidad y presentación a tus discos!",
+   "categoria_id": 6
+  },
+  {
+   "id": 37,
+   "nombre": "Calendarios Colgantes",
+   "url": "https://res.cloudinary.com/dccqhdsmt/image/upload/v1748030864/Calendariso_Colgantes.png",
+   "descripcion": "Diseñamos e imprimimos calendarios colgantes personalizados ideales para oficinas, negocios y regalos corporativos. Con acabados profesionales, espacio para branding y opciones de diseño a todo color, son una herramienta útil y decorativa que mantiene tu marca visible todo el año. ¡Organiza el tiempo con estilo y promoción!",
+   "categoria_id": 7
+  },
+  {
+   "id": 38,
+   "nombre": "Adhesivos Transparentes",
+   "url": "https://res.cloudinary.com/dccqhdsmt/image/upload/v1747692544/Adhesivos_2.jpg",
+   "descripcion": "Imprimimos adhesivos transparentes personalizados con calidad profesional, perfectos para vitrinas, envases, señalización o decoración. Resistentes al agua y al sol, ideales para interiores y exteriores. Su acabado limpio y discreto permite destacar tu diseño sin fondo visible. ¡Elegancia y versatilidad en cada impresión!",
+   "categoria_id": 10
+  },
+  {
+   "id": 39,
+   "nombre": "Etiqueta con Código de Barras",
+   "url": "https://res.cloudinary.com/dccqhdsmt/image/upload/v1747692542/Adhesivos_3.jpg",
+   "descripcion": "Imprimimos etiquetas adhesivas con código de barras personalizadas, listas para aplicar en productos, cajas o inventarios. Fabricadas con materiales resistentes y adhesivo duradero, compatibles con lectores estándar. Ideales para control logístico, trazabilidad y gestión comercial. ¡Precisión y funcionalidad en cada etiqueta!",
+   "categoria_id": 10
+  },
+  {
+   "id": 40,
+   "nombre": "Cintas/Cordones para Identificación",
+   "url": "https://res.cloudinary.com/dccqhdsmt/image/upload/v1747692714/Identificaciones_Carnets_2.jpg",
+   "descripcion": "Fabricamos cordones personalizados para credenciales e identificaciones, ideales para empresas, eventos, instituciones y más. Disponibles en variedad de colores, anchos y con impresión de tu logo o mensaje. Resistentes, cómodos y con broches de alta calidad. ¡Una forma práctica y profesional de llevar tu identidad siempre visible!",
+   "categoria_id": 11
+  },
+  {
+   "id": 41,
+   "nombre": "Esferos Multifunción Personalizados",
+   "url": "https://res.cloudinary.com/dccqhdsmt/image/upload/v1748030370/esfero_multifuncion.png",
+   "descripcion": "Ofrecemos esferos multifunción personalizados ideales para promociones, regalos corporativos o uso empresarial. Combinan escritura con otras funciones como puntero táctil, linterna, nivel o destornillador, según el modelo. Personalízalos con tu logo y haz que tu marca destaque con un artículo útil, elegante y versátil. ¡Promociona con estilo e innovación!",
+   "categoria_id": 12
+  },
+  {
+   "id": 42,
+   "nombre": "Mouse Pads Gamers Personalizados",
+   "url": "https://res.cloudinary.com/dccqhdsmt/image/upload/v1748029912/MOuse_pad_gamer.png",
+   "descripcion": "Imprimimos mouse pads gamers personalizados con diseños vibrantes y superficies optimizadas para precisión y velocidad. Fabricados con materiales de alta calidad, base antideslizante y bordes reforzados para mayor durabilidad. Ideales para jugadores exigentes o marcas que quieren destacarse en el mundo gaming. ¡Lleva tu estilo al campo de batalla!",
+   "categoria_id": 13
+  },
+  {
+   "id": 43,
+   "nombre": "Gorras de Malla Estampadas",
+   "url": "https://res.cloudinary.com/dccqhdsmt/image/upload/v1748029774/GORRA_DE_MALLA.png",
+   "descripcion": "Personalizamos gorras de malla con estampados duraderos y diseños únicos para marcas, eventos, equipos o uso diario. Ligeras, frescas y cómodas, ideales para días soleados y promoción de alto impacto. Disponibles en varios colores y estilos. ¡Viste tu marca con actitud y estilo!",
+   "categoria_id": 14
+  },
+  {
+   "id": 44,
+   "nombre": "Gorras de Gabardina Estampadas",
+   "url": "https://res.cloudinary.com/dccqhdsmt/image/upload/v1748029710/gorra_gabardina.png",
+   "descripcion": "Ofrecemos gorras de gabardina personalizadas con estampados de alta calidad, perfectas para promociones, uniformes o regalos corporativos. Confeccionadas en tela resistente y elegante, brindan un acabado premium y mayor durabilidad. Disponibles en varios colores y estilos. ¡Haz que tu marca se vea bien, donde sea que vaya!",
+   "categoria_id": 14
+  },
+  {
    "id": 45,
    "nombre": "Tent Cards Personalizados",
    "url": "https://res.cloudinary.com/dccqhdsmt/image/upload/v1748028997/tent_card.png",
@@ -406,13 +449,6 @@
    "categoria_id": 17
   },
   {
-   "id": 19,
-   "nombre": "Cuadernos y Agendas",
-   "url": "https://res.cloudinary.com/dccqhdsmt/image/upload/v1747693794/Cuadernos_y_Agendas_1.jpg",
-   "descripcion": "Ofrecemos cuadernos de pasta dura, empresariales con anillado metálico segmentado o continuo, pueden llevar insertos impresos en couche de 150gr brillante o mate, los interiores en bond de 75gr, la pasta es plastificada lo que le da mayor durabilidad.\r\n<ul>\r\n  <li>Cantidad mínima una docena.</li>\r\n  <li>Al ser impresión digital cada cuaderno puede ser personalizado con el nombre del destinatario.</li>\r\n  <li>Pasta dura de 2mm.</li>\r\n  <li>Para cotizar se requiere saber:\r\n    <ul>\r\n      <li>Cantidad de cuadernos.</li>\r\n      <li>Tamaño máximo A4 (Estándar A5).</li>\r\n      <li>Número de páginas.</li>\r\n      <li>Número de Insertos (si el cliente requiere).</li>\r\n    </ul>\r\n  </li>\r\n  <li>Cada cuaderno puede ser personalizado individualmente sin cargos adicionales.</li>\r\n</ul>\r\n",
-   "categoria_id": 18
-  },
-  {
    "id": 48,
    "nombre": "Cuadernos Pasta Dura Personalizados",
    "url": "https://res.cloudinary.com/dccqhdsmt/image/upload/v1747693793/Cuadernos_y_Agendas_2.jpg",
@@ -420,25 +456,11 @@
    "categoria_id": 18
   },
   {
-   "id": 20,
-   "nombre": "Jarros Impresos (Personalizados)",
-   "url": "https://res.cloudinary.com/dccqhdsmt/image/upload/v1747693936/Jarros_Impresos_Personalizados_1.jpg",
-   "descripcion": "Ofrecemos jarros sublimados de excelente calidad triple “A” desde una unidad.\r\nTotalmente personalizados, cada jarro puede tener una información distinta sin costos adicionales.\r\nLa sublimación se la realiza con tintas HG/HD premium que realzan las imágenes fotos o logotipos.\r\n<ul>\r\n  <li> Tipo de impresión por sublimación.</li>\r\n  <li> Variedad de modelos (Solicite catálogo)</li>\r\n  <li> Personalización individual (cada jarro con un nombre) sin cargos adicionales.</li>\r\n</ul>\r\n",
-   "categoria_id": 19
-  },
-  {
    "id": 49,
    "nombre": "Jarros Mágicos Publicitarios Personalizados",
    "url": "https://res.cloudinary.com/dccqhdsmt/image/upload/v1747693934/Jarros_Impresos_Personalizados_2.jpg",
    "descripcion": "Sorprende con jarros mágicos personalizados que revelan tu diseño o logo al contacto con bebidas calientes. Perfectos para promociones, regalos empresariales o recuerdos originales. Impresión de alta calidad y efecto térmico que encanta a todos. ¡Una forma creativa y memorable de mantener tu marca presente en cada taza!",
    "categoria_id": 19
-  },
-  {
-   "id": 21,
-   "nombre": "Papelería en General",
-   "url": "https://res.cloudinary.com/dccqhdsmt/image/upload/v1747694094/Papeler%C3%ADa_en_General_1.jpg",
-   "descripcion": "Ofrecemos papelería en general impresa en laser, desde bajas cantidades, no imprima miles solo lo que necesite.\r\n<ul>\r\n  <li> Tarjetas de presentación: realizamos tarjetas de presentación en impresión láser de la mejor calidad Xerox, en nuestro sistema no necesita realizar por millares.</li>\r\n</ul>\r\nCantidad mínima 100 unidades, el material es en Couche / Marfiliza de 300gr. Se puede laminar con plástico mate o brillante, la tarjeta puede contener logos, códigos QR, etc. sin valores adicionales.\r\n<ul>\r\n  <li> Sobres Impresos: ofrecemos impresión en sobre armado a full color, sobres IDEAL tipo manila blanco o color manila, tamaño carta, oficio, invitación o F2/F3/F4/F5/F6.</li>\r\n</ul>\r\nPersonalizados con datos variables, código de barras, QR, etc.\r\nDescripción de tamaños de sobres disponibles:\r\nF1 16X23 cm / F2 19x26 cm / F3 23x34 cm / F4 25x34 cm / F5 27.5x37 cm / F6 30x42 cm / Oficio: 24x11 cm / Invitación: 17x13 cm / Esquela: 11.5 x 17.5 cm.\r\n\r\n<ul>\r\n  <li> Hojas membretadas a full color en bond de 75gr, cantidad mínima 100 unidades.</li>\r\n  <li> Carpetas de 32x45 cm (abierto), impresas en couche de 300gr, laminadas mate o brillante, bolsillo impreso o simple. Cantidad mínima una docena </li>\r\n  <li> Menús para Restaurantes: de un solo cuerpo o anillados de varias páginas, impresos en couche de 300gr, laminado mate o brillante, enmicado en 250mc (máxima durabilidad)</li>\r\n  <li> Folletos / Revistas: en variados tamaños impresos en couche de 150gr, impresión desde bajas cantidades, terminado anillado o grapado, cantidad mínima 1 unidad.</li>\r\n  <li> Dípticos – Trípticos: impresos en couche de 150gr, tamaño personalizado, a full color, tiro y retiro. Se entrega cortados y doblados, cantidad mínima 10 unidades.</li>\r\n  <li> Impresión Digital de libros, en láser (blanco y negro o color), interiores en bond de 75gr, pasta laminada en plegable de 320gr, se recibe archivo en formato PDF.</li>\r\n</ul>\r\n",
-   "categoria_id": 20
   },
   {
    "id": 50,
@@ -504,20 +526,6 @@
    "categoria_id": 20
   },
   {
-   "id": 22,
-   "nombre": "Boletos para rifas o eventos",
-   "url": "https://res.cloudinary.com/dccqhdsmt/image/upload/v1747694413/Boletos_para_rifas_o_eventos.jpg",
-   "descripcion": "Ofrecemos talonarios o blocks de boletos para eventos, actos solidarios, rifas, etc.\r\n<ul>\r\n  <li> Con doble numeración a full color microperforado sin límite de color o logos.</li>\r\n  <li> La impresión puede ser en papel bond de 75gr o en couche de 150gr </li>\r\n</ul>\r\nSE REALIZA CON AUTORIZACIÓN DEL SRI PARA ESPECTÁCULOS PÚBLICOS.\r\n<ul>\r\n  <li> Doble numerado, con talonario desprendible microperforado.</li>\r\n  <li> Marca de agua o códigos QR o de barras para seguridad. </li>\r\n</ul>\r\n",
-   "categoria_id": 21
-  },
-  {
-   "id": 23,
-   "nombre": "Adhesivo Textil",
-   "url": "https://res.cloudinary.com/dccqhdsmt/image/upload/v1747694496/Adhesivo_Textil.jpg",
-   "descripcion": "Ofrecemos adhesivo textil para marcado de prendas, para escuelas, colegios o para uso en general, resistente a lavado y de fácil aplicación con una plancha doméstica.\r\nPara costos es necesario saber cantidad y tamaño.\r\n<ul>\r\n  <li> Sin limite de colores, logos o imágenes.</li>\r\n</ul>\r\n",
-   "categoria_id": 22
-  },
-  {
    "id": 59,
    "nombre": "Mandiles Perzonalizados",
    "url": "https://res.cloudinary.com/dccqhdsmt/image/upload/v1748029850/Mandiles.png",
@@ -525,46 +533,11 @@
    "categoria_id": 22
   },
   {
-   "id": 24,
-   "nombre": "Cajas Packing",
-   "url": "https://res.cloudinary.com/dccqhdsmt/image/upload/v1747694589/Cajas_Packing.jpg",
-   "descripcion": "Ofrecemos la confección de cajas en tamaños personalizados realizadas en cartulina de 300gr., plastificadas con impresión a full color, vienen cortadas troqueladas y armadas, listas para su uso.\r\nPodemos realizar desde una docena a grandes cantidades, el contenido de la impresión de la caja puede ser:  logos, fotografías, descripción, códigos de barras, QR, etc.\r\n<ul>\r\n  <li> Tiempo de entrega depende de la cantidad.</li>\r\n  <li> Impresión láser a full color.</li>\r\n  <li> Plastificado mate o brillante.</li>\r\n  <li> Troquelado digital, cantidad mínima una docena.</li>\r\n</ul>\r\n",
-   "categoria_id": 23
-  },
-  {
    "id": 60,
    "nombre": "Ánforas de Cartón Personalizadas",
    "url": "https://res.cloudinary.com/dccqhdsmt/image/upload/v1748028853/anforas.png",
    "descripcion": "Fabricamos ánforas de cartón resistentes y personalizadas, ideales para sorteos, votaciones, buzones de sugerencias o campañas promocionales. Diseñadas a medida, con impresión a todo color y armado práctico. Ligeras, funcionales y visualmente atractivas, perfectas para eventos, ferias o puntos de venta. ¡Reúne ideas, votos o participaciones con estilo y orden!",
    "categoria_id": 23
-  },
-  {
-   "id": 25,
-   "nombre": "Artículos Sublimados",
-   "url": "https://res.cloudinary.com/dccqhdsmt/image/upload/v1747694662/Art%C3%ADculos_Sublimados.jpg",
-   "descripcion": "Ofrecemos artículos publicitarios impresos a full color en sistema de sublimación totalmente personalizados.\r\n<ul>\r\n  <li> Jarros, tomatodos, termos, vasos.</li>\r\n  <li> Rocas, placas, porta retratos.</li>\r\n  <li> Rompecabezas, magnéticos, reglas, etc.</li>\r\n</ul>\r\n",
-   "categoria_id": 24
-  },
-  {
-   "id": 26,
-   "nombre": "Vinil Normal y Textil",
-   "url": "https://res.cloudinary.com/dccqhdsmt/image/upload/v1747694729/Vinil_Normal_y_Textil.jpg",
-   "descripcion": "Ofrecemos estampado con vinil textil en toda clase de prendas: camisetas, gorras, mandiles, cintas, etc.\r\nTenemos variedad de vinilos y colores a su disposición.\r\n<ul>\r\n  <li> Glitter, tipo gamusa, metalizados.</li>\r\n  <li> Cantidad mínima 1 Docena.nota </li>\r\n</ul>\r\n",
-   "categoria_id": 25
-  },
-  {
-   "id": 27,
-   "nombre": "Escaneado o Digitalización de Documentos",
-   "url": "https://res.cloudinary.com/dccqhdsmt/image/upload/v1747694822/Escaneado_o_Digitalizaci%C3%B3n_de_Documentos.jpg",
-   "descripcion": "Escaneado de libros o documentos varios con exportación a PFD, Doc, Xps, con optimización para envío vía Web.",
-   "categoria_id": 26
-  },
-  {
-   "id": 28,
-   "nombre": "Personalización con Foil",
-   "url": "https://res.cloudinary.com/dccqhdsmt/image/upload/v1747694901/Personalizaci%C3%B3n_con_Foil.jpg",
-   "descripcion": "Le ofrecemos personalización con foil tipo pan de oro y/o metalizado, para invitaciones de bautizos, matrimonios o eventos en general.\r\n<ul>\r\n  <li> Impresión en materiales finos de hasta 280gr.</li>\r\n  <li> Adhesivos troquelados y personalizados con foil.</li>\r\n</ul>\r\n",
-   "categoria_id": 27
   }
  ]
 }
