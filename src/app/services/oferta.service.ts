@@ -1,7 +1,7 @@
 import { Injectable } from '@angular/core';
 import { HttpClient } from '@angular/common/http';
 import { Observable } from 'rxjs';
-import { catchError } from 'rxjs/operators';
+import { catchError, map } from 'rxjs/operators';
 import { environment } from '../../environments/environment'; // Importar environment
 
 @Injectable({
@@ -13,11 +13,21 @@ export class OfertaService {
   constructor(private http: HttpClient) { }
 
   getOfertaDestacada(): Observable<any> {
-    return this.http.get(this.apiUrl).pipe(
+    return this.http.get<any>(this.apiUrl).pipe(
+      map(oferta => (this.estaVigente(oferta) ? oferta : null)),
       catchError(error => {
         console.error('Error en OfertaService:', error);
         throw error;
       })
     );
+  }
+
+  // Una oferta sin fecha de fin se considera vigente. El día de fin cuenta completo.
+  private estaVigente(oferta: any): boolean {
+    if (!oferta) return false;
+    if (!oferta.fecha_fin) return true;
+    const fin = new Date(oferta.fecha_fin);
+    fin.setDate(fin.getDate() + 1);
+    return fin.getTime() > Date.now();
   }
 }

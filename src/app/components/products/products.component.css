@@ -216,6 +216,21 @@ aside {
   }
 }
 
+.btn-cotizar {
+  display: inline-block;
+  margin: 10px 0;
+  padding: 12px 24px;
+  border-radius: 8px;
+  background: #028c17;
+  color: white;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.btn-cotizar:hover {
+  background: #026b12;
+}
+
 /* Media queries para dispositivos móviles */
 @media screen and (max-width: 768px) {
   .interactive-text h1 {

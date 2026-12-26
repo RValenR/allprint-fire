@@ -30,8 +30,8 @@ export class WhatsappButtonComponent implements OnInit {
         this.isLoading = false;
         // Valores por defecto en caso de error
         this.parametros = {
-          whatsapp_numero: '5491112345678', // Número de respaldo
-          whatsapp_mensaje: 'Hola, quiero información'
+          whatsapp_numero: '593985081616', // Número de respaldo
+          whatsapp_mensaje: 'Hola AllPrint, quiero cotizar. Producto: , cantidad: , fecha: '
         };
       }
     });

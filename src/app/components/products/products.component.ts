@@ -1,6 +1,7 @@
 import { Component, OnInit, ViewChild, ElementRef } from '@angular/core';
 import { CategoriasService } from '../../services/categorias.service';
 import { ProductosService } from '../../services/productos.service'; 
+import { ParametrosService } from '../../services/parametros.service';
 import { CommonModule } from '@angular/common';
 import { ActivatedRoute, Router } from '@angular/router';
 import { ViewportScroller } from '@angular/common';
@@ -19,16 +20,23 @@ export class ProductsComponent implements OnInit {
   productos: any[] = [];
   selectedCategoryId: number | null = null;
   selectedProduct: any = null;
+  whatsappNumero = '593985081616';
 
   constructor(
     private categoriasService: CategoriasService,
     private productosService: ProductosService,
+    private parametrosService: ParametrosService,
     private route: ActivatedRoute,
     private router: Router,
     private viewportScroller: ViewportScroller
   ) {}
 
   ngOnInit(): void {
+    this.parametrosService.getParametro('whatsapp_numero').subscribe({
+      next: (numero) => { if (numero) this.whatsappNumero = numero; },
+      error: (err) => console.error('Error cargando parámetros', err)
+    });
+
     this.route.queryParams.subscribe(params => {
       const categoriaId = params['categoria'] ? +params['categoria'] : null;
       const navigation = this.router.getCurrentNavigation();
@@ -85,6 +93,11 @@ export class ProductsComponent implements OnInit {
         block: 'start'
       });
     }
+  }
+
+  whatsappUrl(producto: any): string {
+    const mensaje = `Hola AllPrint, quiero cotizar: ${producto.nombre}. Cantidad: `;
+    return `https://wa.me/${this.whatsappNumero}?text=${encodeURIComponent(mensaje)}`;
   }
 
   selectProduct(producto: any): void {

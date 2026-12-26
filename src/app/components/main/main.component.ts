@@ -29,7 +29,6 @@ export class MainComponent implements OnInit, AfterViewInit{
   swiper2!: Swiper;
 
   images: string[] =[];
-  datos =[];
   parametros: any = {}; // Nueva propiedad para almacenar los parámetros
   clienteLogos: string[] = [
     'assets/images/logos/bancosolidario.png',
@@ -71,15 +70,6 @@ export class MainComponent implements OnInit, AfterViewInit{
   ) {}
 
   ngOnInit() {
-    this.dataService.getDatos().subscribe(
-      (data) => {
-        this.datos = data;
-      },
-      (error) => {
-        console.error('Error al obtener datos', error);
-      }
-    );
-
     this.dataService.getBannerImages().subscribe(
       (response: BannerImage[]) => {
         // Extraer solo las URLs de la respuesta

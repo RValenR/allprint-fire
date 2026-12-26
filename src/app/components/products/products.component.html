@@ -43,6 +43,9 @@
     <div class="product-content">
       <div class="product-description">
         <p [innerHTML]="selectedProduct.descripcion"></p>
+        <a class="btn-cotizar" [href]="whatsappUrl(selectedProduct)" target="_blank" rel="noopener">
+          <i class="fa-brands fa-whatsapp"></i> Cotizar por WhatsApp
+        </a>
       </div>
       <div class="product-image-wrapper">
         <img [src]="selectedProduct.url" alt="{{ selectedProduct.nombre }}" class="product-image">
