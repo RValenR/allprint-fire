@@ -1,4 +1,4 @@
-import { Component, inject } from '@angular/core';
+import { ChangeDetectionStrategy, Component, inject } from '@angular/core';
 import { takeUntilDestroyed } from '@angular/core/rxjs-interop';
 import { RouterLink } from '@angular/router';
 import { CLIENTES, DESTACADOS, Destacado } from '../../datos/contenido';
@@ -6,10 +6,11 @@ import { CatalogoService, Producto } from '../../services/catalogo.service';
 import { TarjetaComponent } from '../tarjeta/tarjeta.component';
 
 @Component({
-    selector: 'app-main',
-    imports: [RouterLink, TarjetaComponent],
-    templateUrl: './main.component.html',
-    styleUrl: './main.component.css'
+  selector: 'app-main',
+  changeDetection: ChangeDetectionStrategy.Eager,
+  imports: [RouterLink, TarjetaComponent],
+  templateUrl: './main.component.html',
+  styleUrl: './main.component.css'
 })
 export class MainComponent {
   catalogo = inject(CatalogoService);

@@ -1,11 +1,12 @@
-import { Component, Input } from '@angular/core';
+import { ChangeDetectionStrategy, Component, Input } from '@angular/core';
 import { RouterLink } from '@angular/router';
 import { CatalogoService, Producto } from '../../services/catalogo.service';
 
 @Component({
-    selector: 'app-tarjeta',
-    imports: [RouterLink],
-    template: `
+  selector: 'app-tarjeta',
+  changeDetection: ChangeDetectionStrategy.Eager,
+  imports: [RouterLink],
+  template: `
     <a [routerLink]="['/producto', producto.id]">
       <span class="foto">
         <img [src]="catalogo.foto(producto)" [class.entera]="catalogo.fotoEntera(producto)" alt=""
@@ -16,7 +17,7 @@ import { CatalogoService, Producto } from '../../services/catalogo.service';
       @if (precio) { <span class="precio">{{ precio }}</span> }
     </a>
   `,
-    styles: `
+  styles: `
     a { display: flex; flex-direction: column; gap: 10px; color: inherit; text-decoration: none; scroll-margin-top: 240px; }
     .foto { display: block; aspect-ratio: 4 / 3; overflow: hidden; background: #fff; border: 1px solid var(--linea); }
     img { display: block; width: 100%; height: 100%; object-fit: cover; transition: transform .25s ease; }

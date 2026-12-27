@@ -1,4 +1,4 @@
-import { Component, ElementRef, inject } from '@angular/core';
+import { ChangeDetectionStrategy, Component, ElementRef, inject } from '@angular/core';
 import { FormsModule } from '@angular/forms';
 import { RouterLink } from '@angular/router';
 import { CatalogoService } from '../../services/catalogo.service';
@@ -8,10 +8,11 @@ import { CotizarComponent } from '../cotizar/cotizar.component';
 
 /** La lista de productos que se envía en un solo mensaje de WhatsApp. */
 @Component({
-    selector: 'app-cotizacion',
-    imports: [FormsModule, RouterLink, CotizarComponent],
-    templateUrl: './cotizacion.component.html',
-    styleUrl: './cotizacion.component.css'
+  selector: 'app-cotizacion',
+  changeDetection: ChangeDetectionStrategy.Eager,
+  imports: [FormsModule, RouterLink, CotizarComponent],
+  templateUrl: './cotizacion.component.html',
+  styleUrl: './cotizacion.component.css'
 })
 export class CotizacionComponent {
   lista = inject(ListaService);

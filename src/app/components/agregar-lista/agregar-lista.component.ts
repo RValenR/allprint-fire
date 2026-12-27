@@ -1,10 +1,11 @@
-import { Component, Input, inject } from '@angular/core';
+import { ChangeDetectionStrategy, Component, Input, inject } from '@angular/core';
 import { Producto } from '../../services/catalogo.service';
 import { ListaService } from '../../services/lista.service';
 
 /** Agrega el producto a la lista de cotización, o lo quita si ya estaba. */
 @Component({
   selector: 'app-agregar-lista',
+  changeDetection: ChangeDetectionStrategy.Eager,
   standalone: true,
   template: `
     <button type="button" [class.puesto]="puesto" [attr.aria-pressed]="puesto"

@@ -1,13 +1,14 @@
-import { Component, inject } from '@angular/core';
+import { ChangeDetectionStrategy, Component, inject } from '@angular/core';
 import { Router, RouterLink } from '@angular/router';
 import { CatalogoService } from '../../services/catalogo.service';
 import { ListaService } from '../../services/lista.service';
 
 @Component({
-    selector: 'app-whatsapp-button',
-    imports: [RouterLink],
-    templateUrl: './whatsapp-button.component.html',
-    styleUrl: './whatsapp-button.component.css'
+  selector: 'app-whatsapp-button',
+  changeDetection: ChangeDetectionStrategy.Eager,
+  imports: [RouterLink],
+  templateUrl: './whatsapp-button.component.html',
+  styleUrl: './whatsapp-button.component.css'
 })
 export class WhatsappButtonComponent {
   lista = inject(ListaService);

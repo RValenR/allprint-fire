@@ -1,4 +1,4 @@
-import { Component, ElementRef, NgZone, ViewChild, afterNextRender, inject } from '@angular/core';
+import { ChangeDetectionStrategy, Component, ElementRef, NgZone, ViewChild, afterNextRender, inject } from '@angular/core';
 import { takeUntilDestroyed } from '@angular/core/rxjs-interop';
 import { NavigationEnd, Router, RouterOutlet } from '@angular/router';
 import { FooterComponent } from './components/commons/footer/footer.component';
@@ -8,10 +8,11 @@ import { CatalogoService } from './services/catalogo.service';
 import { ListaService } from './services/lista.service';
 
 @Component({
-    selector: 'app-root',
-    imports: [RouterOutlet, TopMenuComponent, FooterComponent, WhatsappButtonComponent],
-    templateUrl: './app.component.html',
-    styleUrl: './app.component.css'
+  selector: 'app-root',
+  changeDetection: ChangeDetectionStrategy.Eager,
+  imports: [RouterOutlet, TopMenuComponent, FooterComponent, WhatsappButtonComponent],
+  templateUrl: './app.component.html',
+  styleUrl: './app.component.css'
 })
 export class AppComponent {
   title = 'allprint-fire';

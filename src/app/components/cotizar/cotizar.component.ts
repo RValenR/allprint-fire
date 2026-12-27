@@ -1,9 +1,10 @@
-import { Component, Input } from '@angular/core';
+import { ChangeDetectionStrategy, Component, Input } from '@angular/core';
 import { CatalogoService } from '../../services/catalogo.service';
 
 /** Botón verde que abre WhatsApp con el mensaje ya escrito. */
 @Component({
   selector: 'app-cotizar',
+  changeDetection: ChangeDetectionStrategy.Eager,
   standalone: true,
   template: `
     <a class="boton-wa" [class.ancho]="ancho" [href]="enlace" target="_blank" rel="noopener">

@@ -1,12 +1,13 @@
-import { Component, inject } from '@angular/core';
+import { ChangeDetectionStrategy, Component, inject } from '@angular/core';
 import { RouterLink } from '@angular/router';
 import { CatalogoService } from '../../../services/catalogo.service';
 
 @Component({
-    selector: 'app-footer',
-    imports: [RouterLink],
-    templateUrl: './footer.component.html',
-    styleUrl: './footer.component.css'
+  selector: 'app-footer',
+  changeDetection: ChangeDetectionStrategy.Eager,
+  imports: [RouterLink],
+  templateUrl: './footer.component.html',
+  styleUrl: './footer.component.css'
 })
 export class FooterComponent {
   private catalogo = inject(CatalogoService);
