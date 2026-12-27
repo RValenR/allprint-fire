@@ -26,11 +26,6 @@ export class MainComponent {
     });
   }
 
-  get consulta(): string {
-    const mensaje = encodeURIComponent('Hola AllPrint, tengo una consulta: ');
-    return `https://wa.me/${this.catalogo.parametros['whatsapp_numero']}?text=${mensaje}`;
-  }
-
   /** Las fotos de la portada llevan al catálogo si ese producto ya no existe. */
   enlace(id: number): string {
     return this.catalogo.producto(id) ? `/producto/${id}` : '/productos';

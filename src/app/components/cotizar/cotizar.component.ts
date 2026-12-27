@@ -26,12 +26,8 @@ export class CotizarComponent {
   constructor(private catalogo: CatalogoService) {}
 
   get enlace(): string {
-    const p = this.catalogo.parametros;
-    const mensaje =
-      this.mensaje ??
-      (this.producto
-        ? `Hola AllPrint, quiero cotizar: ${this.producto}. Cantidad: `
-        : p['whatsapp_mensaje'] || 'Hola AllPrint, quiero cotizar.');
-    return `https://wa.me/${p['whatsapp_numero']}?text=${encodeURIComponent(mensaje)}`;
+    if (this.mensaje) return this.catalogo.whatsapp(this.mensaje);
+    if (this.producto) return this.catalogo.whatsapp(`Hola AllPrint, quiero cotizar: ${this.producto}. Cantidad: `);
+    return this.catalogo.consulta;
   }
 }

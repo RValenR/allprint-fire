@@ -81,6 +81,15 @@ export class CatalogoService {
     this.productos = this.ordenar(d.productos.map((p) => ({ ...p, url: (p.url ?? '').trim() })));
   }
 
+  whatsapp(mensaje: string): string {
+    return `https://wa.me/${this.parametros['whatsapp_numero']}?text=${encodeURIComponent(mensaje)}`;
+  }
+
+  /** Para escribir sin haber elegido productos. */
+  get consulta(): string {
+    return this.whatsapp('Hola AllPrint, tengo una consulta: ');
+  }
+
   producto(id: number): Producto | undefined {
     return this.productos.find((p) => p.id === id);
   }
