@@ -3,6 +3,12 @@
     <h1 tabindex="-1">Mi lista para cotizar</h1>
     <p>Agrega lo que necesitas y te respondemos con los precios por WhatsApp. Ahí puedes adjuntar tu diseño o una foto.</p>
 
+    <div role="status">
+      @if (lista.deshacible; as d) {
+        <p class="deshacer">{{ d.texto }} <button type="button" class="texto" (click)="deshacer()">Deshacer</button></p>
+      }
+    </div>
+
     @if (lista.items.length) {
       <ul>
         @for (l of lista.lineas; track l.item.id) {
@@ -51,10 +57,10 @@
 
   <div class="envio">
     <label>{{ lista.items.length ? '¿Algo más?' : '¿Qué necesitas?' }}
-      <textarea name="extra" rows="2" maxlength="500" placeholder="Algo que no está en el catálogo u otra indicación" [(ngModel)]="lista.cliente.extra"></textarea>
+      <textarea name="extra" rows="2" maxlength="500" placeholder="Algo que no está en el catálogo u otra indicación" [(ngModel)]="lista.cliente.extra" (ngModelChange)="lista.guardarCliente()"></textarea>
     </label>
-    <label>¿Para cuándo?<input name="fecha" maxlength="60" placeholder="Ej. este viernes" [(ngModel)]="lista.cliente.fecha"></label>
-    <label>Tu nombre<input name="nombre" maxlength="60" autocomplete="name" [(ngModel)]="lista.cliente.nombre"></label>
+    <label>¿Para cuándo?<input name="fecha" maxlength="60" placeholder="Ej. este viernes" [(ngModel)]="lista.cliente.fecha" (ngModelChange)="lista.guardarCliente()"></label>
+    <label>Tu nombre<input name="nombre" maxlength="60" autocomplete="name" [(ngModel)]="lista.cliente.nombre" (ngModelChange)="lista.guardarCliente()"></label>
 
     @if (muyLargo) {
       <p class="alerta">Tu mensaje es muy largo y podría llegar cortado. Es más seguro copiarlo y pegarlo en el chat.</p>

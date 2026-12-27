@@ -3,12 +3,11 @@ import { RouterLink, RouterLinkActive } from '@angular/router';
 import { CatalogoService } from '../../../services/catalogo.service';
 import { ListaService } from '../../../services/lista.service';
 import { OfertaService } from '../../../services/oferta.service';
-import { CotizarComponent } from '../../cotizar/cotizar.component';
 
 @Component({
   selector: 'app-top-menu',
   standalone: true,
-  imports: [RouterLink, RouterLinkActive, CotizarComponent],
+  imports: [RouterLink, RouterLinkActive],
   templateUrl: './top-menu.component.html',
   styleUrl: './top-menu.component.css',
 })

@@ -3,13 +3,12 @@ import { takeUntilDestroyed } from '@angular/core/rxjs-interop';
 import { RouterLink } from '@angular/router';
 import { CLIENTES, DESTACADOS, Destacado } from '../../datos/contenido';
 import { CatalogoService, Producto } from '../../services/catalogo.service';
-import { CotizarComponent } from '../cotizar/cotizar.component';
 import { TarjetaComponent } from '../tarjeta/tarjeta.component';
 
 @Component({
   selector: 'app-main',
   standalone: true,
-  imports: [RouterLink, CotizarComponent, TarjetaComponent],
+  imports: [RouterLink, TarjetaComponent],
   templateUrl: './main.component.html',
   styleUrl: './main.component.css',
 })
@@ -25,6 +24,11 @@ export class MainComponent {
         return producto ? [{ ...d, producto }] : [];
       });
     });
+  }
+
+  get consulta(): string {
+    const mensaje = encodeURIComponent('Hola AllPrint, tengo una consulta: ');
+    return `https://wa.me/${this.catalogo.parametros['whatsapp_numero']}?text=${mensaje}`;
   }
 
   /** Las fotos de la portada llevan al catálogo si ese producto ya no existe. */

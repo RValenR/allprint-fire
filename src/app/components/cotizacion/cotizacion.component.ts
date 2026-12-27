@@ -42,6 +42,11 @@ export class CotizacionComponent {
     this.enfocarTitulo();
   }
 
+  deshacer() {
+    this.lista.deshacer();
+    this.enfocarTitulo();
+  }
+
   async copiar() {
     try {
       await navigator.clipboard.writeText(this.lista.mensaje);

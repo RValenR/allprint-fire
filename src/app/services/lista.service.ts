@@ -18,6 +18,7 @@ export interface LineaLista {
 }
 
 const CLAVE = 'allprint-lista-v1';
+const CLAVE_CLIENTE = 'allprint-cliente-v1';
 export const NOTA_MAXIMA = 120;
 
 /** Los productos que el cliente va eligiendo para pedir una sola cotización. */
@@ -28,11 +29,14 @@ export class ListaService {
   items: ItemLista[] = [];
   /** Pasa a true cuando ya se leyó lo guardado en el navegador. */
   cargada = false;
+  /** Lo último que se quitó, para poder deshacerlo. */
+  deshacible: { items: ItemLista[]; texto: string } | null = null;
   cliente: DatosCliente = { extra: '', fecha: '', nombre: '' };
 
   /** Solo en el navegador, después de mostrar la página. */
   cargar() {
     this.leer();
+    this.leerCliente();
     this.cargada = true;
     // Otra pestaña cambió la lista
     window.addEventListener('storage', (e) => {
@@ -68,23 +72,44 @@ export class ListaService {
     return this.items.some((i) => i.id === id);
   }
 
+  deshacer() {
+    if (!this.deshacible) return;
+    this.items = this.deshacible.items;
+    this.deshacible = null;
+    this.guardar();
+  }
+
+  /** Se guardan solo hasta cerrar la pestaña, por si es un equipo compartido. */
+  guardarCliente() {
+    try {
+      sessionStorage.setItem(CLAVE_CLIENTE, JSON.stringify(this.cliente));
+    } catch {
+      // Sin almacenamiento disponible
+    }
+  }
+
   agregar(producto: Producto) {
     if (this.tiene(producto.id)) return;
+    this.deshacible = null;
     this.items = [...this.items, { id: producto.id, nombre: producto.nombre, cantidad: null, nota: '' }];
     this.guardar();
   }
 
   quitar(id: number) {
+    const item = this.items.find((i) => i.id === id);
+    if (item) this.deshacible = { items: this.items, texto: `Quitaste ${item.nombre}.` };
     this.items = this.items.filter((i) => i.id !== id);
     this.guardar();
   }
 
   vaciar() {
+    this.deshacible = { items: this.items, texto: 'Vaciaste la lista.' };
     this.items = [];
     this.guardar();
   }
 
   cambiar(id: number, cambio: Partial<Pick<ItemLista, 'cantidad' | 'nota'>>) {
+    this.deshacible = null;
     this.items = this.items.map((i) => (i.id === id ? { ...i, ...cambio } : i));
     this.guardar();
   }
@@ -105,6 +130,15 @@ export class ListaService {
         cantidad: Number.isInteger(i.cantidad) && i.cantidad > 0 && i.cantidad < 100000 ? i.cantidad : null,
         nota: String(i.nota ?? '').slice(0, NOTA_MAXIMA),
       }));
+  }
+
+  private leerCliente() {
+    try {
+      const g = JSON.parse(sessionStorage.getItem(CLAVE_CLIENTE) ?? '{}');
+      this.cliente = { extra: String(g.extra ?? ''), fecha: String(g.fecha ?? ''), nombre: String(g.nombre ?? '') };
+    } catch {
+      // Sin datos guardados
+    }
   }
 
   private guardar() {

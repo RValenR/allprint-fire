@@ -2,15 +2,12 @@
   <div class="mensaje">
     <h1>Facturas, sellos y todo lo que lleva tu <em>logo</em></h1>
     <p>Imprenta digital en Quito. Imprimimos con equipos propios, sin tercerizar, y te lo entregamos a domicilio.</p>
-    <app-cotizar />
-    <a class="enlace" routerLink="/productos">Ver los {{ catalogo.productos.length }} productos</a>
+    <a class="boton" routerLink="/productos">Elegir productos</a>
+    <a class="enlace" [href]="consulta" target="_blank" rel="noopener">Tengo una consulta por WhatsApp</a>
   </div>
-  <div class="mosaico">
-    <a class="amarillo" [routerLink]="enlace(44)"><img class="suelta" src="assets/inicio/gorra.webp" alt="Gorra negra con un logo impreso" width="640" height="534"></a>
-    <a [routerLink]="enlace(45)"><img src="assets/inicio/tent.webp" alt="Tent cards impresas sobre una mesa" width="640" height="357"></a>
-    <a [routerLink]="enlace(37)"><img src="assets/inicio/calendario.webp" alt="Calendarios de pared y de escritorio" width="640" height="336"></a>
-    <a class="magenta" [routerLink]="enlace(35)"><img class="suelta" src="assets/inicio/rollup.webp" alt="Roll up de escritorio a todo color" width="457" height="640"></a>
-  </div>
+  <a class="protagonista" [routerLink]="enlace(44)" aria-label="Ver gorras">
+    <img src="assets/inicio/gorra.webp" alt="Gorra negra con el texto TU LOGO impreso" width="640" height="534" fetchpriority="high">
+  </a>
 </section>
 
 <section class="claro">
@@ -29,7 +26,10 @@
   <div class="grupos">
     @for (grupo of catalogo.grupos; track grupo.clave) {
       <div>
-        <h3 [class]="grupo.color">{{ grupo.nombre }}</h3>
+        <a class="grupo" routerLink="/productos" [queryParams]="{ grupo: grupo.clave }">
+          @if (grupo.foto) { <img [src]="grupo.foto" alt="" loading="lazy" width="600" height="450"> }
+          <h3 [class]="grupo.color">{{ grupo.nombre }}</h3>
+        </a>
         <ul>
           @for (categoria of grupo.lista; track categoria.id) {
             <li><a routerLink="/productos" [queryParams]="{ categoria: categoria.id }">{{ categoria.nombre }}</a></li>

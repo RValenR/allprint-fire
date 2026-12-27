@@ -1,6 +1,9 @@
+<a class="saltar" href="#contenido" (click)="irAlContenido($event)">Saltar al contenido</a>
 <app-top-menu />
-<main>
+<main id="contenido" tabindex="-1" #contenido>
   <router-outlet />
 </main>
 <app-footer />
-<app-whatsapp-button />
+<aside aria-label="Accesos rápidos">
+  <app-whatsapp-button />
+</aside>
