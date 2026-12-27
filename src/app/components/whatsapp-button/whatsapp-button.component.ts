@@ -4,11 +4,10 @@ import { CatalogoService } from '../../services/catalogo.service';
 import { ListaService } from '../../services/lista.service';
 
 @Component({
-  selector: 'app-whatsapp-button',
-  standalone: true,
-  imports: [RouterLink],
-  templateUrl: './whatsapp-button.component.html',
-  styleUrl: './whatsapp-button.component.css',
+    selector: 'app-whatsapp-button',
+    imports: [RouterLink],
+    templateUrl: './whatsapp-button.component.html',
+    styleUrl: './whatsapp-button.component.css'
 })
 export class WhatsappButtonComponent {
   lista = inject(ListaService);

@@ -5,11 +5,10 @@ import { OfertaService } from '../../services/oferta.service';
 import { CotizarComponent } from '../cotizar/cotizar.component';
 
 @Component({
-  selector: 'app-contact',
-  standalone: true,
-  imports: [DatePipe, RouterLink, CotizarComponent],
-  templateUrl: './contact.component.html',
-  styleUrl: './contact.component.css',
+    selector: 'app-contact',
+    imports: [DatePipe, RouterLink, CotizarComponent],
+    templateUrl: './contact.component.html',
+    styleUrl: './contact.component.css'
 })
 export class ContactComponent implements OnInit {
   private ofertas = inject(OfertaService);

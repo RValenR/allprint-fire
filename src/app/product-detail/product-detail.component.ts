@@ -10,11 +10,10 @@ import { CatalogoService, Categoria, EstadoCatalogo, Producto } from '../service
 import { ListaService } from '../services/lista.service';
 
 @Component({
-  selector: 'app-product-detail',
-  standalone: true,
-  imports: [RouterLink, AgregarListaComponent, CotizarComponent, TarjetaComponent],
-  templateUrl: './product-detail.component.html',
-  styleUrl: './product-detail.component.css',
+    selector: 'app-product-detail',
+    imports: [RouterLink, AgregarListaComponent, CotizarComponent, TarjetaComponent],
+    templateUrl: './product-detail.component.html',
+    styleUrl: './product-detail.component.css'
 })
 export class ProductDetailComponent {
   catalogo = inject(CatalogoService);

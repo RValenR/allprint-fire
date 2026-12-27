@@ -5,11 +5,10 @@ import { ListaService } from '../../../services/lista.service';
 import { OfertaService } from '../../../services/oferta.service';
 
 @Component({
-  selector: 'app-top-menu',
-  standalone: true,
-  imports: [RouterLink, RouterLinkActive],
-  templateUrl: './top-menu.component.html',
-  styleUrl: './top-menu.component.css',
+    selector: 'app-top-menu',
+    imports: [RouterLink, RouterLinkActive],
+    templateUrl: './top-menu.component.html',
+    styleUrl: './top-menu.component.css'
 })
 export class TopMenuComponent implements OnInit {
   private ofertas = inject(OfertaService);

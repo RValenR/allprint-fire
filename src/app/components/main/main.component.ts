@@ -6,11 +6,10 @@ import { CatalogoService, Producto } from '../../services/catalogo.service';
 import { TarjetaComponent } from '../tarjeta/tarjeta.component';
 
 @Component({
-  selector: 'app-main',
-  standalone: true,
-  imports: [RouterLink, TarjetaComponent],
-  templateUrl: './main.component.html',
-  styleUrl: './main.component.css',
+    selector: 'app-main',
+    imports: [RouterLink, TarjetaComponent],
+    templateUrl: './main.component.html',
+    styleUrl: './main.component.css'
 })
 export class MainComponent {
   catalogo = inject(CatalogoService);

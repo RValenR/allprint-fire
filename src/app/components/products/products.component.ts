@@ -9,11 +9,10 @@ import { CotizarComponent } from '../cotizar/cotizar.component';
 import { TarjetaComponent } from '../tarjeta/tarjeta.component';
 
 @Component({
-  selector: 'app-products',
-  standalone: true,
-  imports: [FormsModule, AgregarListaComponent, CotizarComponent, TarjetaComponent],
-  templateUrl: './products.component.html',
-  styleUrl: './products.component.css',
+    selector: 'app-products',
+    imports: [FormsModule, AgregarListaComponent, CotizarComponent, TarjetaComponent],
+    templateUrl: './products.component.html',
+    styleUrl: './products.component.css'
 })
 export class ProductsComponent {
   catalogo = inject(CatalogoService);

@@ -8,11 +8,10 @@ import { CotizarComponent } from '../cotizar/cotizar.component';
 
 /** La lista de productos que se envía en un solo mensaje de WhatsApp. */
 @Component({
-  selector: 'app-cotizacion',
-  standalone: true,
-  imports: [FormsModule, RouterLink, CotizarComponent],
-  templateUrl: './cotizacion.component.html',
-  styleUrl: './cotizacion.component.css',
+    selector: 'app-cotizacion',
+    imports: [FormsModule, RouterLink, CotizarComponent],
+    templateUrl: './cotizacion.component.html',
+    styleUrl: './cotizacion.component.css'
 })
 export class CotizacionComponent {
   lista = inject(ListaService);

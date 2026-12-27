@@ -8,11 +8,10 @@ import { CatalogoService } from './services/catalogo.service';
 import { ListaService } from './services/lista.service';
 
 @Component({
-  selector: 'app-root',
-  standalone: true,
-  imports: [RouterOutlet, TopMenuComponent, FooterComponent, WhatsappButtonComponent],
-  templateUrl: './app.component.html',
-  styleUrl: './app.component.css',
+    selector: 'app-root',
+    imports: [RouterOutlet, TopMenuComponent, FooterComponent, WhatsappButtonComponent],
+    templateUrl: './app.component.html',
+    styleUrl: './app.component.css'
 })
 export class AppComponent {
   title = 'allprint-fire';

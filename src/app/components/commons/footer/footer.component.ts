@@ -3,11 +3,10 @@ import { RouterLink } from '@angular/router';
 import { CatalogoService } from '../../../services/catalogo.service';
 
 @Component({
-  selector: 'app-footer',
-  standalone: true,
-  imports: [RouterLink],
-  templateUrl: './footer.component.html',
-  styleUrl: './footer.component.css',
+    selector: 'app-footer',
+    imports: [RouterLink],
+    templateUrl: './footer.component.html',
+    styleUrl: './footer.component.css'
 })
 export class FooterComponent {
   private catalogo = inject(CatalogoService);

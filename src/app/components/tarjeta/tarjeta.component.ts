@@ -3,10 +3,9 @@ import { RouterLink } from '@angular/router';
 import { CatalogoService, Producto } from '../../services/catalogo.service';
 
 @Component({
-  selector: 'app-tarjeta',
-  standalone: true,
-  imports: [RouterLink],
-  template: `
+    selector: 'app-tarjeta',
+    imports: [RouterLink],
+    template: `
     <a [routerLink]="['/producto', producto.id]">
       <span class="foto">
         <img [src]="catalogo.foto(producto)" [class.entera]="catalogo.fotoEntera(producto)" alt=""
@@ -17,7 +16,7 @@ import { CatalogoService, Producto } from '../../services/catalogo.service';
       @if (precio) { <span class="precio">{{ precio }}</span> }
     </a>
   `,
-  styles: `
+    styles: `
     a { display: flex; flex-direction: column; gap: 10px; color: inherit; text-decoration: none; scroll-margin-top: 240px; }
     .foto { display: block; aspect-ratio: 4 / 3; overflow: hidden; background: #fff; border: 1px solid var(--linea); }
     img { display: block; width: 100%; height: 100%; object-fit: cover; transition: transform .25s ease; }
@@ -28,7 +27,7 @@ import { CatalogoService, Producto } from '../../services/catalogo.service';
     .texto { font-size: 1rem; line-height: 1.45; color: var(--gris); }
     .precio { font-weight: 700; color: var(--rojo); }
     @media (prefers-reduced-motion: reduce) { img { transition: none; } a:hover img { transform: none; } }
-  `,
+  `
 })
 export class TarjetaComponent {
   @Input({ required: true }) producto!: Producto;
