@@ -8,6 +8,11 @@
     "build": "ng build",
     "watch": "ng build --watch --configuration development",
     "test": "ng test",
+    "test:base": "node --test scripts/convertir-base.test.mjs",
+    "base:local": "wrangler d1 execute allprint --local --file base/allprint.sql",
+    "base:cargar": "wrangler d1 execute allprint --remote --file base/allprint.sql",
+    "probar": "npm run build && npm run base:local && wrangler dev",
+    "publicar": "npm run build && wrangler deploy",
     "serve:ssr:allprint-fire": "node dist/allprint-fire/server/server.mjs"
   },
   "private": true,
@@ -47,6 +52,7 @@
     "karma-coverage": "~2.2.0",
     "karma-jasmine": "~5.1.0",
     "karma-jasmine-html-reporter": "~2.1.0",
-    "typescript": "~5.4.2"
+    "typescript": "~5.4.2",
+    "wrangler": "^4.177.0"
   }
 }

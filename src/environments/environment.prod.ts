@@ -1,6 +1,7 @@
 export const environment = {
   production: true,
-  apiUrl: 'https://allprint-backend.vercel.app'
+  // Vacío a propósito: en Cloudflare la web y los datos están en la misma dirección
+  apiUrl: ''
 };
 export const firebaseConfig = {
   apiKey: "AIzaSyAPudU8TSe3Vc9pEgMXJ6qpO8dVREQAcNk",

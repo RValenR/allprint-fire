@@ -3,29 +3,27 @@
 // Si el servidor no responde, la web se compila con los últimos datos guardados.
 import { readFile, writeFile } from 'node:fs/promises';
 
-const API = 'https://allprint-backend.vercel.app/api';
+// Primero la web publicada en Cloudflare. Vercel solo hace falta hasta que se mude el dominio.
+const APIS = ['https://allprintecuador.com/api', 'https://allprint-backend.vercel.app/api'];
 const ARCHIVO = new URL('../src/app/datos/catalogo.json', import.meta.url);
 const RUTAS = new URL('../rutas.txt', import.meta.url);
 
-async function pedir(ruta) {
-  const respuesta = await fetch(`${API}/${ruta}`, { signal: AbortSignal.timeout(20000) });
-  if (!respuesta.ok) throw new Error(`${ruta} respondió ${respuesta.status}`);
-  return respuesta.json();
-}
-
-// Por si el backend publicado todavía no tiene /api/catalogo
-async function pedirPorPartes() {
-  const [categorias, parametros] = await Promise.all([pedir('categorias'), pedir('parametros')]);
-  const productos = [];
-  // De una en una: el plan de Hostinger limita las conexiones a la base por hora.
-  for (const categoria of categorias) {
-    productos.push(...(await pedir(`productos?categoriaId=${categoria.id}`)));
+async function pedirCatalogo() {
+  let fallo;
+  for (const api of APIS) {
+    try {
+      const respuesta = await fetch(`${api}/catalogo`, { signal: AbortSignal.timeout(20000) });
+      if (!respuesta.ok) throw new Error(`${api} respondió ${respuesta.status}`);
+      return await respuesta.json();
+    } catch (error) {
+      fallo = error;
+    }
   }
-  return { categorias, parametros, productos };
+  throw fallo;
 }
 
 try {
-  const { categorias, parametros, productos } = await pedir('catalogo').catch(pedirPorPartes);
+  const { categorias, parametros, productos } = await pedirCatalogo();
   if (!categorias.length || !productos.length) throw new Error('el servidor no devolvió productos');
 
   for (const producto of productos) producto.url = (producto.url ?? '').trim();
