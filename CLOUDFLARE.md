@@ -69,26 +69,34 @@ node scripts/convertir-base.mjs ..\u944555991_allprint_db.sql
 Solo cuando la dirección de prueba esté revisada. El dominio es del tío de Rafael y sigue
 registrado en su cuenta de Hostinger: aquí solo se cambian los servidores DNS.
 
-1. **Rafael, en Cloudflare:** agrega el dominio `allprintecuador.com` con el plan Free. Cloudflare copia
-   los registros DNS actuales. Compáralos con los de Hostinger y deja `allprintecuador.com` y `www`
-   en **DNS only** (nube gris). Copia los dos servidores DNS que te da Cloudflare.
-2. **El tío, en su cuenta de Hostinger** (o Rafael, si tiene acceso a ese dominio):
-   1. Dominios → `allprintecuador.com` → **DNS / Nameservers**.
-   2. Si DNSSEC está activo, desactívalo primero.
-   3. **Cambiar nameservers** → escribe los dos de Cloudflare → **Guardar**.
-3. **Esperar** a que Cloudflare marque el dominio como **Active**. Puede tardar hasta 24 horas.
-   Mientras tanto la web sigue abriendo desde Hostinger.
-4. **Rafael, en Cloudflare:** en los registros DNS del dominio borra los de tipo A, AAAA o CNAME de
-   `allprintecuador.com` y `www`. Enseguida, en Workers & Pages → `allprint` → Settings →
-   Domains & Routes → Add → **Custom Domain**, agrega `allprintecuador.com` y luego
-   `www.allprintecuador.com`. Puede haber unos minutos de corte: hazlo de noche.
+Hoy la web pasa por la CDN de Hostinger, que deja de funcionar con servidores DNS de fuera.
+Por eso se apaga primero. Hasta el paso 5 la web sigue saliendo de Hostinger.
+
+1. **Apagar la CDN.** En Hostinger: Sitios web → `allprintecuador.com` → Rendimiento → CDN → **Desactivar**.
+   Después de unos minutos, comprueba que https://allprintecuador.com abre bien.
+2. **Corregir los registros DNS en Cloudflare.** En `allprintecuador.com` → DNS → Records:
+   - Borra los dos A y los dos AAAA de `allprintecuador.com`, y el CNAME de `www`.
+   - Agrega dos registros tipo A, uno con el nombre `@` y otro con `www`, los dos con la IP del plan
+     de Hostinger y en **DNS only** (nube gris).
+   - Pon `ftp` en **DNS only**. Deja el TXT como está.
+3. **Cambiar los servidores DNS**, en la cuenta de Hostinger donde está el dominio:
+   Dominios → `allprintecuador.com` → DNS / Nameservers → Cambiar nameservers.
+   Los nuevos son `christian.ns.cloudflare.com` y `zainab.ns.cloudflare.com`.
+4. **Esperar** a que en Cloudflare el dominio aparezca como **Active** y, en SSL/TLS → Edge Certificates,
+   el certificado también aparezca como **Active**. Cada cosa puede tardar hasta 24 horas.
+5. **Pasar la web a Cloudflare:**
+   - En Workers & Pages → `allprint` → Settings → Domains & Routes → Add → **Route**, agrega
+     `allprintecuador.com/*` y después `www.allprintecuador.com/*`.
+   - En DNS → Records, cambia `@` y `www` a **Proxied** (nube naranja).
 
 ### Volver atrás
 
-Mientras el hosting de Hostinger siga activo, se puede deshacer:
+Mientras el hosting de Hostinger siga activo:
 
-- En la misma pantalla de Hostinger, elige los servidores DNS de Hostinger, o escribe
-  `ns1.dns-parking.com` y `ns2.dns-parking.com`, y guarda. Puede tardar hasta 24 horas.
+- **Si falla algo después del paso 5:** vuelve a poner `@` y `www` en **DNS only**. La web sale otra vez
+  de Hostinger en unos minutos.
+- **Para deshacer todo:** en la pantalla del paso 3, vuelve a poner `ns1.dns-parking.com` y
+  `ns2.dns-parking.com`. Puede tardar hasta 24 horas.
 
 ## Parte 3. Antes de cancelar el hosting
 
