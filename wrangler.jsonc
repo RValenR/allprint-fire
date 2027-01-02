@@ -1,17 +1,18 @@
 {
-  "$schema": "./node_modules/wrangler/config-schema.json",
-  "name": "allprint",
-  "main": "worker/index.js",
-  "compatibility_date": "2026-12-01",
-  "assets": {
-    "directory": "dist/allprint-fire/browser",
-    "binding": "ASSETS"
-  },
-  // "database_id" se agrega al crear la base (paso 3 de CLOUDFLARE.md). No es una clave secreta.
-  "d1_databases": [
-    {
-      "binding": "DB",
-      "database_name": "allprint"
-    }
-  ]
+	"$schema": "./node_modules/wrangler/config-schema.json",
+	"name": "allprint",
+	"main": "worker/index.js",
+	"compatibility_date": "2026-12-01",
+	"assets": {
+		"directory": "dist/allprint-fire/browser",
+		"binding": "ASSETS"
+	},
+	// "database_id" se agrega al crear la base (paso 3 de CLOUDFLARE.md). No es una clave secreta.
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_name": "allprint",
+			"database_id": "ab9fc026-b356-4615-9eb6-69b940471fbc"
+		}
+	]
 }
