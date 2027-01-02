@@ -24,4 +24,9 @@ describe('TopMenuComponent', () => {
   it('should create', () => {
     expect(component).toBeTruthy();
   });
+
+  it('ordena el menú: Nosotros, Productos, Ubícanos y la lista', () => {
+    const enlaces = [...(fixture.nativeElement as HTMLElement).querySelectorAll('nav a')].map((a) => a.textContent!.trim());
+    expect(enlaces).toEqual(['Nosotros', 'Productos', 'Ubícanos', 'Mi lista']);
+  });
 });

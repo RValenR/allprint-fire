@@ -13,8 +13,8 @@
     </button>
 
     <nav id="menu" aria-label="Principal" [class.abierto]="abierto">
-      <a routerLink="/productos" routerLinkActive="activo" (click)="cerrar()">Productos</a>
       <a routerLink="/quienes-somos" routerLinkActive="activo" (click)="cerrar()">Nosotros</a>
+      <a routerLink="/productos" routerLinkActive="activo" (click)="cerrar()">Productos</a>
       @if (hayOferta) {
         <a routerLink="/contactanos" routerLinkActive="activo" (click)="cerrar()">Ofertas</a>
       }
