@@ -123,196 +123,196 @@
    "id": 1,
    "nombre": "Facturas",
    "url": "https://res.cloudinary.com/dccqhdsmt/image/upload/v1747690962/Facturas_y_Retenciones_SRI.jpg",
-   "descripcion": "Ofrecemos Facturas, Notas de Venta, Liquidaciones, etc.; o cualquier documento contable, impresión en blanco y negro o full color en papel químico impreso en láser, somos imprenta con autorización digital para imprimir en láser autorizados por el SRI.\r\n<ul>\r\n  <li>Régimen RIMPE.</li>\r\n  <li>Desde una docena.</li>\r\n  <li>Entrega a domicilio con un valor adicional.</li>\r\n  <li>A full color desde una docena.</li>\r\n  <li>Impresión en papel químico autocopiativo o bond normal.</li>\r\n</ul>",
+   "descripcion": "Ofrecemos facturas, notas de venta, liquidaciones, etc., o cualquier documento contable. Impresión en blanco y negro o a full color, en papel químico impreso en láser. Somos imprenta con autorización digital para imprimir en láser, autorizados por el SRI.\r\n<ul>\r\n  <li>Régimen RIMPE.</li>\r\n  <li>Desde una docena.</li>\r\n  <li>Entrega a domicilio con un valor adicional.</li>\r\n  <li>A full color desde una docena.</li>\r\n  <li>Impresión en papel químico autocopiativo o bond normal.</li>\r\n</ul>",
    "categoria_id": 1
   },
   {
    "id": 2,
    "nombre": "Señaléticas",
    "url": "https://res.cloudinary.com/dccqhdsmt/image/upload/v1747691377/Se%C3%B1al%C3%A9ticas.jpg",
-   "descripcion": "Ofrecemos señalética ligera para oficinas o interiores, confeccionadas en Sintra de 3 mm o econopvc, acrílico blanco o trasparente, etc.\r\n<ul>\r\n  <li>Impresión en laser con protección U.V. (Durabilidad máxima del producto).</li>\r\n</ul>\r\nSe entrega con cinta doble faz para fácil instalación o con botones decorativos en caso de la señalética en acrílico.\r\n",
+   "descripcion": "Ofrecemos señalética ligera para oficinas o interiores, confeccionada en Sintra de 3 mm o econopvc, acrílico blanco o transparente, etc.\r\n<ul>\r\n  <li>Impresión en láser con protección UV (durabilidad máxima del producto).</li>\r\n</ul>\r\nSe entrega con cinta doble faz para fácil instalación o con botones decorativos en el caso de la señalética en acrílico.\r\n",
    "categoria_id": 2
   },
   {
    "id": 3,
    "nombre": "Llaveros y Placas",
    "url": "https://res.cloudinary.com/dccqhdsmt/image/upload/v1747691563/Llaveros_y_Placas_1.jpg",
-   "descripcion": "Ofrecemos llaveros y placas (para Mascotas y uso general) en sistema sublimado a full color o placas en acero o aluminio grabadas en láser. La cantidad mínima es 12 unidades para llaveros y desde una unidad para placas.\r\n\r\n<ul>\r\n  <li> Impresión en llaveros o placas que son en sublimación pueden servir para colocar logos, fotos, etc. </li>\r\n  <li> Los llaveros pueden ser en sistema de sublimación en varios materiales: MDF de 3mm, aluminio 1.2mm, acrílico de 2mm y solo grabados en acero inoxidable.</li>\r\n\r\n</ul>\r\n",
+   "descripcion": "Ofrecemos llaveros y placas (para mascotas y uso general) en sistema sublimado a full color o placas en acero o aluminio grabadas en láser. La cantidad mínima es 12 unidades para llaveros y desde una unidad para placas.\r\n\r\n<ul>\r\n  <li> La impresión por sublimación en llaveros o placas puede servir para colocar logos, fotos, etc. </li>\r\n  <li> Los llaveros pueden ser en sistema de sublimación en varios materiales: MDF de 3 mm, aluminio 1.2 mm, acrílico de 2 mm y, solo grabados, en acero inoxidable.</li>\r\n\r\n</ul>\r\n",
    "categoria_id": 3
   },
   {
    "id": 4,
    "nombre": "Placas para mascotas",
    "url": "https://res.cloudinary.com/dccqhdsmt/image/upload/v1747691563/Llaveros_y_Placas_2.jpg",
-   "descripcion": "Ofrecemos llaveros y placas (para Mascotas y uso general) en sistema sublimado a full color o placas en acero o aluminio grabadas en láser. La cantidad mínima es 12 unidades para llaveros y desde una unidad para placas.\r\n\r\n<ul>\r\n  <li> Impresión en llaveros o placas que son en sublimación pueden servir para colocar logos, fotos, etc. </li>\r\n  <li> Los llaveros pueden ser en sistema de sublimación en varios materiales: MDF de 3mm, aluminio 1.2mm, acrílico de 2mm y solo grabados en acero inoxidable.</li>\r\n\r\n</ul>\r\n",
+   "descripcion": "Ofrecemos llaveros y placas (para mascotas y uso general) en sistema sublimado a full color o placas en acero o aluminio grabadas en láser. La cantidad mínima es 12 unidades para llaveros y desde una unidad para placas.\r\n\r\n<ul>\r\n  <li> La impresión por sublimación en llaveros o placas puede servir para colocar logos, fotos, etc. </li>\r\n  <li> Los llaveros pueden ser en sistema de sublimación en varios materiales: MDF de 3 mm, aluminio 1.2 mm, acrílico de 2 mm y, solo grabados, en acero inoxidable.</li>\r\n\r\n</ul>\r\n",
    "categoria_id": 3
   },
   {
    "id": 5,
    "nombre": "Códigos de Barras",
    "url": "https://res.cloudinary.com/dccqhdsmt/image/upload/v1747691779/C%C3%B3digos_de_Barras.jpg",
-   "descripcion": "Ofrecemos Códigos de barras y/o QR en adhesivo papel o adhesivo vinilo plástico para productos refrigerados.\r\nNosotros generamos el código en todas las familias conocidas EAN13 - EAN14 - UPC12 - Code 128, etc., puede incluir datos adicionales en la etiqueta del código, de igual forma se puede realizar datos variables donde cada código sea diferente, para inventarios o personalización de productos. Se puede imprimir solo el código en tamaño pequeño, o en su caso, la etiqueta completa del producto con logotipos y descripción donde el código de barras ya esté incluido.\r\n<ul>\r\n  <li> Impresión láser en papel adhesivo P4 de seguridad o vinilo polipropileno para productos refrigerados.</li>\r\n  <li> Para costos es necesario saber tamaño y cantidad.</li>\r\n</ul>\r\n",
+   "descripcion": "Ofrecemos códigos de barras y/o QR en adhesivo papel o adhesivo vinilo plástico para productos refrigerados.\r\nNosotros generamos el código en todas las familias conocidas EAN13, EAN14, UPC12, Code 128, etc. Puede incluir datos adicionales en la etiqueta del código; de igual forma, se pueden realizar datos variables donde cada código sea diferente, para inventarios o personalización de productos. Se puede imprimir solo el código en tamaño pequeño o, en su caso, la etiqueta completa del producto con logotipos y descripción donde el código de barras ya esté incluido.\r\n<ul>\r\n  <li> Impresión láser en papel adhesivo P4 de seguridad o vinilo polipropileno para productos refrigerados.</li>\r\n  <li> Para costos es necesario saber tamaño y cantidad.</li>\r\n</ul>\r\n",
    "categoria_id": 4
   },
   {
    "id": 6,
    "nombre": "Roll ups",
    "url": "https://res.cloudinary.com/dccqhdsmt/image/upload/v1747691896/Rollups.jpg",
-   "descripcion": "Ofrecemos rollups de 200 x 80 cm o de escritorio tamaño A4.\r\n<ul>\r\n  <li> Estructura de aluminio con funda de transporte, duraderos y reusables, la lona de impresión es de 13oz calidad AAA.</li>\r\n</ul>\r\n",
+   "descripcion": "Ofrecemos roll ups de 200 x 80 cm o de escritorio tamaño A4.\r\n<ul>\r\n  <li> Estructura de aluminio con funda de transporte, duraderos y reusables. La lona de impresión es de 13 oz, calidad AAA.</li>\r\n</ul>\r\n",
    "categoria_id": 5
   },
   {
    "id": 7,
    "nombre": "CD y DVD",
    "url": "https://res.cloudinary.com/dccqhdsmt/image/upload/v1747692041/CD_S_DVD_S.jpg",
-   "descripcion": "Ofrecemos impresión directa en CD/DVD/BluRay/PS etc., calidad fotográfica, le asistimos con la generación del master (en pistas de música leíbles por cualquier equipo o reproductor convencional), proveemos los CDs con sobres personalizados, los mismos son elaborados en cartulina gruesa con un laminado plástico adicional a full color, el producto es garantizado.\r\n<ul>\r\n  <li> En cantidades mayores a 100 unidades le ofrecemos generar una muestra real del producto sin costos adicionales.</li>\r\n  <li> Impresión Inkjet de alta calidad.</li>\r\n  <li> Grabación de pistas o información garantizada.</li>\r\n  <li> Personalización de sobres sin recargo adicional.</li>\r\n</ul>\r\n",
+   "descripcion": "Ofrecemos impresión directa en CD, DVD, Blu-ray, PS, etc., con calidad fotográfica. Le asistimos con la generación del máster (en pistas de música legibles por cualquier equipo o reproductor convencional). Proveemos los CD con sobres personalizados, elaborados en cartulina gruesa con un laminado plástico adicional a full color. El producto es garantizado.\r\n<ul>\r\n  <li> En cantidades mayores a 100 unidades le ofrecemos generar una muestra real del producto sin costos adicionales.</li>\r\n  <li> Impresión inkjet de alta calidad.</li>\r\n  <li> Grabación de pistas o información garantizada.</li>\r\n  <li> Personalización de sobres sin recargo adicional.</li>\r\n</ul>\r\n",
    "categoria_id": 6
   },
   {
    "id": 8,
    "nombre": "Calendarios",
    "url": "https://res.cloudinary.com/dccqhdsmt/image/upload/v1747692177/Calendarios.jpg",
-   "descripcion": "Ofrecemos confección de calendarios en variados modelos: triangulares, tipo poster, anillados, de bolsillo, en jarros, rocas, vidrio, mousepads, etc., en sistema láser de excelente calidad a full color.\r\nImpresos a full color desde una docena en cartulina de 300gr con opción de laminado plástico sin límite de fotos o logos de su negocio.\r\n<ul>\r\n  <li> Calendarios triangulares de un solo cuerpo de 10x20 cm por lado, en cartulina gruesa de 300 gr a full color.</li>\r\n  <li> Calendarios triangulares de escritorio con anillado metálico, 6 hojas (12 páginas), con logos y publicidad de su negocio.</li>\r\n  <li> Calendario tipo poster de 30 x 40 cm, en cartulina gruesa de 300 gr, a full color, sin santoral con perforación superior.</li>\r\n  <li> Poster de 33x48cm full color con perforación superior.</li>\r\n  <li> De bolsillo 9x5cm full color tiro y retiro (mínimo 100 unidades). </li>\r\n  <li> Calendario sublimado en mousepad de 19x21 cm durable lavable personalizado.</li>\r\n  <li> POP, calendario en: mousepads, jarros, rocas, porta retratos, placas con calendario del año respectivo.</li>\r\n\r\n</ul>\r\n",
+   "descripcion": "Ofrecemos confección de calendarios en variados modelos: triangulares, tipo póster, anillados, de bolsillo, en jarros, rocas, vidrio, mouse pads, etc., en sistema láser de excelente calidad a full color.\r\nImpresos a full color desde una docena, en cartulina de 300 g, con opción de laminado plástico, sin límite de fotos o logos de su negocio.\r\n<ul>\r\n  <li> Calendarios triangulares de un solo cuerpo de 10 x 20 cm por lado, en cartulina gruesa de 300 g a full color.</li>\r\n  <li> Calendarios triangulares de escritorio con anillado metálico, 6 hojas (12 páginas), con logos y publicidad de su negocio.</li>\r\n  <li> Calendario tipo póster de 30 x 40 cm, en cartulina gruesa de 300 g, a full color, sin santoral, con perforación superior.</li>\r\n  <li> Póster de 33 x 48 cm, full color con perforación superior.</li>\r\n  <li> De bolsillo 9 x 5 cm, full color, tiro y retiro (mínimo 100 unidades). </li>\r\n  <li> Calendario sublimado en mouse pad de 19 x 21 cm, durable, lavable y personalizado.</li>\r\n  <li> POP, calendario en mouse pads, jarros, rocas, portarretratos, placas con calendario del año respectivo.</li>\r\n\r\n</ul>\r\n",
    "categoria_id": 7
   },
   {
    "id": 9,
    "nombre": "Magnéticos",
    "url": "https://res.cloudinary.com/dccqhdsmt/image/upload/v1747692305/Magn%C3%A9ticos.jpg",
-   "descripcion": "Ofrecemos magnéticos para refrigeradora o vehículos, en la cantidad y tamaño que desee desde bajas cantidades hasta millares (cantidad mínima una docena), nuestro producto es de excelente calidad, ya que, su impresión es en láser resistente al agua y viene con protección U.V. \r\n<ul>\r\n  <li> Como servicio adicional ofrecemos el troquel en forma (la cantidad mínima para este servicio es de 100 unidades)</li>\r\n  <li> Imantado de alta adherencia.</li>\r\n  <li> Impresión con protección U.V. (resiste a la luz directa del sol)</li>\r\n</ul>\r\n",
+   "descripcion": "Ofrecemos magnéticos para refrigeradora o vehículos, en la cantidad y tamaño que desee, desde bajas cantidades hasta millares (cantidad mínima una docena). Nuestro producto es de excelente calidad, ya que su impresión es en láser, resistente al agua y viene con protección UV.\r\n<ul>\r\n  <li> Como servicio adicional ofrecemos el troquel en forma (la cantidad mínima para este servicio es de 100 unidades).</li>\r\n  <li> Imantado de alta adherencia.</li>\r\n  <li> Impresión con protección UV (resiste a la luz directa del sol).</li>\r\n</ul>\r\n",
    "categoria_id": 8
   },
   {
    "id": 10,
    "nombre": "Sellos de Caucho",
    "url": "https://res.cloudinary.com/dccqhdsmt/image/upload/v1747692400/Sellos_de_Caucho.jpg",
-   "descripcion": "Ofrecemos sellos de caucho grabados en láser, rectangulares, cuadrados o redondos\r\n<ul>\r\n  <li> Automáticos o de bolsillo.</li>\r\n</ul>\r\n",
+   "descripcion": "Ofrecemos sellos de caucho grabados en láser, rectangulares, cuadrados o redondos.\r\n<ul>\r\n  <li> Automáticos o de bolsillo.</li>\r\n</ul>\r\n",
    "categoria_id": 9
   },
   {
    "id": 11,
    "nombre": "Adhesivos",
    "url": "https://res.cloudinary.com/dccqhdsmt/image/upload/v1747692543/Adhesivos_1.jpg",
-   "descripcion": "Ofrecemos adhesivos (stickers o pegatinas) impresos en láser de alta calidad y definición, contamos con adhesivos en papel normal P4 de seguridad o vinilo plástico polipropileno, para productos refrigerados desde una plancha.\r\nPara poder cotizar es necesario que nos indique tamaño y/o forma y que cantidad requiere.\r\n<ul>\r\n  <li> Podemos troquelar en cualquier forma y tamaño.  </li>\r\n  <li> El cliente provee el arte o diseño.</li>\r\n  <li> No hay limitantes en diseño o forma del troquelado.</li>\r\n  <li> Impresión láser de alta calidad con U.V. de protección.</li>\r\n  <li> Materiales: Papel adhesivo P4, Vinilo polipropileno blanco y transparente.</li>\r\n</ul>\r\n",
+   "descripcion": "Ofrecemos adhesivos (stickers o pegatinas) impresos en láser de alta calidad y definición. Contamos con adhesivos en papel normal P4 de seguridad o vinilo plástico polipropileno para productos refrigerados, desde una plancha.\r\nPara poder cotizar, es necesario que nos indique tamaño y/o forma y qué cantidad requiere.\r\n<ul>\r\n  <li> Podemos troquelar en cualquier forma y tamaño.  </li>\r\n  <li> El cliente provee el arte o diseño.</li>\r\n  <li> No hay limitantes en diseño o forma del troquelado.</li>\r\n  <li> Impresión láser de alta calidad con protección UV.</li>\r\n  <li> Materiales: papel adhesivo P4, vinilo polipropileno blanco y transparente.</li>\r\n</ul>\r\n",
    "categoria_id": 10
   },
   {
    "id": 12,
    "nombre": "Identificaciones / Carnets",
    "url": "https://res.cloudinary.com/dccqhdsmt/image/upload/v1747692715/Identificaciones_Carnets_1.jpg",
-   "descripcion": "Ofrecemos Credenciales en PVC tipo tarjeta de crédito, a full color, impresos a un lado o dos lados, pueden ir logos, fotos, códigos de barras o QR. La impresión es de la mejor calidad con una película adicional UV de protección.\r\n<ul>\r\n  <li> Se realizan también tarjetones para eventos o ferias.</li>\r\n  <li> Cordones llanos o personalizados con mosquetón metálico o tipo lagarto. </li>\r\n  <li> Porta credenciales rígidos horizontales y verticales.</li>\r\n</ul>\r\n",
+   "descripcion": "Ofrecemos credenciales en PVC tipo tarjeta de crédito, a full color, impresas a uno o dos lados; pueden llevar logos, fotos, códigos de barras o QR. La impresión es de la mejor calidad con una película UV adicional de protección.\r\n<ul>\r\n  <li> Se realizan también tarjetones para eventos o ferias.</li>\r\n  <li> Cordones llanos o personalizados con mosquetón metálico o tipo lagarto. </li>\r\n  <li> Portacredenciales rígidos horizontales y verticales.</li>\r\n</ul>\r\n",
    "categoria_id": 11
   },
   {
    "id": 13,
    "nombre": "Esferos personalizados",
    "url": "https://res.cloudinary.com/dccqhdsmt/image/upload/v1747692852/Esferos_personalizados.jpg",
-   "descripcion": "Ofrecemos estampado directo en esferos, el estampado a diferencia de la serigrafía nos permite estampar a full color, sin límite de colores o logos, el área estándar de estampado es de 1 cm x 10 cm. \r\n<ul>\r\n  <li> Impresión tipo estampado a full color (sin límite de colores).</li>\r\n  <li> Contamos con variedad de modelos de esferos, tipo ecológicos, de clip, tipo bolígrafo, etc.</li>\r\n  <li> La cantidad mínima es de 50 unidades.</li>\r\n</ul>\r\n",
+   "descripcion": "Ofrecemos estampado directo en esferos. El estampado, a diferencia de la serigrafía, nos permite estampar a full color, sin límite de colores o logos. El área estándar de estampado es de 1 cm x 10 cm. \r\n<ul>\r\n  <li> Impresión tipo estampado a full color (sin límite de colores).</li>\r\n  <li> Contamos con variedad de modelos de esferos, tipo ecológicos, de clip, tipo bolígrafo, etc.</li>\r\n  <li> La cantidad mínima es de 50 unidades.</li>\r\n</ul>\r\n",
    "categoria_id": 12
   },
   {
    "id": 14,
    "nombre": "Mouse Pads",
    "url": "https://res.cloudinary.com/dccqhdsmt/image/upload/v1747692982/Mouse_Pads.jpg",
-   "descripcion": "Ofrecemos mouse pads estampados a full color, rectangulares de 19x21cm o redondos de 19cm de diámetro.\r\n<ul>\r\n  <li> Material de tela con caucho interno de 3mm.</li>\r\n  <li> Estampado sin límite de color o logos o fotografías.</li>\r\n  <li> Personalizados, lavables y durables </li>\r\n</ul>\r\n",
+   "descripcion": "Ofrecemos mouse pads estampados a full color, rectangulares de 19 x 21 cm o redondos de 19 cm de diámetro.\r\n<ul>\r\n  <li> Material de tela con caucho interno de 3 mm.</li>\r\n  <li> Estampado sin límite de colores, logos o fotografías.</li>\r\n  <li> Personalizados, lavables y durables.</li>\r\n</ul>\r\n",
    "categoria_id": 13
   },
   {
    "id": 15,
    "nombre": "Estampados",
    "url": "https://res.cloudinary.com/dccqhdsmt/image/upload/v1747693142/Estampados.jpg",
-   "descripcion": "Ofrecemos estampado publicitario sin límite de colores.\r\n<ul>\r\n  <li> Tamaño máximo 40x30cm </li>\r\n  <li> Para camisetas el estampado es por transfer ya sea para camisetas de polialgodón o poliéster, en este caso el cliente provee la camiseta si necesita pequeñas cantidades.</li>\r\n  <li> Gorras de malla o cerradas de gabardina.</li>\r\n  <li> Manillas tipo pulseras para eventos o ferias.</li>\r\n  <li> Cordones para credenciales.</li>\r\n  <li> Etiquetas para ropa.</li>\r\n</ul>\r\n",
+   "descripcion": "Ofrecemos estampado publicitario sin límite de colores.\r\n<ul>\r\n  <li> Tamaño máximo: 40 x 30 cm.</li>\r\n  <li> Para camisetas, el estampado es por transfer, ya sea para camisetas de polialgodón o poliéster; en este caso, el cliente provee la camiseta si necesita pequeñas cantidades.</li>\r\n  <li> Gorras de malla o cerradas de gabardina.</li>\r\n  <li> Manillas tipo pulseras para eventos o ferias.</li>\r\n  <li> Cordones para credenciales.</li>\r\n  <li> Etiquetas para ropa.</li>\r\n</ul>\r\n",
    "categoria_id": 14
   },
   {
    "id": 16,
    "nombre": "Botones y Pines Publicitarios",
    "url": "https://res.cloudinary.com/dccqhdsmt/image/upload/v1747693305/Botones_Pines_Publicitarios.jpg",
-   "descripcion": "Ofrecemos botones o pines publicitarios confeccionados en acero inoxidable, impresos a full color, personalizados.\r\nCada botón puede tener un nombre o diseño diferente sin costos adicionales, Disponemos de varios tamaños, entre ellos de 2.5cm / 3.2cm / 5.5cm / 5.8cm / 8.5cm de diámetro, vienen con un acetato de protección y la impresión es en láser con factor U.V. que alarga la vida del producto.\r\n<ul>\r\n  <li> Cantidad mínima una docena.</li>\r\n  <li> Personalización sin costos adicionales.</li>\r\n  <li> Terminado con imperdible, magnético, llavero, tipo destapador. </li>\r\n</ul>\r\n",
+   "descripcion": "Ofrecemos botones o pines publicitarios confeccionados en acero inoxidable, impresos a full color, personalizados.\r\nCada botón puede tener un nombre o diseño diferente sin costos adicionales. Disponemos de varios tamaños, entre ellos de 2.5 cm / 3.2 cm / 5.5 cm / 5.8 cm / 8.5 cm de diámetro. Vienen con un acetato de protección y la impresión es en láser con factor UV que alarga la vida del producto.\r\n<ul>\r\n  <li> Cantidad mínima una docena.</li>\r\n  <li> Personalización sin costos adicionales.</li>\r\n  <li> Terminado con imperdible, magnético, llavero o tipo destapador.</li>\r\n</ul>\r\n",
    "categoria_id": 15
   },
   {
    "id": 17,
    "nombre": "Impresión, copiado y anillado",
    "url": "https://res.cloudinary.com/dccqhdsmt/image/upload/v1747693399/Impresi%C3%B3n_copiado_anillado.jpg",
-   "descripcion": "Ofrecemos Impresión digital y fotocopiado de alta calidad, laser, a color y blanco y negro.\r\nRealizamos folletos anillados (plástico y metálico), grapados, encolados etc.\r\n<ul>\r\n  <li> Variados tamaños A5 / A4 / Carta / Legal / A3 / SRA3 / MA3.</li>\r\n  <li> Laminados y plastificados mate o brillante.</li>\r\n  <li> Contamos con anillados plástico o metálicos doble \"O\" </li>\r\n  <li> Variedad de cartulinas desde 75gr. hasta 320gr.</li>\r\n</ul>\r\n",
+   "descripcion": "Ofrecemos impresión digital y fotocopiado de alta calidad, láser, a color y blanco y negro.\r\nRealizamos folletos anillados (plástico y metálico), grapados, encolados, etc.\r\n<ul>\r\n  <li> Variados tamaños: A5 / A4 / Carta / Legal / A3 / SRA3 / MA3.</li>\r\n  <li> Laminados y plastificados mate o brillante.</li>\r\n  <li> Contamos con anillados plásticos o metálicos doble \"O\".</li>\r\n  <li> Variedad de cartulinas desde 75 g hasta 320 g.</li>\r\n</ul>\r\n",
    "categoria_id": 16
   },
   {
    "id": 18,
    "nombre": "Material POP",
    "url": "https://res.cloudinary.com/dccqhdsmt/image/upload/v1747693566/Material_POP_1.jpg",
-   "descripcion": "Ofrecemos confección de vibrines, rompetraficos, habladores, ánforas, etc.\r\nMaterial POP a medida, personalizados y desde bajas cantidades.\r\n<ul>\r\n  <li> Vibrines con brazo colgante y cinta doble faz para instalación.</li>\r\n  <li> Tend Card en variados tamaños confeccionados en cartulina de 300gr o PVC de 1.5mm (Rígido).</li>\r\n  <li> Habladores en variados tamaños triangulares, en forma etc.</li>\r\n  <li> Rompetráficos confeccionados en sintra de 3mm o PVC rígido de 1.5mm.</li>\r\n  <li> Anforas confeccionadas en cartón corrugado (blanco, color natural o personalizadas).</li>\r\n</ul>\r\n",
+   "descripcion": "Ofrecemos confección de vibrines, rompetráficos, habladores, ánforas, etc.\r\nMaterial POP a medida, personalizado y desde bajas cantidades.\r\n<ul>\r\n  <li> Vibrines con brazo colgante y cinta doble faz para instalación.</li>\r\n  <li> Tent cards en variados tamaños, confeccionados en cartulina de 300 g o PVC de 1.5 mm (rígido).</li>\r\n  <li> Habladores en variados tamaños, triangulares, en forma, etc.</li>\r\n  <li> Rompetráficos confeccionados en Sintra de 3 mm o PVC rígido de 1.5 mm.</li>\r\n  <li> Ánforas confeccionadas en cartón corrugado (blanco, de color natural o personalizadas).</li>\r\n</ul>\r\n",
    "categoria_id": 17
   },
   {
    "id": 19,
    "nombre": "Cuadernos y Agendas",
    "url": "https://res.cloudinary.com/dccqhdsmt/image/upload/v1747693794/Cuadernos_y_Agendas_1.jpg",
-   "descripcion": "Ofrecemos cuadernos de pasta dura, empresariales con anillado metálico segmentado o continuo, pueden llevar insertos impresos en couche de 150gr brillante o mate, los interiores en bond de 75gr, la pasta es plastificada lo que le da mayor durabilidad.\r\n<ul>\r\n  <li>Cantidad mínima una docena.</li>\r\n  <li>Al ser impresión digital cada cuaderno puede ser personalizado con el nombre del destinatario.</li>\r\n  <li>Pasta dura de 2mm.</li>\r\n  <li>Para cotizar se requiere saber:\r\n    <ul>\r\n      <li>Cantidad de cuadernos.</li>\r\n      <li>Tamaño máximo A4 (Estándar A5).</li>\r\n      <li>Número de páginas.</li>\r\n      <li>Número de Insertos (si el cliente requiere).</li>\r\n    </ul>\r\n  </li>\r\n  <li>Cada cuaderno puede ser personalizado individualmente sin cargos adicionales.</li>\r\n</ul>\r\n",
+   "descripcion": "Ofrecemos cuadernos de pasta dura, empresariales, con anillado metálico segmentado o continuo. Pueden llevar insertos impresos en couché de 150 g brillante o mate; los interiores son en bond de 75 g y la pasta es plastificada, lo que le da mayor durabilidad.\r\n<ul>\r\n  <li>Cantidad mínima una docena.</li>\r\n  <li>Al ser impresión digital, cada cuaderno puede ser personalizado con el nombre del destinatario.</li>\r\n  <li>Pasta dura de 2 mm.</li>\r\n  <li>Para cotizar se requiere saber:\r\n    <ul>\r\n      <li>Cantidad de cuadernos.</li>\r\n      <li>Tamaño máximo A4 (estándar A5).</li>\r\n      <li>Número de páginas.</li>\r\n      <li>Número de insertos (si el cliente los requiere).</li>\r\n    </ul>\r\n  </li>\r\n  <li>Cada cuaderno puede ser personalizado individualmente sin cargos adicionales.</li>\r\n</ul>\r\n",
    "categoria_id": 18
   },
   {
    "id": 20,
    "nombre": "Jarros Impresos (Personalizados)",
    "url": "https://res.cloudinary.com/dccqhdsmt/image/upload/v1747693936/Jarros_Impresos_Personalizados_1.jpg",
-   "descripcion": "Ofrecemos jarros sublimados de excelente calidad triple “A” desde una unidad.\r\nTotalmente personalizados, cada jarro puede tener una información distinta sin costos adicionales.\r\nLa sublimación se la realiza con tintas HG/HD premium que realzan las imágenes fotos o logotipos.\r\n<ul>\r\n  <li> Tipo de impresión por sublimación.</li>\r\n  <li> Variedad de modelos (Solicite catálogo)</li>\r\n  <li> Personalización individual (cada jarro con un nombre) sin cargos adicionales.</li>\r\n</ul>\r\n",
+   "descripcion": "Ofrecemos jarros sublimados de excelente calidad triple “A” desde una unidad.\r\nTotalmente personalizados, cada jarro puede tener una información distinta sin costos adicionales.\r\nLa sublimación se realiza con tintas HG/HD premium que realzan las imágenes, fotos o logotipos.\r\n<ul>\r\n  <li> Tipo de impresión por sublimación.</li>\r\n  <li> Variedad de modelos (solicite catálogo).</li>\r\n  <li> Personalización individual (cada jarro con un nombre) sin cargos adicionales.</li>\r\n</ul>\r\n",
    "categoria_id": 19
   },
   {
    "id": 21,
    "nombre": "Papelería en General",
    "url": "https://res.cloudinary.com/dccqhdsmt/image/upload/v1747694094/Papeler%C3%ADa_en_General_1.jpg",
-   "descripcion": "Ofrecemos papelería en general impresa en laser, desde bajas cantidades, no imprima miles solo lo que necesite.\r\n<ul>\r\n  <li> Tarjetas de presentación: realizamos tarjetas de presentación en impresión láser de la mejor calidad Xerox, en nuestro sistema no necesita realizar por millares.</li>\r\n</ul>\r\nCantidad mínima 100 unidades, el material es en Couche / Marfiliza de 300gr. Se puede laminar con plástico mate o brillante, la tarjeta puede contener logos, códigos QR, etc. sin valores adicionales.\r\n<ul>\r\n  <li> Sobres Impresos: ofrecemos impresión en sobre armado a full color, sobres IDEAL tipo manila blanco o color manila, tamaño carta, oficio, invitación o F2/F3/F4/F5/F6.</li>\r\n</ul>\r\nPersonalizados con datos variables, código de barras, QR, etc.\r\nDescripción de tamaños de sobres disponibles:\r\nF1 16X23 cm / F2 19x26 cm / F3 23x34 cm / F4 25x34 cm / F5 27.5x37 cm / F6 30x42 cm / Oficio: 24x11 cm / Invitación: 17x13 cm / Esquela: 11.5 x 17.5 cm.\r\n\r\n<ul>\r\n  <li> Hojas membretadas a full color en bond de 75gr, cantidad mínima 100 unidades.</li>\r\n  <li> Carpetas de 32x45 cm (abierto), impresas en couche de 300gr, laminadas mate o brillante, bolsillo impreso o simple. Cantidad mínima una docena </li>\r\n  <li> Menús para Restaurantes: de un solo cuerpo o anillados de varias páginas, impresos en couche de 300gr, laminado mate o brillante, enmicado en 250mc (máxima durabilidad)</li>\r\n  <li> Folletos / Revistas: en variados tamaños impresos en couche de 150gr, impresión desde bajas cantidades, terminado anillado o grapado, cantidad mínima 1 unidad.</li>\r\n  <li> Dípticos – Trípticos: impresos en couche de 150gr, tamaño personalizado, a full color, tiro y retiro. Se entrega cortados y doblados, cantidad mínima 10 unidades.</li>\r\n  <li> Impresión Digital de libros, en láser (blanco y negro o color), interiores en bond de 75gr, pasta laminada en plegable de 320gr, se recibe archivo en formato PDF.</li>\r\n</ul>\r\n",
+   "descripcion": "Ofrecemos papelería en general impresa en láser, desde bajas cantidades. No imprima miles, solo lo que necesite.\r\n<ul>\r\n  <li> Tarjetas de presentación: realizamos tarjetas de presentación en impresión láser de la mejor calidad Xerox; en nuestro sistema no necesita realizar por millares.</li>\r\n</ul>\r\nCantidad mínima 100 unidades. El material es en couché / marfiliza de 300 g. Se puede laminar con plástico mate o brillante. La tarjeta puede contener logos, códigos QR, etc., sin valores adicionales.\r\n<ul>\r\n  <li> Sobres impresos: ofrecemos impresión en sobre armado a full color, sobres IDEAL tipo manila blanco o color manila, tamaño carta, oficio, invitación o F2/F3/F4/F5/F6.</li>\r\n</ul>\r\nPersonalizados con datos variables, código de barras, QR, etc.\r\nDescripción de tamaños de sobres disponibles:\r\nF1 16 x 23 cm / F2 19 x 26 cm / F3 23 x 34 cm / F4 25 x 34 cm / F5 27.5 x 37 cm / F6 30 x 42 cm / Oficio: 24 x 11 cm / Invitación: 17 x 13 cm / Esquela: 11.5 x 17.5 cm.\r\n\r\n<ul>\r\n  <li> Hojas membretadas a full color en bond de 75 g, cantidad mínima 100 unidades.</li>\r\n  <li> Carpetas de 32 x 45 cm (abierto), impresas en couché de 300 g, laminadas mate o brillante, bolsillo impreso o simple. Cantidad mínima una docena.</li>\r\n  <li> Menús para restaurantes: de un solo cuerpo o anillados de varias páginas, impresos en couché de 300 g, laminado mate o brillante, enmicado en 250mc (máxima durabilidad).</li>\r\n  <li> Folletos / Revistas: en variados tamaños, impresos en couché de 150 g, impresión desde bajas cantidades, terminado anillado o grapado, cantidad mínima 1 unidad.</li>\r\n  <li> Dípticos y trípticos: impresos en couché de 150 g, tamaño personalizado, a full color, tiro y retiro. Se entregan cortados y doblados, cantidad mínima 10 unidades.</li>\r\n  <li> Impresión digital de libros, en láser (blanco y negro o color), interiores en bond de 75 g, pasta laminada en plegable de 320 g. Se recibe archivo en formato PDF.</li>\r\n</ul>\r\n",
    "categoria_id": 20
   },
   {
    "id": 22,
    "nombre": "Boletos para rifas o eventos",
    "url": "https://res.cloudinary.com/dccqhdsmt/image/upload/v1747694413/Boletos_para_rifas_o_eventos.jpg",
-   "descripcion": "Ofrecemos talonarios o blocks de boletos para eventos, actos solidarios, rifas, etc.\r\n<ul>\r\n  <li> Con doble numeración a full color microperforado sin límite de color o logos.</li>\r\n  <li> La impresión puede ser en papel bond de 75gr o en couche de 150gr </li>\r\n</ul>\r\nSE REALIZA CON AUTORIZACIÓN DEL SRI PARA ESPECTÁCULOS PÚBLICOS.\r\n<ul>\r\n  <li> Doble numerado, con talonario desprendible microperforado.</li>\r\n  <li> Marca de agua o códigos QR o de barras para seguridad. </li>\r\n</ul>\r\n",
+   "descripcion": "Ofrecemos talonarios o bloques de boletos para eventos, actos solidarios, rifas, etc.\r\n<ul>\r\n  <li> Con doble numeración a full color, microperforado, sin límite de colores o logos.</li>\r\n  <li> La impresión puede ser en papel bond de 75 g o en couché de 150 g.</li>\r\n</ul>\r\nSe realiza con autorización del SRI para espectáculos públicos.\r\n<ul>\r\n  <li> Doble numerado, con talonario desprendible microperforado.</li>\r\n  <li> Marca de agua o códigos QR o de barras para seguridad. </li>\r\n</ul>\r\n",
    "categoria_id": 21
   },
   {
    "id": 23,
    "nombre": "Adhesivo Textil",
    "url": "https://res.cloudinary.com/dccqhdsmt/image/upload/v1747694496/Adhesivo_Textil.jpg",
-   "descripcion": "Ofrecemos adhesivo textil para marcado de prendas, para escuelas, colegios o para uso en general, resistente a lavado y de fácil aplicación con una plancha doméstica.\r\nPara costos es necesario saber cantidad y tamaño.\r\n<ul>\r\n  <li> Sin limite de colores, logos o imágenes.</li>\r\n</ul>\r\n",
+   "descripcion": "Ofrecemos adhesivo textil para marcado de prendas, para escuelas, colegios o para uso en general, resistente al lavado y de fácil aplicación con una plancha doméstica.\r\nPara costos es necesario saber cantidad y tamaño.\r\n<ul>\r\n  <li> Sin límite de colores, logos o imágenes.</li>\r\n</ul>\r\n",
    "categoria_id": 22
   },
   {
    "id": 24,
    "nombre": "Cajas Packing",
    "url": "https://res.cloudinary.com/dccqhdsmt/image/upload/v1747694589/Cajas_Packing.jpg",
-   "descripcion": "Ofrecemos la confección de cajas en tamaños personalizados realizadas en cartulina de 300gr., plastificadas con impresión a full color, vienen cortadas troqueladas y armadas, listas para su uso.\r\nPodemos realizar desde una docena a grandes cantidades, el contenido de la impresión de la caja puede ser:  logos, fotografías, descripción, códigos de barras, QR, etc.\r\n<ul>\r\n  <li> Tiempo de entrega depende de la cantidad.</li>\r\n  <li> Impresión láser a full color.</li>\r\n  <li> Plastificado mate o brillante.</li>\r\n  <li> Troquelado digital, cantidad mínima una docena.</li>\r\n</ul>\r\n",
+   "descripcion": "Ofrecemos la confección de cajas en tamaños personalizados, realizadas en cartulina de 300 g, plastificadas, con impresión a full color. Vienen cortadas, troqueladas y armadas, listas para su uso.\r\nPodemos realizar desde una docena a grandes cantidades. El contenido de la impresión de la caja puede ser: logos, fotografías, descripción, códigos de barras, QR, etc.\r\n<ul>\r\n  <li> El tiempo de entrega depende de la cantidad.</li>\r\n  <li> Impresión láser a full color.</li>\r\n  <li> Plastificado mate o brillante.</li>\r\n  <li> Troquelado digital, cantidad mínima una docena.</li>\r\n</ul>\r\n",
    "categoria_id": 23
   },
   {
    "id": 25,
    "nombre": "Artículos Sublimados",
    "url": "https://res.cloudinary.com/dccqhdsmt/image/upload/v1747694662/Art%C3%ADculos_Sublimados.jpg",
-   "descripcion": "Ofrecemos artículos publicitarios impresos a full color en sistema de sublimación totalmente personalizados.\r\n<ul>\r\n  <li> Jarros, tomatodos, termos, vasos.</li>\r\n  <li> Rocas, placas, porta retratos.</li>\r\n  <li> Rompecabezas, magnéticos, reglas, etc.</li>\r\n</ul>\r\n",
+   "descripcion": "Ofrecemos artículos publicitarios impresos a full color en sistema de sublimación, totalmente personalizados.\r\n<ul>\r\n  <li> Jarros, tomatodos, termos, vasos.</li>\r\n  <li> Rocas, placas, portarretratos.</li>\r\n  <li> Rompecabezas, magnéticos, reglas, etc.</li>\r\n</ul>\r\n",
    "categoria_id": 24
   },
   {
    "id": 26,
    "nombre": "Vinil Normal y Textil",
    "url": "https://res.cloudinary.com/dccqhdsmt/image/upload/v1747694729/Vinil_Normal_y_Textil.jpg",
-   "descripcion": "Ofrecemos estampado con vinil textil en toda clase de prendas: camisetas, gorras, mandiles, cintas, etc.\r\nTenemos variedad de vinilos y colores a su disposición.\r\n<ul>\r\n  <li> Glitter, tipo gamusa, metalizados.</li>\r\n  <li> Cantidad mínima 1 Docena.nota </li>\r\n</ul>\r\n",
+   "descripcion": "Ofrecemos estampado con vinil textil en toda clase de prendas: camisetas, gorras, mandiles, cintas, etc.\r\nTenemos variedad de vinilos y colores a su disposición.\r\n<ul>\r\n  <li> Glitter, tipo gamuza, metalizados.</li>\r\n  <li> Cantidad mínima 1 docena.</li>\r\n</ul>\r\n",
    "categoria_id": 25
   },
   {
    "id": 27,
    "nombre": "Escaneado o Digitalización de Documentos",
    "url": "https://res.cloudinary.com/dccqhdsmt/image/upload/v1747694822/Escaneado_o_Digitalizaci%C3%B3n_de_Documentos.jpg",
-   "descripcion": "Escaneado de libros o documentos varios con exportación a PFD, Doc, Xps, con optimización para envío vía Web.",
+   "descripcion": "Escaneado de libros o documentos varios con exportación a PDF, DOC y XPS, con optimización para envío vía web.",
    "categoria_id": 26
   },
   {
    "id": 28,
    "nombre": "Personalización con Foil",
    "url": "https://res.cloudinary.com/dccqhdsmt/image/upload/v1747694901/Personalizaci%C3%B3n_con_Foil.jpg",
-   "descripcion": "Le ofrecemos personalización con foil tipo pan de oro y/o metalizado, para invitaciones de bautizos, matrimonios o eventos en general.\r\n<ul>\r\n  <li> Impresión en materiales finos de hasta 280gr.</li>\r\n  <li> Adhesivos troquelados y personalizados con foil.</li>\r\n</ul>\r\n",
+   "descripcion": "Le ofrecemos personalización con foil tipo pan de oro y/o metalizado, para invitaciones de bautizos, matrimonios o eventos en general.\r\n<ul>\r\n  <li> Impresión en materiales finos de hasta 280 g.</li>\r\n  <li> Adhesivos troquelados y personalizados con foil.</li>\r\n</ul>\r\n",
    "categoria_id": 27
   },
   {
@@ -361,7 +361,7 @@
    "id": 35,
    "nombre": "Roll ups de Escritorio Tamaño A4",
    "url": "https://res.cloudinary.com/dccqhdsmt/image/upload/v1748031042/Rollups_de_Escritorio_Tama%C3%B1o_A4.png",
-   "descripcion": "Versión compacta del rollup, perfecta para mostradores, escritorios o vitrinas. Proporciona una solución publicitaria portátil y elegante para espacios pequeños..",
+   "descripcion": "Versión compacta del roll up, perfecta para mostradores, escritorios o vitrinas. Proporciona una solución publicitaria portátil y elegante para espacios pequeños.",
    "categoria_id": 5
   },
   {
