@@ -56,10 +56,20 @@ const NOMBRES: Record<string, string> = {
   'Escaneado o Digitalización de Documentos': 'Escaneo y digitalización de documentos',
   'Personalización con Foil': 'Personalización con foil',
 };
-export const conNombreCorregido = <T extends { nombre: string }>(c: T): T => ({
+// Lo mismo con los productos: solo faltas de ortografía
+const NOMBRES_PRODUCTOS: Record<string, string> = {
+  'Mandiles Perzonalizados': 'Mandiles Personalizados',
+  'CD´S / DVD´S': 'CD y DVD',
+  'Botones Pines Publicitarios': 'Botones y Pines Publicitarios',
+  'Impresión, copiado, anillado': 'Impresión, copiado y anillado',
+  'Rollups de Escritorio Tamaño A4': 'Roll ups de Escritorio Tamaño A4',
+};
+const corregir = (nombres: Record<string, string>) => <T extends { nombre: string }>(c: T): T => ({
   ...c,
-  nombre: NOMBRES[c.nombre.trim()] ?? c.nombre,
+  nombre: nombres[c.nombre.trim()] ?? c.nombre,
 });
+export const conNombreCorregido = corregir(NOMBRES);
+export const productoCorregido = corregir(NOMBRES_PRODUCTOS);
 
 export const CLIENTES: { archivo: string; nombre: string }[] = [
   { archivo: 'biess', nombre: 'Biess' },

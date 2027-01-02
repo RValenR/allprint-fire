@@ -163,7 +163,7 @@
   },
   {
    "id": 7,
-   "nombre": "CD´S / DVD´S",
+   "nombre": "CD y DVD",
    "url": "https://res.cloudinary.com/dccqhdsmt/image/upload/v1747692041/CD_S_DVD_S.jpg",
    "descripcion": "Ofrecemos impresión directa en CD/DVD/BluRay/PS etc., calidad fotográfica, le asistimos con la generación del master (en pistas de música leíbles por cualquier equipo o reproductor convencional), proveemos los CDs con sobres personalizados, los mismos son elaborados en cartulina gruesa con un laminado plástico adicional a full color, el producto es garantizado.\r\n<ul>\r\n  <li> En cantidades mayores a 100 unidades le ofrecemos generar una muestra real del producto sin costos adicionales.</li>\r\n  <li> Impresión Inkjet de alta calidad.</li>\r\n  <li> Grabación de pistas o información garantizada.</li>\r\n  <li> Personalización de sobres sin recargo adicional.</li>\r\n</ul>\r\n",
    "categoria_id": 6
@@ -226,14 +226,14 @@
   },
   {
    "id": 16,
-   "nombre": "Botones Pines Publicitarios",
+   "nombre": "Botones y Pines Publicitarios",
    "url": "https://res.cloudinary.com/dccqhdsmt/image/upload/v1747693305/Botones_Pines_Publicitarios.jpg",
    "descripcion": "Ofrecemos botones o pines publicitarios confeccionados en acero inoxidable, impresos a full color, personalizados.\r\nCada botón puede tener un nombre o diseño diferente sin costos adicionales, Disponemos de varios tamaños, entre ellos de 2.5cm / 3.2cm / 5.5cm / 5.8cm / 8.5cm de diámetro, vienen con un acetato de protección y la impresión es en láser con factor U.V. que alarga la vida del producto.\r\n<ul>\r\n  <li> Cantidad mínima una docena.</li>\r\n  <li> Personalización sin costos adicionales.</li>\r\n  <li> Terminado con imperdible, magnético, llavero, tipo destapador. </li>\r\n</ul>\r\n",
    "categoria_id": 15
   },
   {
    "id": 17,
-   "nombre": "Impresión, copiado, anillado",
+   "nombre": "Impresión, copiado y anillado",
    "url": "https://res.cloudinary.com/dccqhdsmt/image/upload/v1747693399/Impresi%C3%B3n_copiado_anillado.jpg",
    "descripcion": "Ofrecemos Impresión digital y fotocopiado de alta calidad, laser, a color y blanco y negro.\r\nRealizamos folletos anillados (plástico y metálico), grapados, encolados etc.\r\n<ul>\r\n  <li> Variados tamaños A5 / A4 / Carta / Legal / A3 / SRA3 / MA3.</li>\r\n  <li> Laminados y plastificados mate o brillante.</li>\r\n  <li> Contamos con anillados plástico o metálicos doble \"O\" </li>\r\n  <li> Variedad de cartulinas desde 75gr. hasta 320gr.</li>\r\n</ul>\r\n",
    "categoria_id": 16
@@ -359,7 +359,7 @@
   },
   {
    "id": 35,
-   "nombre": "Rollups de Escritorio Tamaño A4",
+   "nombre": "Roll ups de Escritorio Tamaño A4",
    "url": "https://res.cloudinary.com/dccqhdsmt/image/upload/v1748031042/Rollups_de_Escritorio_Tama%C3%B1o_A4.png",
    "descripcion": "Versión compacta del rollup, perfecta para mostradores, escritorios o vitrinas. Proporciona una solución publicitaria portátil y elegante para espacios pequeños..",
    "categoria_id": 5
@@ -527,7 +527,7 @@
   },
   {
    "id": 59,
-   "nombre": "Mandiles Perzonalizados",
+   "nombre": "Mandiles Personalizados",
    "url": "https://res.cloudinary.com/dccqhdsmt/image/upload/v1748029850/Mandiles.png",
    "descripcion": "Confeccionamos mandiles personalizados ideales para restaurantes, cafeterías, panaderías, eventos o uso corporativo. Disponibles en diversos colores, telas resistentes y con impresión o bordado de tu logo o diseño. Prácticos, cómodos y con estilo profesional que refuerza la imagen de tu marca. ¡Viste a tu equipo con identidad y presentación!",
    "categoria_id": 22

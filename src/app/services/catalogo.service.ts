@@ -4,7 +4,7 @@ import { BehaviorSubject, timeout } from 'rxjs';
 import { environment } from '../../environments/environment';
 import datos from '../datos/catalogo.json';
 import { rutaCategoria } from '../datos/enlaces';
-import { FOTOS, FOTOS_ENTERAS, GRUPOS, Grupo, conNombreCorregido } from '../datos/contenido';
+import { FOTOS, FOTOS_ENTERAS, GRUPOS, Grupo, conNombreCorregido, productoCorregido } from '../datos/contenido';
 
 export interface Categoria {
   id: number;
@@ -79,7 +79,7 @@ export class CatalogoService {
     this.parametros = { ...this.parametros, ...d.parametros };
     this.categorias = d.categorias.map(conNombreCorregido);
     this.grupos = this.armarGrupos();
-    this.productos = this.ordenar(d.productos.map((p) => ({ ...p, url: (p.url ?? '').trim() })));
+    this.productos = this.ordenar(d.productos.map(productoCorregido).map((p) => ({ ...p, url: (p.url ?? '').trim() })));
   }
 
   whatsapp(mensaje: string): string {
