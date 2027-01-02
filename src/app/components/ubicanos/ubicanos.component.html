@@ -1,0 +1,31 @@
+<section class="cabecera tinta-amarilla">
+  <div class="contenedor">
+    <h1>Ubícanos</h1>
+    <p>Estamos en Quito. Visítanos o haz tu pedido por WhatsApp y te lo llevamos.</p>
+  </div>
+</section>
+
+<section class="contenedor seccion tinta-amarilla">
+  <div class="datos">
+    <div>
+      <h2>Dirección</h2>
+      <p>{{ direccion.streetAddress }}, {{ direccion.addressLocality }}</p>
+      @if (catalogo.parametros['maps_ubicacion']; as mapa) {
+        <a class="boton" [href]="mapa" target="_blank" rel="noopener">Abrir en Google Maps</a>
+      }
+    </div>
+    <div>
+      <h2>Horario</h2>
+      <p>Estamos abiertos 24/7</p>
+    </div>
+    <div>
+      <h2>Contacto</h2>
+      <a class="enlace whatsapp" [href]="catalogo.consulta" (click)="clics.contar('consulta')" target="_blank" rel="noopener">WhatsApp {{ catalogo.telefono }}</a>
+      <a class="enlace" [href]="'mailto:' + catalogo.parametros['correo_contacto']">{{ catalogo.parametros['correo_contacto'] }}</a>
+    </div>
+    <div>
+      <h2>Entregas</h2>
+      <p>A domicilio en todo Quito, con Servientrega y motorizados. Envíos a todo el país con Servientrega.</p>
+    </div>
+  </div>
+</section>

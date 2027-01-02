@@ -1,8 +1,6 @@
 /* Cada sección lleva una tinta, en orden CMYK: la portada cian, Destacados magenta,
-   Lo que ofrecemos amarillo y Arma tu lista negro. Se ve en la raya del título y al pasar el cursor. */
-.tinta-magenta { --tinta: var(--magenta); --tinta-texto: #c4006b; }
-.tinta-amarilla { --tinta: var(--amarillo); }
-:is(.tinta-magenta, .tinta-amarilla) h2::after { content: ''; display: block; width: 72px; height: 8px; margin-top: 14px; background: var(--tinta); }
+   Lo que ofrecemos amarillo y Arma tu lista negro. Se ve en la raya del título y al pasar el cursor.
+   Las clases tinta-* están en styles.css, porque las usan todas las páginas. */
 
 /* El texto va encima de la ilustración: ninguno de sus grises pasa de #5e5e5e, para que el blanco se lea */
 .portada { position: relative; display: grid; align-items: center; min-height: max(620px, 37vw); overflow: hidden; background: #4a4a4a; color: #fff; --tinta: #00bfff; }

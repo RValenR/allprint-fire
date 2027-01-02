@@ -1,8 +1,12 @@
-<div class="contenedor pagina">
-  <div class="productos">
+<section class="cabecera tinta-negra">
+  <div class="contenedor">
     <h1 tabindex="-1">Mi lista para cotizar</h1>
     <p>Agrega lo que necesitas y te respondemos con los precios por WhatsApp. Ahí puedes adjuntar tu diseño o una foto.</p>
+  </div>
+</section>
 
+<div class="contenedor pagina tinta-negra">
+  <div class="productos">
     <div role="status">
       @if (lista.deshacible; as d) {
         <p class="deshacer">{{ d.texto }} <button type="button" class="texto" (click)="deshacer()">Deshacer</button></p>

@@ -1,6 +1,6 @@
-.pagina { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(380px, 100%), 1fr)); gap: 40px; align-items: start; padding-block: 48px 72px; min-height: 45vh; }
+.pagina { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(380px, 100%), 1fr)); gap: 40px; align-items: start; padding-block: 48px 72px; min-height: 30vh; }
 .texto { display: flex; flex-direction: column; align-items: flex-start; gap: 18px; min-width: 0; }
-h1 { max-width: 100%; font-size: clamp(2rem, 4.5vw, 3rem); }
+.centro { align-items: center; }
 h2 { margin-top: 12px; font-size: 1.25rem; }
 .descuento { padding: 10px 16px; background: var(--amarillo); font-size: 1.5rem; font-weight: 800; line-height: 1.2; }
 img { display: block; width: 100%; height: auto; }

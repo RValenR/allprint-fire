@@ -84,7 +84,7 @@ async function responderDatos(url, db) {
 }
 
 const BOTONES = ['producto', 'lista', 'copiar-lista', 'consulta'];
-const PAGINAS = ['inicio', 'productos', 'categoria', 'producto', 'cotizacion', 'quienes-somos', 'contactanos'];
+const PAGINAS = ['inicio', 'productos', 'categoria', 'producto', 'cotizacion', 'quienes-somos', 'contactanos', 'ubicanos'];
 const HOY = "date('now', '-5 hours')"; // la fecha en Ecuador
 
 /**

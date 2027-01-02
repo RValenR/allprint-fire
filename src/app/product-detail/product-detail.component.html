@@ -1,11 +1,16 @@
 @if (producto; as p) {
-  <article class="contenedor producto">
-    <a class="enlace volver" [routerLink]="catalogo.enlaceCategoria(p.categoria_id)">{{ categoria?.nombre ?? 'Productos' }}</a>
+  <section class="cabecera tinta-magenta">
+    <div class="contenedor">
+      <a class="enlace" [routerLink]="catalogo.enlaceCategoria(p.categoria_id)">{{ categoria?.nombre ?? 'Productos' }}</a>
+      <h1>{{ p.nombre }}</h1>
+    </div>
+  </section>
+
+  <article class="contenedor producto tinta-magenta">
     <div class="foto">
       <img [src]="catalogo.foto(p)" [class.entera]="catalogo.fotoEntera(p)" [alt]="p.nombre" width="900" height="675">
     </div>
     <div class="datos">
-      <h1>{{ p.nombre }}</h1>
       <div class="acciones">
         <app-agregar-lista [producto]="p" texto="Agregar a mi lista" />
         <app-cotizar class="cta" texto="Cotizar solo este" [producto]="p.nombre" [productoId]="p.id" />
@@ -19,7 +24,7 @@
   </article>
 
   @if (catalogo.tieneRecorte(p)) {
-    <section class="claro">
+    <section class="claro tinta-magenta">
       <div class="contenedor seccion ejemplos">
         <h2>Más ejemplos</h2>
         <a [href]="catalogo.afiche(p, 2000)" target="_blank" rel="noopener">
@@ -30,7 +35,7 @@
   }
 
   @if (relacionados.length) {
-    <section class="contenedor seccion">
+    <section class="contenedor seccion tinta-magenta">
       <h2>También te puede servir</h2>
       <div class="rejilla">
         @for (r of relacionados; track r.id) { <app-tarjeta [producto]="r" /> }
@@ -38,7 +43,8 @@
     </section>
   }
 } @else {
-  <div class="contenedor seccion">
+  <section class="cabecera tinta-magenta">
+    <div class="contenedor">
     @switch (estado) {
       @case ('guardado') {
         <h1>Buscando el producto</h1>
@@ -55,5 +61,6 @@
       }
     }
     <a class="enlace" routerLink="/productos">Ver todos los productos</a>
-  </div>
+    </div>
+  </section>
 }

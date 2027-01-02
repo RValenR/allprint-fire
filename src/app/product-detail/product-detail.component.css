@@ -1,22 +1,21 @@
-.producto { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px 48px; align-items: start; padding-block: 24px 64px; }
-.volver { grid-column: 1 / -1; justify-self: start; }
+.producto { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px 48px; align-items: start; padding-block: 40px 64px; }
 .foto { aspect-ratio: 4 / 3; border: 1px solid var(--linea); overflow: hidden; }
 .foto img { display: block; width: 100%; height: 100%; object-fit: cover; }
 .foto img.entera { object-fit: contain; }
 .datos { display: flex; flex-direction: column; align-items: flex-start; gap: 24px; min-width: 0; }
 .acciones { display: flex; flex-wrap: wrap; gap: 12px; }
 .acciones app-agregar-lista ::ng-deep button { min-height: 52px; padding-inline: 24px; }
-h1 { font-size: clamp(1.875rem, 4vw, 2.75rem); }
 .descripcion { width: 100%; font-size: 1.125rem; line-height: 1.55; overflow-wrap: break-word; }
 /* El HTML de la base no lleva los atributos de Angular, por eso ::ng-deep */
 .descripcion ::ng-deep ul { list-style: none; margin: 20px 0 0; padding: 0; border-top: 1px solid var(--linea); }
 .descripcion ::ng-deep li { padding: 12px 0; border-bottom: 1px solid var(--linea); line-height: 1.4; }
 .ejemplos img { display: block; width: 100%; max-width: 520px; height: auto; }
 .ejemplos a { align-self: flex-start; }
+.ejemplos a:hover { outline: 6px solid var(--tinta); }
 .rejilla { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px; }
 
 @media (max-width: 800px) {
-  .producto { grid-template-columns: minmax(0, 1fr); gap: 16px; padding-block: 12px 40px; }
+  .producto { grid-template-columns: minmax(0, 1fr); gap: 16px; padding-block: 20px 40px; }
   .datos { gap: 18px; }
   .rejilla { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px 14px; }
   .acciones { flex-direction: column; align-self: stretch; gap: 10px; }

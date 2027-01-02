@@ -1,8 +1,5 @@
 /* El alto mínimo deja la barra fija en su sitio aunque queden pocos productos */
-.pagina { --orilla: 32px; display: flex; flex-direction: column; gap: 12px; min-height: calc(100vh + 120px); padding-block: 40px 72px; }
-/* La presentación de la categoría */
-.presentacion { max-width: 68ch; }
-h1 { font-size: clamp(2rem, 4.5vw, 3rem); }
+.pagina { --orilla: 32px; display: flex; flex-direction: column; gap: 12px; min-height: calc(100vh + 120px); padding-block: 16px 72px; }
 .catalogo { display: flex; flex-direction: column; gap: 20px; overflow-anchor: none; }
 
 /* Buscador y filtros: se quedan bajo la cabecera mientras se desplazan los productos */
@@ -13,12 +10,13 @@ h1 { font-size: clamp(2rem, 4.5vw, 3rem); }
 input { display: block; width: 100%; height: 48px; padding: 0 14px; border: 2px solid var(--negro); border-radius: 6px; background: #fff; font-weight: 400; }
 
 .filtros { display: flex; flex-wrap: wrap; gap: 8px; }
-.filtros button { min-height: 44px; padding: 8px 16px; border: 2px solid var(--negro); border-radius: 22px; background: #fff; font-size: 1rem; font-weight: 600; line-height: 1.2; cursor: pointer; }
-.filtros button:hover { background: #f3f3f3; }
-.filtros button[aria-pressed=true] { background: var(--negro); color: #fff; }
+.filtros button { min-height: 44px; padding: 8px 16px; border: 2px solid var(--gris); border-radius: 22px; background: #fff; font-size: 1rem; font-weight: 600; line-height: 1.2; cursor: pointer; }
+.filtros button:hover { border-color: var(--tinta); }
+.filtros button[aria-pressed=true] { background: var(--gris); border-color: var(--gris); color: #fff; }
 .finos { flex: 1 0 100%; }
 .finos button { min-height: 40px; padding: 6px 14px; border-color: var(--linea); font-weight: 500; }
-.finos button[aria-pressed=true] { background: var(--amarillo); border-color: var(--amarillo); color: var(--negro); }
+.finos button:hover { border-color: var(--tinta); }
+.finos button[aria-pressed=true] { background: var(--tinta); border-color: var(--tinta); color: #fff; }
 
 .cuenta { color: var(--gris); }
 .rejilla { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 32px 24px; }
@@ -26,7 +24,7 @@ input { display: block; width: 100%; height: 48px; padding: 0 14px; border: 2px 
 .vacio { display: flex; flex-direction: column; align-items: flex-start; gap: 20px; padding-block: 24px; }
 
 @media (max-width: 800px) {
-  .pagina { --orilla: 16px; gap: 8px; padding-block: 24px 48px; }
+  .pagina { --orilla: 16px; gap: 8px; padding-block: 8px 48px; }
   .catalogo { gap: 16px; }
   .rejilla { grid-template-columns: repeat(auto-fill, minmax(min(140px, 100%), 1fr)); gap: 24px 14px; }
 }

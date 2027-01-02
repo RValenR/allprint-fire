@@ -1,6 +1,5 @@
 import { ChangeDetectionStrategy, Component, HostListener, OnInit, inject } from '@angular/core';
 import { RouterLink, RouterLinkActive } from '@angular/router';
-import { CatalogoService } from '../../../services/catalogo.service';
 import { ListaService } from '../../../services/lista.service';
 import { OfertaService } from '../../../services/oferta.service';
 
@@ -13,14 +12,9 @@ import { OfertaService } from '../../../services/oferta.service';
 })
 export class TopMenuComponent implements OnInit {
   private ofertas = inject(OfertaService);
-  private catalogo = inject(CatalogoService);
   lista = inject(ListaService);
   abierto = false;
   hayOferta = false;
-
-  get mapa() {
-    return this.catalogo.parametros['maps_ubicacion'];
-  }
 
   ngOnInit() {
     // "Ofertas" solo aparece en el menú cuando hay una vigente

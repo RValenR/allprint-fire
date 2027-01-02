@@ -1,17 +1,25 @@
 .quienes { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 56px; align-items: center; padding-block: 56px 64px; }
-.quienes img { display: block; width: 100%; height: 100%; max-height: 520px; object-fit: cover; }
+.quienes img { display: block; width: 100%; height: 100%; max-height: 420px; object-fit: cover; }
 .texto { display: flex; flex-direction: column; align-items: flex-start; gap: 18px; }
-h1 { font-size: clamp(2rem, 4.5vw, 3rem); }
-.dos { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
-.dos > div { display: flex; flex-direction: column; gap: 16px; padding: 56px max(32px, calc((100vw - 1200px) / 2 + 32px)) 56px 48px; }
-.dos > div:first-child { padding-inline: max(32px, calc((100vw - 1200px) / 2 + 32px)) 48px; }
+.dos { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
+.dos > div { display: flex; flex-direction: column; gap: 16px; padding: 36px; background: var(--gris); color: #fff; transition: background .25s ease; }
+.dos > div:hover { background: var(--tinta); }
+.dos > div:hover h2::after { background: #fff; }
 .dos p { font-size: 1.125rem; line-height: 1.55; }
-ul { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(200px, 100%), 1fr)); gap: 0 24px; list-style: none; margin: 0; padding: 0; }
-li { padding: 16px 0; border-top: 4px solid var(--negro); font-size: 1.25rem; font-weight: 700; }
+ul { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(200px, 100%), 1fr)); gap: 16px; list-style: none; margin: 0; padding: 0; }
+li { padding: 20px; background: var(--gris); color: #fff; font-size: 1.125rem; font-weight: 700; transition: background .25s ease; }
+li:hover { background: var(--tinta); color: var(--negro); }
+/* Con cursor, la foto empieza en grises y toma su color al señalarla */
+@media (hover: hover) {
+  .quienes img { filter: grayscale(1); transition: filter .25s ease; }
+  .quienes img:hover { filter: none; }
+}
 
 @media (max-width: 800px) {
   .quienes { grid-template-columns: minmax(0, 1fr); gap: 28px; padding-block: 28px 40px; }
   .quienes img { max-height: 340px; }
-  .dos { grid-template-columns: minmax(0, 1fr); }
-  .dos > div, .dos > div:first-child { padding: 36px 16px; }
+  .dos { grid-template-columns: minmax(0, 1fr); gap: 16px; }
+  .dos > div { padding: 24px 20px; }
+  ul { gap: 8px; }
+  li { padding: 14px 20px; }
 }

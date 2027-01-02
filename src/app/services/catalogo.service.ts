@@ -85,6 +85,13 @@ export class CatalogoService {
     return `https://wa.me/${this.parametros['whatsapp_numero']}?text=${encodeURIComponent(mensaje)}`;
   }
 
+  /** 593985081616 se muestra como 098 508 1616 */
+  get telefono(): string {
+    return (this.parametros['whatsapp_numero'] ?? '')
+      .replace(/^593/, '0')
+      .replace(/^(\d{3})(\d{3})(\d+)$/, '$1 $2 $3');
+  }
+
   /** Para escribir sin haber elegido productos. */
   get consulta(): string {
     return this.whatsapp('Hola AllPrint, tengo una consulta: ');

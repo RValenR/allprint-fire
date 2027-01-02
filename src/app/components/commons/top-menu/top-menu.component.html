@@ -13,14 +13,12 @@
     </button>
 
     <nav id="menu" aria-label="Principal" [class.abierto]="abierto">
-      <a routerLink="/quienes-somos" routerLinkActive="activo" (click)="cerrar()">Nosotros</a>
-      <a routerLink="/productos" routerLinkActive="activo" (click)="cerrar()">Productos</a>
+      <a class="tinta-cian" routerLink="/quienes-somos" routerLinkActive="activo" (click)="cerrar()">Nosotros</a>
+      <a class="tinta-magenta" routerLink="/productos" routerLinkActive="activo" (click)="cerrar()">Productos</a>
       @if (hayOferta) {
-        <a routerLink="/contactanos" routerLinkActive="activo" (click)="cerrar()">Ofertas</a>
+        <a class="tinta-amarilla" routerLink="/contactanos" routerLinkActive="activo" (click)="cerrar()">Ofertas</a>
       }
-      @if (mapa) {
-        <a [href]="mapa" target="_blank" rel="noopener" (click)="cerrar()">Ubícanos</a>
-      }
+      <a class="tinta-amarilla" routerLink="/ubicanos" routerLinkActive="activo" (click)="cerrar()">Ubícanos</a>
       <a class="lista" routerLink="/cotizacion" routerLinkActive="activo" (click)="cerrar()">Mi lista
         @if (lista.total) { <b>{{ lista.total }}</b> }
       </a>

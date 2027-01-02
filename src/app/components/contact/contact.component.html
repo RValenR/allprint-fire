@@ -1,13 +1,22 @@
-<div class="contenedor pagina">
+<section class="cabecera tinta-amarilla">
+  <div class="contenedor">
+    <h1>{{ oferta ? oferta.nombre_oferta : 'Ofertas' }}</h1>
+    @if (oferta?.fecha_fin) {
+      <p>Válido
+        @if (oferta.fecha_inicio) { desde el {{ oferta.fecha_inicio | date: 'dd/MM/yyyy' : 'UTC' }} }
+        hasta el {{ oferta.fecha_fin | date: 'dd/MM/yyyy' : 'UTC' }}</p>
+    } @else if (loading) {
+      <p>Buscando ofertas…</p>
+    } @else if (!oferta) {
+      <p>Ahora no hay ofertas vigentes. Escríbenos con el producto y la cantidad, y te damos el precio.</p>
+    }
+  </div>
+</section>
+
+<div class="contenedor pagina tinta-amarilla">
   @if (oferta) {
     <div class="texto">
-      <h1>{{ oferta.nombre_oferta }}</h1>
       @if (oferta.porcentaje_descuento) { <p class="descuento">{{ oferta.porcentaje_descuento }}% de descuento</p> }
-      @if (oferta.fecha_fin) {
-        <p>Válido
-          @if (oferta.fecha_inicio) { desde el {{ oferta.fecha_inicio | date: 'dd/MM/yyyy' : 'UTC' }} }
-          hasta el {{ oferta.fecha_fin | date: 'dd/MM/yyyy' : 'UTC' }}</p>
-      }
       @if (oferta.descripcion) { <p>{{ oferta.descripcion }}</p> }
       <app-cotizar texto="Pedir esta oferta" [mensaje]="'Hola AllPrint, quiero cotizar la oferta: ' + oferta.nombre_oferta + '. Cantidad: '" />
       @if (oferta.terminos_condiciones) {
@@ -16,16 +25,10 @@
       }
     </div>
     @if (oferta.imagen_url) { <img [src]="oferta.imagen_url" [alt]="oferta.nombre_oferta"> }
-  } @else {
-    <div class="texto">
-      <h1>Ofertas</h1>
-      @if (loading) {
-        <p>Buscando ofertas…</p>
-      } @else {
-        <p>Ahora no hay ofertas vigentes. Escríbenos con el producto y la cantidad, y te damos el precio.</p>
-        <app-cotizar />
-        <a class="enlace" routerLink="/productos">Ver los productos</a>
-      }
+  } @else if (!loading) {
+    <div class="texto centro">
+      <app-cotizar />
+      <a class="enlace" routerLink="/productos">Ver los productos</a>
     </div>
   }
 </div>

@@ -20,8 +20,8 @@ import { ListaService } from '../../services/lista.service';
   styles: `
     :host { display: block; }
     button { display: flex; align-items: center; justify-content: center; gap: 8px; width: 100%; min-height: 44px; padding: 8px 12px; border: 2px solid var(--negro); border-radius: 6px; background: #fff; font-weight: 700; line-height: 1.2; cursor: pointer; }
-    button:hover { background: #f3f3f3; }
-    button.puesto { background: var(--amarillo); }
+    button:hover { border-color: var(--tinta, var(--negro)); }
+    button.puesto { background: var(--negro); color: #fff; }
     svg { flex: none; }
   `,
 })

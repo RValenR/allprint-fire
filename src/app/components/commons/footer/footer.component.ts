@@ -19,10 +19,7 @@ export class FooterComponent {
     return this.catalogo.parametros;
   }
 
-  /** 593985081616 se muestra como 098 508 1616 */
-  get telefono(): string {
-    return (this.datos['whatsapp_numero'] ?? '')
-      .replace(/^593/, '0')
-      .replace(/^(\d{3})(\d{3})(\d+)$/, '$1 $2 $3');
+  get telefono() {
+    return this.catalogo.telefono;
   }
 }

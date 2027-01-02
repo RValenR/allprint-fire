@@ -1,7 +1,11 @@
-<div class="contenedor pagina">
-  <h1>{{ texto.trim() ? 'Resultados' : titulo }}</h1>
-  @if (textoCategoria && !texto.trim()) { <p class="presentacion">{{ textoCategoria }}</p> }
+<section class="cabecera tinta-magenta">
+  <div class="contenedor">
+    <h1>{{ texto.trim() ? 'Resultados' : titulo }}</h1>
+    @if (textoCategoria && !texto.trim()) { <p>{{ textoCategoria }}</p> }
+  </div>
+</section>
 
+<div class="contenedor pagina tinta-magenta">
   <div class="catalogo">
     <div class="fijo">
       <label class="buscar">
