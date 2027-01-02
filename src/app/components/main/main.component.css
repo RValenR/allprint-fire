@@ -1,5 +1,11 @@
+/* Cada sección lleva una tinta, en orden CMYK: la portada cian, Destacados magenta,
+   Todo lo que ofrecemos amarillo y Arma tu lista negro. Se ve en la raya del título y al pasar el cursor. */
+.tinta-magenta { --tinta: var(--magenta); --tinta-texto: #c4006b; }
+.tinta-amarilla { --tinta: var(--amarillo); }
+:is(.tinta-magenta, .tinta-amarilla) h2::after { content: ''; display: block; width: 72px; height: 8px; margin-top: 14px; background: var(--tinta); }
+
 /* El texto va encima de la ilustración: ninguno de sus grises pasa de #5e5e5e, para que el blanco se lea */
-.portada { position: relative; display: grid; align-items: center; min-height: max(620px, 37vw); overflow: hidden; background: #4a4a4a; color: #fff; }
+.portada { position: relative; display: grid; align-items: center; min-height: max(620px, 37vw); overflow: hidden; background: #4a4a4a; color: #fff; --tinta: #00bfff; }
 .portada picture { position: absolute; inset: 0; }
 .portada img { position: absolute; inset: 0; display: block; width: 100%; height: 100%; object-fit: cover; object-position: center bottom; }
 .portada .mensaje { position: relative; align-items: center; gap: 18px; padding-block: 48px; text-align: center; }
@@ -9,9 +15,11 @@
 .portada .mensaje p { max-width: none; }
 h1 { font-size: clamp(2rem, 3.9vw, 3.125rem); line-height: 1.08; }
 .portada h1 { font-weight: 600; }
-h1 em { font-style: normal; font-weight: 900; font-stretch: 125%; white-space: nowrap; }
-.portada .boton { background: #fff; color: var(--negro); }
-.portada .boton:hover { background: #e4e4e4; }
+h1 em { color: var(--tinta); font-style: normal; font-weight: 900; font-stretch: 125%; white-space: nowrap; }
+.portada .boton { background: var(--tinta); color: var(--negro); }
+.portada .boton:hover { background: #8fe0ff; }
+.negro .boton { background: #fff; color: var(--negro); }
+.negro .boton:hover { background: var(--negro); color: #fff; box-shadow: inset 0 0 0 2px #fff; }
 .enlace.whatsapp, .enlace.whatsapp:hover { color: #8bf5b0; }
 .enlace.whatsapp:hover { text-decoration-thickness: 2px; }
 
@@ -20,14 +28,15 @@ h1 em { font-style: normal; font-weight: 900; font-stretch: 125%; white-space: n
 .grupos { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 32px 24px; }
 .grupo { display: block; text-decoration: none; }
 .grupo img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; }
+.grupo:hover { outline: 6px solid var(--tinta); }
 .grupo:hover h3 { text-decoration: underline; text-underline-offset: 4px; }
 .grupos h3 { padding: 14px 16px; font-size: 1.125rem; }
 .grupos ul, .clientes { list-style: none; margin: 0; padding: 0; }
 .grupos li a { display: flex; align-items: center; min-height: 46px; padding: 6px 16px; box-sizing: border-box; border-bottom: 1px solid var(--linea); text-decoration: none; overflow-wrap: anywhere; }
-.grupos li a:hover { background: #f3f3f3; text-decoration: underline; text-underline-offset: 4px; }
+.grupos li a:hover { background: var(--tinta); text-decoration: underline; text-underline-offset: 4px; }
 
 .como { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 48px; align-items: center; }
-.burbuja { padding: 22px 24px; background: #fff; border-radius: 14px 14px 14px 2px; font-size: 1.125rem; line-height: 1.6; }
+.burbuja { color: var(--negro); padding: 22px 24px; background: #fff; border-radius: 14px 14px 14px 2px; font-size: 1.125rem; line-height: 1.6; }
 
 .clientes { display: grid; grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); gap: 32px 28px; }
 .clientes img { display: block; width: 100%; height: 60px; object-fit: contain; }

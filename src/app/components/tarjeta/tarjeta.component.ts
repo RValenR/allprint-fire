@@ -23,8 +23,10 @@ import { CatalogoService, Producto } from '../../services/catalogo.service';
     img { display: block; width: 100%; height: 100%; object-fit: cover; transition: transform .25s ease; }
     img.entera { object-fit: contain; padding: 8px; }
     a:hover img { transform: scale(1.04); }
+    /* La sección puede dar su color con --tinta y --tinta-texto */
+    a:hover .foto { outline: 6px solid var(--tinta, transparent); }
     .nombre { font-size: 1.0625rem; line-height: 1.25; font-weight: 700; overflow-wrap: anywhere; }
-    a:hover .nombre { text-decoration: underline; text-underline-offset: 4px; }
+    a:hover .nombre { color: var(--tinta-texto, inherit); text-decoration: underline; text-underline-offset: 4px; }
     .texto { font-size: 1rem; line-height: 1.45; color: var(--gris); }
     .precio { font-weight: 700; color: var(--rojo); }
     @media (prefers-reduced-motion: reduce) { img { transition: none; } a:hover img { transform: none; } }
