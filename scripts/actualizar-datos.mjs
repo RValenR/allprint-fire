@@ -2,6 +2,7 @@
 // dentro de la web. Se ejecuta solo antes de cada "npm run build".
 // Si el servidor no responde, la web se compila con los últimos datos guardados.
 import { readFile, writeFile } from 'node:fs/promises';
+import { conNombreCorregido } from '../src/app/datos/contenido.ts';
 import { WEB, rutaCategoria, rutaFinal } from '../src/app/datos/enlaces.ts';
 
 // Primero la web publicada en Cloudflare. Vercel solo hace falta hasta que se mude el dominio.
@@ -25,7 +26,8 @@ async function pedirCatalogo() {
 }
 
 try {
-  const { categorias, parametros, productos } = await pedirCatalogo();
+  const { categorias: deLaBase, parametros, productos } = await pedirCatalogo();
+  const categorias = deLaBase.map(conNombreCorregido);
   if (!categorias.length || !productos.length) throw new Error('el servidor no devolvió productos');
 
   for (const producto of productos) producto.url = (producto.url ?? '').trim();

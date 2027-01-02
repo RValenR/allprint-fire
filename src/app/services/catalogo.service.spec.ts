@@ -18,6 +18,10 @@ describe('CatalogoService', () => {
     expect(enGrupos).toEqual(todas);
   });
 
+  it('usa los colores en el orden CMYK', () => {
+    expect(catalogo.grupos.map((g) => g.color)).toEqual(['cian', 'magenta', 'amarillo', 'negro']);
+  });
+
   it('busca igual con tilde, sin tilde o en mayúsculas', () => {
     const ids = (texto: string) => catalogo.filtrar({ texto }).map((p) => p.id);
     expect(ids('carnet').length).toBeGreaterThan(0);

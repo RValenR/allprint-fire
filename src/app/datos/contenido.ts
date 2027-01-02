@@ -24,12 +24,42 @@ export interface Grupo {
 }
 
 // Una categoría nueva que no esté aquí aparece en un grupo aparte, "Otros servicios"
+// Los colores van en el orden de las tintas de imprenta: cian, magenta, amarillo y negro
 export const GRUPOS: Grupo[] = [
-  { clave: 'oficina', nombre: 'Documentos y oficina', corto: 'Oficina', color: 'negro', foto: 'assets/productos/21.webp', categorias: [1, 9, 20, 16, 21, 26] },
-  { clave: 'publicidad', nombre: 'Publicidad y local', corto: 'Publicidad', color: 'magenta', foto: 'assets/inicio/tent.webp', categorias: [5, 2, 17, 10, 8, 25, 23] },
-  { clave: 'regalos', nombre: 'Regalos con tu marca', corto: 'Regalos', color: 'amarillo', foto: 'assets/inicio/calendario.webp', categorias: [19, 12, 13, 18, 7, 24, 6] },
-  { clave: 'identificacion', nombre: 'Identificación y textil', corto: 'Identificación', color: 'cian', foto: 'assets/productos/12.webp', categorias: [11, 4, 3, 15, 14, 22, 27] },
+  { clave: 'oficina', nombre: 'Documentos y oficina', corto: 'Oficina', color: 'cian', foto: 'assets/productos/21.webp', categorias: [1, 9, 20, 16, 21, 26, 27, 6] },
+  { clave: 'publicidad', nombre: 'Publicidad y empaques', corto: 'Publicidad', color: 'magenta', foto: 'assets/inicio/tent.webp', categorias: [5, 2, 17, 10, 8, 23] },
+  { clave: 'regalos', nombre: 'Regalos con tu marca', corto: 'Regalos', color: 'amarillo', foto: 'assets/inicio/calendario.webp', categorias: [19, 12, 13, 18, 7, 3, 15, 24] },
+  { clave: 'identificacion', nombre: 'Identificación y textil', corto: 'Identificación', color: 'negro', foto: 'assets/productos/12.webp', categorias: [11, 4, 14, 25, 22] },
 ];
+
+// Nombres de categorías corregidos: como están en la base y como se muestran.
+// Si alguien cambia el nombre en la base, vale el de la base.
+const NOMBRES: Record<string, string> = {
+  'Facturas y Retenciones (SRI)': 'Facturas y retenciones (SRI)',
+  'Señaléticas': 'Señalética',
+  'Códigos de Barras': 'Códigos de barras',
+  'Roll Ups': 'Roll ups',
+  'CD´s DVD´s': 'CD y DVD',
+  'Sellos de Caucho': 'Sellos de caucho',
+  'Identificaciones / Carnets': 'Identificaciones y carnets',
+  'MousePads': 'Mouse pads',
+  'Botones Pines Publicitarios': 'Botones y pines publicitarios',
+  'Impresión, copiado, anillado': 'Impresión, copiado y anillado',
+  'Cuadernos y Agendas': 'Cuadernos y agendas',
+  'Jarros Impresos (Personalizados)': 'Jarros personalizados',
+  'Papelería en General': 'Papelería en general',
+  'Boletos para rifas o eventos': 'Boletos para rifas y eventos',
+  'Adhesivo Textil': 'Adhesivo textil',
+  'Cajas Packing': 'Cajas de empaque',
+  'Artículos Sublimados': 'Artículos sublimados',
+  'Vinil Normal y Textil': 'Vinil normal y textil',
+  'Escaneado o Digitalización de Documentos': 'Escaneo y digitalización de documentos',
+  'Personalización con Foil': 'Personalización con foil',
+};
+export const conNombreCorregido = <T extends { nombre: string }>(c: T): T => ({
+  ...c,
+  nombre: NOMBRES[c.nombre.trim()] ?? c.nombre,
+});
 
 export const CLIENTES: { archivo: string; nombre: string }[] = [
   { archivo: 'biess', nombre: 'Biess' },

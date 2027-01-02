@@ -11,11 +11,11 @@
  "categorias": [
   {
    "id": 1,
-   "nombre": "Facturas y Retenciones (SRI)"
+   "nombre": "Facturas y retenciones (SRI)"
   },
   {
    "id": 2,
-   "nombre": "Señaléticas"
+   "nombre": "Señalética"
   },
   {
    "id": 3,
@@ -23,15 +23,15 @@
   },
   {
    "id": 4,
-   "nombre": "Códigos de Barras"
+   "nombre": "Códigos de barras"
   },
   {
    "id": 5,
-   "nombre": "Roll Ups"
+   "nombre": "Roll ups"
   },
   {
    "id": 6,
-   "nombre": "CD´s DVD´s"
+   "nombre": "CD y DVD"
   },
   {
    "id": 7,
@@ -43,7 +43,7 @@
   },
   {
    "id": 9,
-   "nombre": "Sellos de Caucho"
+   "nombre": "Sellos de caucho"
   },
   {
    "id": 10,
@@ -51,7 +51,7 @@
   },
   {
    "id": 11,
-   "nombre": "Identificaciones / Carnets"
+   "nombre": "Identificaciones y carnets"
   },
   {
    "id": 12,
@@ -59,7 +59,7 @@
   },
   {
    "id": 13,
-   "nombre": "MousePads"
+   "nombre": "Mouse pads"
   },
   {
    "id": 14,
@@ -67,11 +67,11 @@
   },
   {
    "id": 15,
-   "nombre": "Botones Pines Publicitarios"
+   "nombre": "Botones y pines publicitarios"
   },
   {
    "id": 16,
-   "nombre": "Impresión, copiado, anillado"
+   "nombre": "Impresión, copiado y anillado"
   },
   {
    "id": 17,
@@ -79,43 +79,43 @@
   },
   {
    "id": 18,
-   "nombre": "Cuadernos y Agendas"
+   "nombre": "Cuadernos y agendas"
   },
   {
    "id": 19,
-   "nombre": "Jarros Impresos (Personalizados)"
+   "nombre": "Jarros personalizados"
   },
   {
    "id": 20,
-   "nombre": "Papelería en General"
+   "nombre": "Papelería en general"
   },
   {
    "id": 21,
-   "nombre": "Boletos para rifas o eventos"
+   "nombre": "Boletos para rifas y eventos"
   },
   {
    "id": 22,
-   "nombre": "Adhesivo Textil"
+   "nombre": "Adhesivo textil"
   },
   {
    "id": 23,
-   "nombre": "Cajas Packing"
+   "nombre": "Cajas de empaque"
   },
   {
    "id": 24,
-   "nombre": "Artículos Sublimados"
+   "nombre": "Artículos sublimados"
   },
   {
    "id": 25,
-   "nombre": "Vinil Normal y Textil"
+   "nombre": "Vinil normal y textil"
   },
   {
    "id": 26,
-   "nombre": "Escaneado o Digitalización de Documentos"
+   "nombre": "Escaneo y digitalización de documentos"
   },
   {
    "id": 27,
-   "nombre": "Personalización con Foil"
+   "nombre": "Personalización con foil"
   }
  ],
  "productos": [
