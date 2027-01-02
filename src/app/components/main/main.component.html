@@ -23,13 +23,13 @@
 </section>
 
 <section class="contenedor seccion tinta-amarilla">
-  <h2>Todo lo que ofrecemos</h2>
+  <h2>Lo que ofrecemos</h2>
   <div class="grupos">
     @for (grupo of catalogo.grupos; track grupo.clave) {
       <div>
         <a class="grupo" routerLink="/productos" [queryParams]="{ grupo: grupo.clave }">
           @if (grupo.foto) { <img [src]="grupo.foto" alt="" loading="lazy" width="600" height="450"> }
-          <h3 [class]="grupo.color">{{ grupo.nombre }}</h3>
+          <h3>{{ grupo.nombre }}</h3>
         </a>
         <ul>
           @for (categoria of grupo.lista; track categoria.id) {

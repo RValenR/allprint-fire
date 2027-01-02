@@ -18,18 +18,16 @@ export interface Grupo {
   clave: string;
   nombre: string;
   corto: string;
-  color: 'negro' | 'magenta' | 'amarillo' | 'cian';
   foto?: string; // la que lo representa en el inicio
   categorias: number[]; // ids de la base, en el orden en que se muestran
 }
 
 // Una categoría nueva que no esté aquí aparece en un grupo aparte, "Otros servicios"
-// Los colores van en el orden de las tintas de imprenta: cian, magenta, amarillo y negro
 export const GRUPOS: Grupo[] = [
-  { clave: 'oficina', nombre: 'Documentos y oficina', corto: 'Oficina', color: 'cian', foto: 'assets/productos/21.webp', categorias: [1, 9, 20, 16, 21, 26, 27, 6] },
-  { clave: 'publicidad', nombre: 'Publicidad y empaques', corto: 'Publicidad', color: 'magenta', foto: 'assets/inicio/tent.webp', categorias: [5, 2, 17, 10, 8, 23] },
-  { clave: 'regalos', nombre: 'Regalos con tu marca', corto: 'Regalos', color: 'amarillo', foto: 'assets/inicio/calendario.webp', categorias: [19, 12, 13, 18, 7, 3, 15, 24] },
-  { clave: 'identificacion', nombre: 'Identificación y textil', corto: 'Identificación', color: 'negro', foto: 'assets/productos/12.webp', categorias: [11, 4, 14, 25, 22] },
+  { clave: 'oficina', nombre: 'Documentos y oficina', corto: 'Oficina', foto: 'assets/productos/21.webp', categorias: [1, 9, 20, 16, 21, 26, 27, 6] },
+  { clave: 'publicidad', nombre: 'Publicidad y empaques', corto: 'Publicidad', foto: 'assets/inicio/tent.webp', categorias: [5, 2, 17, 10, 8, 23] },
+  { clave: 'regalos', nombre: 'Regalos con tu marca', corto: 'Regalos', foto: 'assets/inicio/calendario.webp', categorias: [19, 12, 13, 18, 7, 3, 15, 24] },
+  { clave: 'identificacion', nombre: 'Identificación y textil', corto: 'Identificación', foto: 'assets/productos/12.webp', categorias: [11, 4, 14, 25, 22] },
 ];
 
 // Nombres de categorías corregidos: como están en la base y como se muestran.

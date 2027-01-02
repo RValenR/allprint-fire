@@ -38,7 +38,6 @@ const OTROS: Grupo = {
   clave: 'otros',
   nombre: 'Otros servicios',
   corto: 'Otros',
-  color: 'negro',
   categorias: [],
 };
 
