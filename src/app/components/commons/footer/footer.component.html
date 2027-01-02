@@ -12,7 +12,7 @@
     </div>
     <div>
       <strong>Contacto</strong>
-      <a [href]="'https://wa.me/' + datos['whatsapp_numero']" target="_blank" rel="noopener">WhatsApp {{ telefono }}</a>
+      <a [href]="'https://wa.me/' + datos['whatsapp_numero']" (click)="clics.contar('consulta')" target="_blank" rel="noopener">WhatsApp {{ telefono }}</a>
       <a [href]="'mailto:' + datos['correo_contacto']">{{ datos['correo_contacto'] }}</a>
     </div>
     <div>

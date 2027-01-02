@@ -59,3 +59,51 @@ export const FOTOS: Record<number, string> = { 1: '1747690962', 2: '1747691377',
 
 // Fotos altas que se muestran enteras en vez de recortarse para llenar la tarjeta
 export const FOTOS_ENTERAS = [6, 35, 46, 49, 10];
+
+// La presentación de cada categoría, por su id en la base. Sale bajo el título y en Google.
+// Resume lo que ya dicen sus productos: si cambias un producto, revisa también este texto.
+// Las categorías con un solo producto no la necesitan.
+export const TEXTOS_CATEGORIAS: Record<number, string> = {
+  1: 'Facturas, notas de venta y otros documentos contables impresos en Quito por una imprenta autorizada por el SRI. Desde una docena, en papel químico o bond, también para régimen RIMPE.',
+  2: 'Señalética de seguridad, direccional e informativa para oficinas, locales e instituciones en Quito. En Sintra, PVC o acrílico, con protección UV.',
+  3: 'Llaveros y placas personalizadas en Quito, sublimados a full color o grabados en láser. Llaveros desde 12 unidades y placas, también para mascotas, desde una.',
+  4: 'Etiquetas con códigos de barras o QR en Quito. Generamos el código en EAN13, EAN14, UPC12 o Code 128, con datos distintos en cada etiqueta si lo necesitas.',
+  5: 'Roll ups en Quito de 200 x 80 cm y de escritorio en tamaño A4. Estructura de aluminio con funda de transporte y lona de 13 oz.',
+  6: 'Impresión directa en CD y DVD, sobres personalizados y etiquetas adhesivas para discos en Quito.',
+  7: 'Calendarios personalizados en Quito: de escritorio, colgantes, tipo póster o de bolsillo, con tu logo y tus fotos a full color. Desde una docena; los de bolsillo, desde 100.',
+  10: 'Adhesivos y stickers personalizados en Quito, en papel o vinilo blanco y transparente, troquelados en la forma y el tamaño que necesites. Desde una plancha.',
+  11: 'Carnets y credenciales en PVC a full color en Quito, con foto, logo, código de barras o QR. También cordones personalizados y porta credenciales.',
+  12: 'Esferos personalizados en Quito con tu logo a full color, sin límite de colores. Modelos ecológicos, de clip y multifunción.',
+  13: 'Mouse pads personalizados en Quito, estampados a full color con tu logo o tus fotos. Rectangulares, redondos y para gamers.',
+  14: 'Estampados sin límite de colores en Quito para camisetas, gorras de malla o gabardina, manillas y cordones.',
+  17: 'Material POP a medida en Quito: vibrines, habladores, tent cards, rompetráficos, volantes y afiches, desde bajas cantidades.',
+  18: 'Cuadernos y agendas personalizados en Quito, de pasta dura, con tu logo e insertos impresos. Desde una docena.',
+  19: 'Jarros personalizados en Quito, sublimados con tu logo o tus fotos, desde una unidad. También jarros mágicos, que muestran el diseño con bebidas calientes.',
+  20: 'Papelería impresa en Quito: tarjetas de presentación, sobres, carpetas, dípticos, trípticos, folletos, libros, menús y fundas kraft con tu marca.',
+  22: 'Adhesivo textil para marcar prendas en Quito, resistente al lavado y fácil de aplicar con una plancha doméstica. También mandiles con tu logo.',
+  23: 'Cajas personalizadas en Quito, en cartulina plastificada a full color y a tu medida, desde una docena. También ánforas de cartón para sorteos y votaciones.',
+};
+
+// Los datos del negocio para Google. Deben ser iguales a los de su ficha de Google Maps.
+export const NEGOCIO = {
+  '@context': 'https://schema.org',
+  '@type': 'LocalBusiness',
+  '@id': 'https://allprintecuador.com/#negocio',
+  name: 'AllPrint Imprenta Digital',
+  description: 'Imprenta digital en Quito con entrega a domicilio y envíos a todo el Ecuador.',
+  url: 'https://allprintecuador.com/',
+  logo: 'https://allprintecuador.com/assets/images/allprint-logo1.webp',
+  image: 'https://allprintecuador.com/assets/compartir.jpg',
+  telephone: '+593985081616',
+  email: 'allprint.ec@gmail.com',
+  address: {
+    '@type': 'PostalAddress',
+    streetAddress: 'Pedro García Moreno y Ángel Ludeña N59-198',
+    addressLocality: 'Quito',
+    addressRegion: 'Pichincha',
+    postalCode: '170528',
+    addressCountry: 'EC',
+  },
+  geo: { '@type': 'GeoCoordinates', latitude: -0.126512, longitude: -78.5032199 },
+  areaServed: 'Ecuador',
+};

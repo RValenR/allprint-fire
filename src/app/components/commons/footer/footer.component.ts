@@ -1,6 +1,7 @@
 import { ChangeDetectionStrategy, Component, inject } from '@angular/core';
 import { RouterLink } from '@angular/router';
 import { CatalogoService } from '../../../services/catalogo.service';
+import { ClicsService } from '../../../services/clics.service';
 
 @Component({
   selector: 'app-footer',
@@ -11,6 +12,7 @@ import { CatalogoService } from '../../../services/catalogo.service';
 })
 export class FooterComponent {
   private catalogo = inject(CatalogoService);
+  clics = inject(ClicsService);
   anio = new Date().getFullYear();
 
   get datos() {

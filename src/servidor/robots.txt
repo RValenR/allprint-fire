@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://allprintecuador.com/sitemap.xml

@@ -3,6 +3,7 @@ import { Injectable, inject } from '@angular/core';
 import { BehaviorSubject, timeout } from 'rxjs';
 import { environment } from '../../environments/environment';
 import datos from '../datos/catalogo.json';
+import { rutaCategoria } from '../datos/enlaces';
 import { FOTOS, FOTOS_ENTERAS, GRUPOS, Grupo } from '../datos/contenido';
 
 export interface Categoria {
@@ -98,6 +99,18 @@ export class CatalogoService {
     return this.categorias.find((c) => c.id === id);
   }
 
+  /** La categoría de /categoria/sellos-de-caucho-9. Si no es exacta, manda el número. */
+  categoriaDe(slug: string, exacta: boolean): Categoria | undefined {
+    const categoria = this.categoria(Number(slug.match(/(\d+)$/)?.[1]));
+    if (!categoria || (exacta && rutaCategoria(categoria) !== `/categoria/${slug}`)) return undefined;
+    return categoria;
+  }
+
+  enlaceCategoria(categoriaId: number): string {
+    const categoria = this.categoria(categoriaId);
+    return categoria ? rutaCategoria(categoria) : '/productos';
+  }
+
   grupoDe(categoriaId: number): GrupoConCategorias | undefined {
     return this.grupos.find((g) => g.lista.some((c) => c.id === categoriaId));
   }
@@ -145,6 +158,12 @@ export class CatalogoService {
   /** Afiche original en versión liviana: Cloudinary lo achica y lo comprime. */
   afiche(producto: Producto, ancho = 1000): string {
     return producto.url.replace('/image/upload/', `/image/upload/f_auto,q_auto,c_limit,w_${ancho}/`);
+  }
+
+  /** El mismo afiche para la vista previa de WhatsApp y redes, que piden JPG. */
+  imagenCompartir(producto: Producto): string | undefined {
+    if (!producto.url.includes('/image/upload/')) return undefined;
+    return producto.url.replace('/image/upload/', '/image/upload/f_jpg,q_auto,c_limit,w_1200/');
   }
 
   private armarGrupos(): GrupoConCategorias[] {

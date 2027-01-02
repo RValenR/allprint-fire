@@ -83,6 +83,49 @@ async function responderDatos(url, db) {
   return ruta.startsWith('/api/') ? json({ error: 'No existe' }, 404) : null;
 }
 
+const BOTONES = ['producto', 'lista', 'copiar-lista', 'consulta'];
+const PAGINAS = ['inicio', 'productos', 'categoria', 'producto', 'cotizacion', 'quienes-somos', 'contactanos'];
+const HOY = "date('now', '-5 hours')"; // la fecha en Ecuador
+
+/**
+ * Suma un clic en WhatsApp al total del día. Solo acepta valores conocidos y pedidos
+ * de la propia web: así nadie puede llenar la base, aunque sí inflar un total.
+ */
+async function contarClic(request, url, db) {
+  if (request.headers.get('Origin') !== url.origin) return json({ error: 'No permitido' }, 403);
+  // La dirección de prueba usa la misma base: sus clics no cuentan
+  if (url.hostname.endsWith('.workers.dev')) return new Response(null, { status: 204 });
+
+  const texto = await request.text();
+  let clic;
+  try {
+    clic = texto.length <= 2000 ? JSON.parse(texto) : null;
+  } catch {
+    clic = null;
+  }
+  if (!BOTONES.includes(clic?.boton)) return json({ error: 'Clic inválido' }, 400);
+
+  const pagina = PAGINAS.includes(clic.pagina) ? clic.pagina : 'otra';
+  const ids = Array.isArray(clic.productos) ? clic.productos : [];
+  const productos = [...new Set(ids.filter((id) => Number.isInteger(id)))].slice(0, 60);
+  await db.batch([
+    db
+      .prepare(
+        `INSERT INTO clics (dia, boton, pagina, total) VALUES (${HOY}, ?, ?, 1)
+         ON CONFLICT (dia, boton, pagina) DO UPDATE SET total = total + 1`,
+      )
+      .bind(clic.boton, pagina),
+    db
+      .prepare(
+        `INSERT INTO clics_productos (dia, producto_id, total)
+         SELECT ${HOY}, id, 1 FROM productos WHERE id IN (SELECT value FROM json_each(?))
+         ON CONFLICT (dia, producto_id) DO UPDATE SET total = total + 1`,
+      )
+      .bind(JSON.stringify(productos)),
+  ]);
+  return new Response(null, { status: 204 });
+}
+
 const NO_EXISTE = `<!doctype html>
 <html lang="es">
 <meta charset="utf-8">
@@ -95,11 +138,20 @@ const NO_EXISTE = `<!doctype html>
 
 export default {
   async fetch(request, env) {
+    const url = new URL(request.url);
+    if (request.method === 'POST' && url.pathname === '/api/clic') {
+      try {
+        return await contarClic(request, url, env.DB);
+      } catch (error) {
+        console.error('Error al contar el clic:', error);
+        return json({ error: 'Error al guardar' }, 500);
+      }
+    }
+
     if (request.method !== 'GET' && request.method !== 'HEAD') {
       return json({ error: 'Método no permitido' }, 405, { Allow: 'GET, HEAD' });
     }
 
-    const url = new URL(request.url);
     try {
       const datos = await responderDatos(url, env.DB);
       if (datos) return datos;
@@ -112,6 +164,11 @@ export default {
     // se entrega "nuevo", que lo busca en la base.
     if (/^\/producto\/\d+\/?$/.test(url.pathname)) {
       return env.ASSETS.fetch(new URL('/producto/nuevo/', url));
+    }
+
+    // Lo mismo con una categoría nueva, o con el enlace de una que cambió de nombre
+    if (/^\/categoria\/[a-z0-9-]*\d\/?$/.test(url.pathname)) {
+      return env.ASSETS.fetch(new URL('/categoria/nueva/', url));
     }
 
     return new Response(NO_EXISTE, {

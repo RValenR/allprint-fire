@@ -1,5 +1,7 @@
 /* El alto mínimo deja la barra fija en su sitio aunque queden pocos productos */
 .pagina { --orilla: 32px; display: flex; flex-direction: column; gap: 12px; min-height: calc(100vh + 120px); padding-block: 40px 72px; }
+/* La presentación de la categoría */
+.presentacion { max-width: 68ch; }
 h1 { font-size: clamp(2rem, 4.5vw, 3rem); }
 .catalogo { display: flex; flex-direction: column; gap: 20px; overflow-anchor: none; }
 

@@ -2,6 +2,7 @@ import { ChangeDetectionStrategy, Component, ElementRef, inject } from '@angular
 import { FormsModule } from '@angular/forms';
 import { RouterLink } from '@angular/router';
 import { CatalogoService } from '../../services/catalogo.service';
+import { ClicsService } from '../../services/clics.service';
 import { ListaService, NOTA_MAXIMA } from '../../services/lista.service';
 import { LARGO_MAXIMO } from '../../services/mensaje-cotizacion';
 import { CotizarComponent } from '../cotizar/cotizar.component';
@@ -17,9 +18,14 @@ import { CotizarComponent } from '../cotizar/cotizar.component';
 export class CotizacionComponent {
   lista = inject(ListaService);
   catalogo = inject(CatalogoService);
+  private clics = inject(ClicsService);
   private elemento: HTMLElement = inject(ElementRef).nativeElement;
   notaMaxima = NOTA_MAXIMA;
   textoCopiar = 'Copiar el mensaje';
+
+  get productos(): number[] {
+    return this.lista.lineas.filter((l) => !l.retirado).map((l) => l.item.id);
+  }
 
   get muyLargo(): boolean {
     return encodeURIComponent(this.lista.mensaje).length > LARGO_MAXIMO;
@@ -51,6 +57,7 @@ export class CotizacionComponent {
     try {
       await navigator.clipboard.writeText(this.lista.mensaje);
       this.textoCopiar = 'Mensaje copiado';
+      this.clics.contar('copiar-lista', this.productos);
     } catch {
       this.textoCopiar = 'No se pudo copiar';
     }

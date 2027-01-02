@@ -3,6 +3,7 @@ import { takeUntilDestroyed } from '@angular/core/rxjs-interop';
 import { RouterLink } from '@angular/router';
 import { CLIENTES, DESTACADOS, Destacado } from '../../datos/contenido';
 import { CatalogoService, Producto } from '../../services/catalogo.service';
+import { ClicsService } from '../../services/clics.service';
 import { TarjetaComponent } from '../tarjeta/tarjeta.component';
 
 @Component({
@@ -14,6 +15,7 @@ import { TarjetaComponent } from '../tarjeta/tarjeta.component';
 })
 export class MainComponent {
   catalogo = inject(CatalogoService);
+  clics = inject(ClicsService);
   clientes = CLIENTES;
   destacados: (Destacado & { producto: Producto })[] = [];
 

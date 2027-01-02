@@ -42,7 +42,8 @@ export class AppComponent {
     let anterior: string | null = null;
     router.events.pipe(takeUntilDestroyed()).subscribe((evento) => {
       if (!(evento instanceof NavigationEnd)) return;
-      const pagina = evento.urlAfterRedirects.split(/[?#]/)[0];
+      // Las categorías son un filtro del catálogo: al elegir una, el foco se queda donde está
+      const pagina = evento.urlAfterRedirects.split(/[?#]/)[0].replace(/^\/categoria\/.*/, '/productos');
       if (anterior !== null && pagina !== anterior) {
         this.contenido.nativeElement.focus({ preventScroll: true });
       }

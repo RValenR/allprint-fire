@@ -1,5 +1,6 @@
 <div class="contenedor pagina">
   <h1>{{ texto.trim() ? 'Resultados' : titulo }}</h1>
+  @if (textoCategoria && !texto.trim()) { <p class="presentacion">{{ textoCategoria }}</p> }
 
   <div class="catalogo">
     <div class="fijo">
@@ -25,6 +26,9 @@
       }
     </div>
 
+    @if (buscando && !texto.trim()) {
+      <p class="cuenta">Un momento, por favor.</p>
+    } @else {
     <p class="cuenta" aria-live="polite">{{ productos.length }} {{ productos.length === 1 ? 'producto' : 'productos' }}</p>
 
     @if (productos.length) {
@@ -41,6 +45,7 @@
         <p>No encontramos «{{ texto.trim() }}» en el catálogo. Pregúntanos, puede que también lo hagamos.</p>
         <app-cotizar texto="Preguntar por WhatsApp" [producto]="texto.trim()" />
       </div>
+    }
     }
   </div>
 </div>

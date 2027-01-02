@@ -65,7 +65,7 @@
     @if (muyLargo) {
       <p class="alerta">Tu mensaje es muy largo y podría llegar cortado. Es más seguro copiarlo y pegarlo en el chat.</p>
     }
-    <app-cotizar texto="Enviar por WhatsApp" [ancho]="true" [mensaje]="lista.mensaje" />
+    <app-cotizar texto="Enviar por WhatsApp" [ancho]="true" [mensaje]="lista.mensaje" [productosDeLaLista]="productos" />
     <button type="button" class="texto copiar" (click)="copiar()"><span aria-live="polite">{{ textoCopiar }}</span></button>
 
     <div class="vista">

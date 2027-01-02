@@ -50,6 +50,21 @@ Google no la muestra, porque está marcada como dirección de prueba.
 
 **Qué revisar:** la portada, los 60 productos, el buscador, un mensaje de WhatsApp y la web en el celular.
 
+## Ver los clics en WhatsApp
+
+`npm run clics` muestra los últimos 30 días, por botón y por producto. También está en Cloudflare: **D1** > `allprint` >
+tablas `clics` y `clics_productos`. Se cuentan totales por día, sin datos de las personas.
+
+- `producto`: "Cotizar solo este". `lista`: la lista enviada. `copiar-lista`: el mensaje copiado. `consulta`: los demás botones.
+- Las tablas las crea `npm run publicar`. Los clics en la dirección `workers.dev` no se cuentan.
+
+## Google
+
+- El mapa `sitemap.xml` y las páginas de las categorías se crean en cada `npm run publicar`.
+- El texto de cada categoría y los datos del negocio están en `src/app/datos/contenido.ts`.
+- Para que `www` pase a la dirección sin `www`: en Cloudflare, `allprintecuador.com` > Rules > Redirect Rules,
+  plantilla "Redirect from WWW to root".
+
 ## Cambiar productos
 
 En https://dash.cloudflare.com abre **D1**, elige `allprint` y entra en la tabla `productos`.
