@@ -50,6 +50,12 @@ Google no la muestra, porque está marcada como dirección de prueba.
 
 **Qué revisar:** la portada, los 60 productos, el buscador, un mensaje de WhatsApp y la web en el celular.
 
+## Corregir la ortografía de los productos
+
+`npm run textos:corregir` corrige nombres y descripciones en la base real, y `npm run textos:volver` regresa a los de antes.
+Después hace falta `npm run publicar`, para que Google también lea los textos nuevos.
+Si alguna vez se usa `npm run base:cargar`, hay que volver a corregirlos.
+
 ## Ver los clics en WhatsApp
 
 `npm run clics` muestra los últimos 30 días, por botón y por producto. También está en Cloudflare: **D1** > `allprint` >

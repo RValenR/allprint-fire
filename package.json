@@ -13,6 +13,8 @@
     "base:cargar": "wrangler d1 execute allprint --remote --file base/allprint.sql",
     "clics:crear": "wrangler d1 execute allprint --remote --yes --file base/clics.sql",
     "clics": "wrangler d1 execute allprint --remote --command \"SELECT * FROM ver_clics; SELECT * FROM ver_clics_productos\"",
+    "textos:corregir": "wrangler d1 execute allprint --remote --file base/corregir-textos.sql",
+    "textos:volver": "wrangler d1 execute allprint --remote --file base/volver-textos.sql",
     "probar": "npm run build && npm run base:local && wrangler dev",
     "publicar": "npm run build && npm run clics:crear && wrangler deploy",
     "serve:ssr:allprint-fire": "node dist/allprint-fire/server/server.mjs"
