@@ -27,9 +27,4 @@ export class MainComponent {
       });
     });
   }
-
-  /** Las fotos de la portada llevan al catálogo si ese producto ya no existe. */
-  enlace(id: number): string {
-    return this.catalogo.producto(id) ? `/producto/${id}` : '/productos';
-  }
 }

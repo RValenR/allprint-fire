@@ -1,13 +1,14 @@
-<section class="contenedor portada">
-  <div class="mensaje">
-    <h1>Facturas, sellos y todo lo que lleva <em>TU LOGO</em></h1>
-    <p>Imprenta digital en Quito. Imprimimos con equipos propios, sin tercerizar, y te lo entregamos a domicilio.</p>
-    <a class="boton" routerLink="/productos">Elegir productos</a>
+<section class="portada">
+  <picture>
+    <source media="(max-width: 800px)" srcset="assets/inicio/imprenta-celular.svg">
+    <img src="assets/inicio/imprenta.svg" alt="" width="1900" height="760" fetchpriority="high">
+  </picture>
+  <div class="contenedor mensaje">
+    <h1>Nos especializamos en facturas, sellos y todo lo que pueda llevar <em>Tu Marca</em></h1>
+    <p>Imprimimos con equipos propios, sin tercerizar, y te lo entregamos a domicilio.</p>
+    <a class="boton" routerLink="/productos">Ver productos</a>
     <a class="enlace whatsapp" [href]="catalogo.consulta" (click)="clics.contar('consulta')" target="_blank" rel="noopener">Contáctanos por WhatsApp</a>
   </div>
-  <a class="protagonista" [routerLink]="enlace(44)" aria-label="Ver gorras">
-    <img src="assets/inicio/gorra.webp" alt="Gorra negra con el texto TU LOGO impreso" width="640" height="534" fetchpriority="high">
-  </a>
 </section>
 
 <section class="claro">
